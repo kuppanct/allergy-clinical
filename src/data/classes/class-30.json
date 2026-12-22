@@ -1,0 +1,144 @@
+{
+  "id": "class-30",
+  "number": 30,
+  "title": "Patch Testing Technique: Chambers, Panels & Excited Skin Syndrome",
+  "module": "cutaneous-ocular",
+  "tags": ["patch-testing", "Finn-chambers", "TRUE-test", "excited-skin", "delayed-reading", "ACD"],
+  "summary": "Practical laboratory and clinical technique of epicutaneous Patch Testing: Finn chamber vs TRUE Test systems, baseline + occupational/cosmetic/patient-own-product testing, 48h/96h/Day 7 readings, and avoiding 'Angry Back' (Excited Skin Syndrome).",
+  "pdf": {
+    "filePath": "/pdfs/Patch Testing.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Chamber Systems & Allergen Prep" },
+      { "page": 5, "label": "Patient-Own-Product Dilution Rules" },
+      { "page": 9, "label": "48h, 96h & Day 7 Reading Schedule" },
+      { "page": 12, "label": "Angry Back Syndrome & ROAT" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/ACD & Patch Testing.mp4",
+    "duration": "39:40",
+    "chapters": [
+      { "time": "00:00", "label": "Indications & Chamber Systems" },
+      { "time": "10:15", "label": "Application & Back Preparation" },
+      { "time": "21:00", "label": "48h / 96h Readings & Late Reactors" },
+      { "time": "31:30", "label": "ROAT & Angry Back Prevention" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Patch testing requires at least TWO readings: Day 2 (48h, 30 min after chamber removal to let tape erythema fade) and Day 4 (96h) — plus Day 7 for slow reactors (neomycin, gold, corticosteroids, PPD).",
+      "Leave-on personal products (creams, lotions, cosmetics) can generally be patch tested 'as is', whereas rinse-off products (soaps, shampoos) MUST be diluted (1–2% aqueous) or tested via open/ROAT to avoid false-positive irritant burns.",
+      "Excited Skin Syndrome ('Angry Back') occurs when a strong positive reaction triggers non-specific hyperreactivity in adjacent chambers — retest questionable positives individually weeks later.",
+      "Repeated Open Application Test (ROAT): apply suspect leave-on product twice daily to the antecubital fossa for 7–14 days when patch test is doubtful or unavailable."
+    ],
+    "diagnosticCriteria": [
+      "Clear upper back skin free of active dermatitis, sunburn, and potent topical steroids (hold 7–14d)",
+      "Standardized allergen dose (~20 mg petrolatum or 15–20 µL aqueous) in Finn/IQ chambers",
+      "Day 2 (48h) + Day 4 (96h) ICDRG grading with clinical relevance determination"
+    ],
+    "tables": [
+      {
+        "title": "Patch Test Chamber Preparation & Reading Schedule",
+        "headers": ["Parameter", "Specification / Timing", "Common Error to Avoid", "Clinical Pearl"],
+        "rows": [
+          ["Leave-On Cosmetics", "Test 'as is' in chamber", "Testing fragranced alcohol perfumes occlusively", "Use ROAT for alcohol-based or borderline products"],
+          ["Rinse-Off Cleansers", "Dilute to 1–2% aqueous (or skip occlusion)", "Testing undiluted soap -> irritant burn", "High false-positive irritant risk if undiluted"],
+          ["Reading 1 (48 Hours)", "Remove chambers, mark skin, read after 30 min", "Reading immediately upon tape peel", "Wait 30 min for pressure/tape erythema to clear"],
+          ["Reading 2 (96h) & Day 7", "Mandatory 96h; Day 7 for steroids/metals", "Stopping at 48h only (misses ~30% positives!)", "Corticosteroids & neomycin often peak at Day 4–7"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER patch test unknown industrial chemicals, strong acids/alkalis, or undiluted surfactants — risk of severe chemical necrosis.",
+      "If severe acute vesicular flare ('angry back') develops at 48h, do not label all faint adjacent erythema as true allergies without retesting.",
+      "Systemic prednisone >10–20 mg/day or UV phototherapy within 2 weeks can suppress Type IV patch responses."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Prepare Clear Back & Select Series",
+      "action": "Confirm clear upper back (no potent TCS/UV × 7–14d) and choose Baseline + Targeted/Diluted Own Products.",
+      "detail": "Note that oral antihistamines do not interfere and may be continued.",
+      "linkedTimestamp": "10:15",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Apply Chambers & Keep Dry × 48 Hours",
+      "action": "Place hypoallergenic tape/chambers paravertebrally (avoiding midline spine) and instruct patient to keep back dry and avoid sweating.",
+      "detail": "Mark chamber grid boundaries with surgical skin marker/gentian violet.",
+      "linkedTimestamp": "15:00",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 3,
+      "title": "Read at 48h (+30m), 96h & Perform ROAT if Doubtful",
+      "action": "Grade reactions per ICDRG at 48h and 96h (Day 7 if steroids/neomycin); use 7–14d ROAT for ?+ doubtful products.",
+      "detail": "Always link positive allergens to current/past exposures for relevance.",
+      "linkedTimestamp": "21:00",
+      "linkedPage": 9
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "pt1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Patch Test Setup (Clear Upper Back)",
+          "kind": "entry",
+          "subtitle": "Baseline + Diluted Own Products",
+          "rationale": "Dilute rinse-off products (1–2%) and verify no potent TCS/UV on back.",
+          "pdfSnippet": "Never test undiluted soaps or unknown industrial chemicals.",
+          "linkedPage": 5,
+          "linkedTimestamp": "10:15"
+        }
+      },
+      {
+        "id": "pt2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "48h Removal + 96h Delayed Read",
+          "kind": "decision",
+          "subtitle": "Clear +, ++, +++ vs ?+ / Angry Back?",
+          "rationale": "96h reading catches ~30% of late-reacting metals and steroids.",
+          "pdfSnippet": "Wait 30 min after tape removal before 48h reading.",
+          "linkedPage": 9,
+          "linkedTimestamp": "21:00"
+        }
+      },
+      {
+        "id": "pt3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Doubtful (?+) / Angry Back -> ROAT",
+          "kind": "action",
+          "subtitle": "Retest individually or 14d open ROAT",
+          "rationale": "Avoid false-positive labeling from Excited Skin Syndrome.",
+          "pdfSnippet": "ROAT: apply leave-on product BID to antecubital fossa for 7-14d.",
+          "linkedPage": 12,
+          "linkedTimestamp": "31:30"
+        }
+      },
+      {
+        "id": "pt4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Confirmed ACD -> Safe Product List",
+          "kind": "outcome",
+          "subtitle": "Relevance + Avoidance Counseling",
+          "rationale": "Provide chemical synonyms and safe alternative product database.",
+          "pdfSnippet": "Establish present or past clinical relevance for every positive.",
+          "linkedPage": 12,
+          "linkedTimestamp": "34:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "pte1-2", "source": "pt1", "target": "pt2", "condition": "neutral" },
+      { "id": "pte2-3", "source": "pt2", "target": "pt3", "label": "Doubtful/Angry", "condition": "no" },
+      { "id": "pte2-4", "source": "pt2", "target": "pt4", "label": "True Positive", "condition": "yes" }
+    ]
+  }
+}

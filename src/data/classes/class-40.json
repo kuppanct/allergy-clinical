@@ -1,0 +1,134 @@
+{
+  "id": "class-40",
+  "number": 40,
+  "title": "Atopic Allergy: Clinical Phenotyping & Diagnostic Workflow (Video)",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["atopy", "phenotyping", "SPT", "sIgE", "comorbidities", "unified-airway"],
+  "summary": "Video-led clinical walkthrough of atopic allergy evaluation: structured exposure history, unified airway comorbidity screening (rhinitis, asthma, eczema, food), selecting SPT vs in vitro sIgE, and translating test results into actionable avoidance, pharmacotherapy, and AIT.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/Atopic Allergy.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Structured Atopic History & Trigger Mapping" },
+      { "time": "10:15", "label": "Unified Airway & Cutaneous Comorbidity Screen" },
+      { "time": "19:30", "label": "Choosing SPT vs Serum sIgE" },
+      { "time": "27:45", "label": "Translating Results into Clinical Care" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "A comprehensive atopic history captures: onset age, seasonality vs perennial pattern, indoor/outdoor triggers, occupation, family atopy, and response to prior antihistamines/steroids.",
+      "Always screen across the atopic triad: ask rhinitis patients about wheeze/dyspnea, and ask asthma patients about nasal congestion, ocular itch, and childhood eczema.",
+      "Match diagnostic modality to patient state: SPT for rapid office results (after 5–7d antihistamine hold); in vitro sIgE when skin is inflamed, dermatographic, or antihistamines cannot be stopped.",
+      "Positive sensitization is clinically meaningful ONLY when it reproduces the patient's real-world exposure timeline."
+    ],
+    "diagnosticCriteria": [
+      "Reproducible symptom flare upon defined allergen exposure (seasonal pollen, indoor HDM/pet, food, venom)",
+      "Objective IgE confirmation via SPT (wheal ≥3 mm) or ImmunoCAP sIgE (≥0.35 kUA/L)",
+      "Exclusion of non-allergic mimics (NAR, irritant dermatitis, non-eosinophilic asthma)"
+    ],
+    "tables": [
+      {
+        "title": "Clinical Clues Separating Atopic vs Non-Atopic Presentations",
+        "headers": ["Feature", "Supports Atopic (IgE)", "Suggests Non-Atopic Mimic", "Next Diagnostic Step"],
+        "rows": [
+          ["Onset & Family History", "Childhood/young adult; + family atopy", "Late adult onset; negative family history", "Targeted SPT or sIgE"],
+          ["Dominant Symptoms", "Pruritus, sneezing, watery rhinorrhea, hives", "Purulence, pain, anosmia, isolated block", "DNE / CT if structural or unilateral"],
+          ["Trigger Pattern", "Dust, pets, specific seasons, foods", "Cold air, perfumes, smoke, weather shifts", "Evaluate NAR / Vasomotor / Irritant"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Never order broad 60–100 allergen screening panels without a focused history — generates false-positive anxiety and unnecessary avoidance.",
+      "Patients with comorbid asthma + food allergy or severe uncontrolled asthma require prioritized controller optimization and epinephrine readiness."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Structured Exposure & Comorbidity History",
+      "action": "Map symptoms by season, location (home vs work/school), and screen for asthma/rhinitis/AD overlap.",
+      "detail": "Identify whether symptoms are perennial (HDM, pet, cockroach, mold) or seasonal (tree, grass, weed).",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Targeted IgE Confirmation (SPT or sIgE)",
+      "action": "Select regionally relevant allergens and verify antihistamine washout before SPT.",
+      "detail": "Use in vitro sIgE if skin testing is contraindicated.",
+      "linkedTimestamp": "19:30"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Integrated Management & AIT Selection",
+      "action": "Combine allergen avoidance, guideline pharmacotherapy (INCS/ICS/barrier), and AIT for refractory IgE disease.",
+      "detail": "Schedule structured follow-up at 4–8 weeks to assess symptom control.",
+      "linkedTimestamp": "27:45"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "aa1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Atopic Allergy (Video Module)",
+          "kind": "entry",
+          "subtitle": "Trigger History + Triad Screen",
+          "rationale": "Establish clinical probability of IgE-mediated allergy.",
+          "pdfSnippet": "Covered in video chapter 00:00–10:15.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "aa2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Targeted SPT / sIgE Positive & Relevant?",
+          "kind": "decision",
+          "subtitle": "Matches exposure timeline?",
+          "rationale": "Confirm clinical relevance before prescribing avoidance or AIT.",
+          "pdfSnippet": "Covered in video chapter 19:30.",
+          "linkedPage": 1,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "aa3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Pursue Non-Atopic Differential",
+          "kind": "action",
+          "subtitle": "NAR, irritant, or structural workup",
+          "rationale": "Avoid ineffective anti-allergic avoidance if IgE-negative.",
+          "pdfSnippet": "Evaluate non-IgE triggers.",
+          "linkedPage": 1,
+          "linkedTimestamp": "24:00"
+        }
+      },
+      {
+        "id": "aa4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Targeted Avoidance + Controllers + AIT",
+          "kind": "outcome",
+          "subtitle": "Unified airway & barrier plan",
+          "rationale": "Treat all affected atopic organs cohesively.",
+          "pdfSnippet": "Covered in video chapter 27:45.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "aae1-2", "source": "aa1", "target": "aa2", "condition": "neutral" },
+      { "id": "aae2-3", "source": "aa2", "target": "aa3", "label": "Negative", "condition": "no" },
+      { "id": "aae2-4", "source": "aa2", "target": "aa4", "label": "Confirmed", "condition": "yes" }
+    ]
+  }
+}

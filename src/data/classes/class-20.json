@@ -1,0 +1,167 @@
+{
+  "id": "class-20",
+  "number": 20,
+  "title": "In Vitro Testing for Atopic Allergy: sIgE, Total IgE & Basophil Activation",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["in-vitro", "sIgE", "ImmunoCAP", "total-IgE", "BAT", "tryptase"],
+  "summary": "Clinical interpretation and appropriate ordering of in vitro allergy diagnostics: fluorescence enzyme immunoassay (ImmunoCAP) specific IgE, total serum IgE, acute vs baseline serum tryptase, and Basophil Activation Test (BAT), including when to prefer in vitro testing over Skin Prick Testing.",
+  "pdf": {
+    "filePath": "/pdfs/IN VITRO TESTING FOR ATOPIC ALLERGY.pdf",
+    "keyPages": [
+      { "page": 1, "label": "SPT vs In Vitro sIgE Indications" },
+      { "page": 5, "label": "ImmunoCAP Quantitative Interpretation" },
+      { "page": 9, "label": "Total IgE Pitfalls & ABPA" },
+      { "page": 12, "label": "Basophil Activation Test & Tryptase" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/IVD.mp4",
+    "duration": "37:15",
+    "chapters": [
+      { "time": "00:00", "label": "When to Order In Vitro sIgE vs SPT" },
+      { "time": "10:20", "label": "Quantitative kUA/L & Predictive Cutoffs" },
+      { "time": "20:45", "label": "Total IgE, ABPA & Hyper-IgE" },
+      { "time": "29:30", "label": "Serum Tryptase & Basophil Activation Test" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Prefer in vitro sIgE over Skin Prick Testing when patients have: (1) Cannot stop antihistamines/TCAs, (2) Severe dermatographism or widespread eczema on back/arms, or (3) High risk of systemic reaction from SPT.",
+      "Quantitative sIgE (≥0.35 kUA/L, or ≥0.10 kUA/L analytical limit) measures probability of clinical reactivity—higher levels predict likelihood of reaction, NOT necessarily severity.",
+      "Total serum IgE alone has poor sensitivity/specificity for common allergies; its primary diagnostic roles are ABPA (>1000 IU/mL), omalizumab dosing (30–1500 IU/mL), and Hyper-IgE / parasitic workup.",
+      "Different sIgE assay platforms (ImmunoCAP, Immulite, Alex2) are NOT interchangeable — always trend serial values on the same platform."
+    ],
+    "diagnosticCriteria": [
+      "Targeted allergen-specific IgE ordered strictly based on clinical history (avoid undirected multi-food screening panels)",
+      "Sensitization threshold typically ≥0.35 kUA/L (Class 1+); interpret alongside 95% Positive Predictive Value (PPV) cutoffs in pediatric food allergy",
+      "Paired serum tryptase for anaphylaxis: acute (30–120 min) > [1.2 × baseline (>24h) + 2] ng/mL confirms mast-cell degranulation"
+    ],
+    "tables": [
+      {
+        "title": "SPT vs In Vitro Specific IgE & Specialized Assays",
+        "headers": ["Modality", "Primary Advantage", "Key Limitation", "Best Clinical Use"],
+        "rows": [
+          ["Skin Prick Test (SPT)", "Immediate 15-min result, high sensitivity, low cost", "Requires 5–7d antihistamine hold; needs intact skin", "First-line aeroallergen & targeted food/venom workup"],
+          ["In Vitro sIgE (ImmunoCAP)", "Unaffected by antihistamines; safe in severe anaphylaxis/eczema", "Results take days; false (+) from CCD/high total IgE", "Dermatographism, continuous antihistamines, CRD"],
+          ["Total Serum IgE", "Guides omalizumab dosing & ABPA criteria (>1000 IU/mL)", "Poor screening test for atopy; elevated in parasites/smoking", "ABPA, Churg-Strauss, Hyper-IgE, anti-IgE dosing"],
+          ["Basophil Activation (BAT)", "Functional cellular assay; high specificity", "Requires fresh whole blood (<24h); ~10% non-responders", "Equivocal drug/venom/food cases prior to challenge"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Extremely high Total IgE (>2000–5000 IU/mL) can cause non-specific low-level false-positive sIgE results across many foods.",
+      "A negative sIgE (<0.35 kUA/L) does NOT rule out non-IgE allergies (FPIES, EoE, ACD) or drug hypersensitivity.",
+      "Always verify whether a positive plant/insect sIgE is driven by Cross-Reactive Carbohydrate Determinants (CCDs) rather than clinically relevant protein epitopes."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Select SPT vs In Vitro sIgE",
+      "action": "Choose in vitro sIgE if antihistamines cannot be held, skin is inflamed/dermatographic, or severe anaphylaxis risk exists.",
+      "detail": "Document current medications (H1 antihistamines, tricyclic antidepressants, omalizumab) and skin integrity before ordering.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Order Targeted Allergen Panel (Not Shotgun Panels)",
+      "action": "Select specific aeroallergens or foods implicated by clinical history; add CRD when indicated.",
+      "detail": "Use quantitative ImmunoCAP kUA/L values rather than semiquantitative class scores alone.",
+      "linkedTimestamp": "10:20",
+      "linkedPage": 5,
+      "pearls": ["95% PPV food cutoffs (e.g., egg ≥7 kUA/L, milk ≥15 kUA/L, peanut ≥14 kUA/L) help avoid unnecessary challenges."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Interpret Total IgE & Rule Out CCD Interference",
+      "action": "Check Total IgE only for ABPA, omalizumab dosing, or unexplained eosinophilia; screen for CCDs in polysensitized sera.",
+      "detail": "If Total IgE >1000 IU/mL with bronchiectasis and central mucoid impaction, evaluate for Allergic Bronchopulmonary Aspergillosis (ABPA).",
+      "linkedTimestamp": "20:45",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 4,
+      "title": "Acute Tryptase / BAT for Equivocal Cases",
+      "action": "Draw acute tryptase within 30–120 min of suspected anaphylaxis and compare to >24h baseline.",
+      "detail": "Consider Basophil Activation Test (CD63/CD203c) in specialized centers for equivocal perioperative or venom reactions.",
+      "linkedTimestamp": "29:30",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "iv1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected IgE-Mediated Allergy",
+          "kind": "entry",
+          "subtitle": "History-guided allergen selection",
+          "rationale": "Determine whether Skin Prick Testing is feasible or if in vitro sIgE is preferred.",
+          "pdfSnippet": "In vitro testing is unaffected by antihistamines and carries zero systemic reaction risk.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "iv2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "SPT Contraindicated / Impractical?",
+          "kind": "decision",
+          "subtitle": "Antihistamines, eczema, dermatographism?",
+          "rationale": "Proceed directly to in vitro sIgE if SPT cannot be performed safely or accurately.",
+          "pdfSnippet": "Order ImmunoCAP sIgE when skin testing is blocked or unsafe.",
+          "linkedPage": 2,
+          "linkedTimestamp": "04:30"
+        }
+      },
+      {
+        "id": "iv3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Perform Targeted SPT",
+          "kind": "action",
+          "subtitle": "Hold H1 blockers 5–7d; 15-min read",
+          "rationale": "SPT offers rapid bedside results with high sensitivity.",
+          "pdfSnippet": "Wheal ≥3 mm above negative saline control = positive sensitization.",
+          "linkedPage": 3,
+          "linkedTimestamp": "07:00"
+        }
+      },
+      {
+        "id": "iv4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Quantitative sIgE (kUA/L) + CRD",
+          "kind": "action",
+          "subtitle": "Compare against 95% PPV & components",
+          "rationale": "Evaluate quantitative kUA/L and molecular components to separate true allergy from cross-reactivity.",
+          "pdfSnippet": "sIgE ≥0.35 kUA/L indicates sensitization; correlate with clinical history.",
+          "linkedPage": 5,
+          "linkedTimestamp": "10:20"
+        }
+      },
+      {
+        "id": "iv5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Equivocal or Polysensitized?",
+          "kind": "outcome",
+          "subtitle": "Consider CCDs, BAT, or Supervised Challenge",
+          "rationale": "Use component testing, BAT, or supervised challenge to prevent false-positive dietary/drug restrictions.",
+          "pdfSnippet": "Never diagnose clinical allergy from lab sensitization alone without history/challenge.",
+          "linkedPage": 12,
+          "linkedTimestamp": "29:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ive1-2", "source": "iv1", "target": "iv2", "condition": "neutral" },
+      { "id": "ive2-3", "source": "iv2", "target": "iv3", "label": "SPT OK", "condition": "no" },
+      { "id": "ive2-4", "source": "iv2", "target": "iv4", "label": "Use In Vitro", "condition": "yes" },
+      { "id": "ive4-5", "source": "iv4", "target": "iv5", "condition": "neutral" }
+    ]
+  }
+}

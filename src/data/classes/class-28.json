@@ -1,0 +1,143 @@
+{
+  "id": "class-28",
+  "number": 28,
+  "title": "Paediatric Asthma: Preschool Wheeze, GINA ≤5 & 6–11 Yr Protocols",
+  "module": "lower-airway",
+  "tags": ["paediatric-asthma", "preschool-wheeze", "GINA", "spacer", "ICS", "growth-velocity"],
+  "summary": "Age-stratified point-of-care management of paediatric asthma (≤5 years and 6–11 years): differentiating viral-triggered preschool wheeze from persistent atopic asthma (modified API), spacer/face-mask delivery, GINA stepwise ICS dosing, and monitoring linear growth velocity.",
+  "pdf": {
+    "filePath": "/pdfs/Paediatric Asthma.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Preschool Wheeze & Modified API" },
+      { "page": 5, "label": "GINA ≤5 Yrs & 6–11 Yrs Stepwise Ladder" },
+      { "page": 9, "label": "Spacer + Mask Age-Specific Technique" },
+      { "page": 12, "label": "Growth Velocity & Severe Pediatric Asthma" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Pediatric Asthma.mp4",
+    "duration": "44:00",
+    "chapters": [
+      { "time": "00:00", "label": "Preschool Wheeze Phenotypes & mAPI" },
+      { "time": "11:30", "label": "GINA Stepwise Therapy (≤5 vs 6–11 Yrs)" },
+      { "time": "23:00", "label": "Spacer, Mask vs Mouthpiece & Adherence" },
+      { "time": "34:15", "label": "Linear Growth & Pediatric Biologics" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "In children ≤5 years, diagnosis rests on symptom pattern (recurrent wheeze/cough with exercise/laughing/crying, >10d viral colds, atopic history, and response to 2–3 month low-dose ICS trial) since routine spirometry is unreliable.",
+      "GINA 6–11 years Track 1 / Preferred: As-needed low-dose ICS-formoterol MART (Steps 3–4) or taking ICS whenever SABA is taken (Steps 1–2) to prevent severe exacerbations.",
+      "Age-appropriate delivery: <4 years = pMDI + Valved Holding Chamber (spacer) + tightly sealed Face Mask; ≥4–6 years = pMDI + Spacer + Mouthpiece (or DPI if adequate inspiratory flow).",
+      "Measure standing height/stadiometer every 6 months on chronic ICS; low-dose ICS causes only a minimal (~0.5–1 cm) non-progressive early velocity dip while uncontrolled asthma impairs growth far more."
+    ],
+    "diagnosticCriteria": [
+      "Recurrent episodes of wheeze, dyspnea, or dry cough (especially nocturnal or exercise/laughing-triggered)",
+      "Modified Asthma Predictive Index (mAPI) in children ≤3 yrs: ≥4 wheezing episodes/yr + 1 Major (parental asthma, AD, aeroallergen sensitization) OR 2 Minor (milk/egg/peanut sensitization, wheezing apart from colds, eosinophils ≥4%)",
+      "Objective spirometry (FEV1/FVC <0.85–0.90 + ≥12% BD reversibility) once child is ≥5–6 years"
+    ],
+    "tables": [
+      {
+        "title": "Paediatric Asthma Delivery Device & GINA Stepwise Matrix",
+        "headers": ["Age Group", "Preferred Delivery", "Step 1–2", "Step 3–4"],
+        "rows": [
+          ["≤ 5 Years", "pMDI + Spacer + Face Mask (mouthpiece ≥4 yrs)", "PRN SABA; consider short-course ICS at URI onset", "Daily low-dose ICS (budesonide/fluticasone); double if uncontrolled"],
+          ["6–11 Years", "pMDI + Spacer + Mouthpiece (or DPI)", "Low-dose ICS whenever SABA taken (or daily low ICS)", "Low-dose ICS-formoterol MART OR Medium ICS-LABA"],
+          ["≥ 12 Years", "DPI or pMDI + Spacer", "PRN low-dose ICS-formoterol (Track 1)", "Low/Medium-dose ICS-formoterol MART; Step 5 Biologic"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Do NOT use nebulizers routinely over pMDI + spacer for mild-moderate pediatric asthma — pMDI + spacer is equally effective, faster, and causes fewer systemic side effects.",
+      "Montelukast carries an FDA boxed warning for neuropsychiatric events (agitation, nightmares, depression, suicidality) — counsel parents explicitly and prefer low-dose ICS.",
+      "Failure to thrive, digital clubbing, neonatal onset, or wet productive cough is NOT asthma — investigate CF, PCD, PBB, or foreign body."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Phenotype Preschool Wheeze & Check mAPI",
+      "action": "Assess wheeze triggers (viral-only vs multi-trigger), personal/parental atopy, and exclude red-flag mimics.",
+      "detail": "Initiate a 2–3 month diagnostic trial of daily low-dose ICS if mAPI is positive or episodes are frequent/severe; stop if no clear benefit.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Select Age-Matched Spacer & GINA Step",
+      "action": "Prescribe pMDI + spacer (mask <4 yrs; mouthpiece ≥4 yrs) and GINA-appropriate ICS regimen.",
+      "detail": "Demonstrate slow tidal breathing (5–6 breaths per actuation through spacer) in clinic.",
+      "linkedTimestamp": "23:00",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 3,
+      "title": "Monitor Growth Velocity & Biologic Eligibility",
+      "action": "Plot height every 6 months; step down ICS to lowest effective dose once stable for 3–6 months.",
+      "detail": "For severe uncontrolled Type 2 pediatric asthma (≥6 yrs), evaluate for dupilumab, omalizumab, or mepolizumab.",
+      "linkedTimestamp": "34:15",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "pa1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Recurrent Paediatric Wheeze / Cough",
+          "kind": "entry",
+          "subtitle": "Age ≤5 yrs (mAPI) vs 6–11 yrs (Spirometry)",
+          "rationale": "Assess atopy, trigger pattern, and exclude non-asthma red flags.",
+          "pdfSnippet": "Positive mAPI predicts persistent childhood asthma.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "pa2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Frequent Wheeze / Severe Exacerbations?",
+          "kind": "decision",
+          "subtitle": "≥2–3 episodes/yr or interval symptoms?",
+          "rationale": "Determines need for daily low-dose ICS controller vs intermittent therapy.",
+          "pdfSnippet": "Start 3-month low-dose ICS trial in frequent preschool wheeze.",
+          "linkedPage": 5,
+          "linkedTimestamp": "11:30"
+        }
+      },
+      {
+        "id": "pa3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Mild Episodic: PRN SABA + ICS at URI",
+          "kind": "action",
+          "subtitle": "Spacer + Mask (<4y) / Mouthpiece (≥4y)",
+          "rationale": "Educate on action plan and monitor interval symptoms.",
+          "pdfSnippet": "pMDI + spacer is preferred over nebulizer.",
+          "linkedPage": 9,
+          "linkedTimestamp": "23:00"
+        }
+      },
+      {
+        "id": "pa4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Daily Low-Dose ICS / 6–11y MART",
+          "kind": "outcome",
+          "subtitle": "Check height q6m; Biologic if Step 5",
+          "rationale": "Titrate to lowest effective ICS dose and monitor linear growth.",
+          "pdfSnippet": "Counsel on montelukast neuropsychiatric warning if ever used.",
+          "linkedPage": 12,
+          "linkedTimestamp": "34:15"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "pae1-2", "source": "pa1", "target": "pa2", "condition": "neutral" },
+      { "id": "pae2-3", "source": "pa2", "target": "pa3", "label": "Mild/Rare", "condition": "neutral" },
+      { "id": "pae2-4", "source": "pa2", "target": "pa4", "label": "Persistent", "condition": "yes" }
+    ]
+  }
+}

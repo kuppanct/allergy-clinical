@@ -1,0 +1,182 @@
+{
+  "id": "class-06",
+  "number": 6,
+  "title": "Allergic Diseases of the Eye: SAC/PAC, VKC, AKC & GPC",
+  "module": "cutaneous-ocular",
+  "tags": ["ocular-allergy", "conjunctivitis", "VKC", "AKC", "olopatadine", "cornea"],
+  "summary": "Point-of-care differentiation and stepwise treatment of ocular allergy: separating benign Seasonal/Perennial Allergic Conjunctivitis (SAC/PAC) from sight-threatening Vernal (VKC) and Atopic Keratoconjunctivitis (AKC), dual-acting antihistamine/mast-cell stabilizers, and steroid-sparing immunomodulators.",
+  "pdf": {
+    "filePath": "/pdfs/Allergic Diseases of the Eye.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Ocular Allergy Classification" },
+      { "page": 5, "label": "VKC vs AKC Corneal Complications" },
+      { "page": 9, "label": "Dual-Acting Topical Drops & Steroids" },
+      { "page": 13, "label": "Cyclosporine & Tacrolimus Stewardship" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Allergic Diseases of the Eye.mp4",
+    "duration": "41:10",
+    "chapters": [
+      { "time": "00:00", "label": "SAC & PAC Presentation" },
+      { "time": "11:00", "label": "Vernal Keratoconjunctivitis (VKC)" },
+      { "time": "22:30", "label": "Atopic Keratoconjunctivitis (AKC) & GPC" },
+      { "time": "32:15", "label": "Topical Steroid Risks & Immunomodulators" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Itching is the hallmark symptom of allergic conjunctivitis — if ocular itching is absent, reconsider dry eye, infectious conjunctivitis, or uveitis.",
+      "First-line pharmacotherapy for SAC/PAC is dual-acting topical antihistamine + mast-cell stabilizer (olopatadine 0.1–0.2%, ketotifen, alcaftadine) + preservative-free artificial tears.",
+      "Vernal Keratoconjunctivitis (VKC) affects young boys in warm climates with giant cobblestone papillae, Horner-Trantas dots, and risk of corneal shield ulcers.",
+      "Atopic Keratoconjunctivitis (AKC) occurs in adults with atopic dermatitis; chronic eyelid eczema, symblepharon, and corneal neovascularization can cause permanent vision loss."
+    ],
+    "diagnosticCriteria": [
+      "Bilateral ocular pruritus, tearing, chemosis, and watery/mucoid discharge (avoiding purulent crusting)",
+      "Evert upper tarsal conjunctiva to inspect for fine papillae (SAC/PAC) vs giant cobblestone papillae (VKC/GPC)",
+      "Fluorescein slit-lamp stain when photophobia or pain is present to exclude corneal epithelial defects or shield ulcers"
+    ],
+    "tables": [
+      {
+        "title": "Ocular Allergy Phenotypes & Sight-Threatening Risk",
+        "headers": ["Phenotype", "Typical Patient", "Key Slit-Lamp Signs", "First-Line / Escalation"],
+        "rows": [
+          ["SAC / PAC", "All ages, seasonal/indoor triggers", "Bilateral chemosis, fine tarsal papillae", "Dual-acting drop (olopatadine) + cold compress"],
+          ["VKC", "Boys 5–15 yrs, warm/dry season", "Giant cobblestone papillae, Horner-Trantas dots, shield ulcer", "Dual-acting + short pulse loteprednol; CsA 0.05–0.1%"],
+          ["AKC", "Adults with chronic atopic dermatitis", "Thickened lichenified lids, lower fornix scarring, keratoconus", "Lid hygiene + topical tacrolimus 0.03% / CsA + ophtho"],
+          ["GPC", "Contact lens / ocular prosthesis wearers", "Upper tarsal giant papillae, mucus strands, lens intolerance", "Lens holiday / daily disposables + mast-cell stabilizer"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Photophobia, severe ocular pain, decreased visual acuity, or corneal opacity = corneal ulcer/keratitis — urgent Ophthalmology referral.",
+      "NEVER prescribe unmonitored topical ocular corticosteroids (risk of steroid-induced glaucoma, cataracts, and HSV keratitis reactivation).",
+      "Oral antihistamines dry the tear film and can paradoxically worsen ocular surface irritation in PAC/AKC."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm Pruritus & Screen for Sight-Threatening Signs",
+      "action": "Verify bilateral itching and rule out photophobia, severe pain, blurred vision, or unilateral purulence.",
+      "detail": "Check visual acuity and inspect cornea with penlight/fluorescein if available. Photophobia or pain requires urgent slit-lamp evaluation.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1,
+      "redFlags": ["Unilateral red eye with photophobia or ciliary flush is NOT simple allergic conjunctivitis."]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Evert Upper Eyelid & Classify Phenotype",
+      "action": "Distinguish SAC/PAC from VKC (cobblestone papillae, Trantas dots), AKC (lid eczema), and GPC.",
+      "detail": "In VKC/AKC, examine the superior limbus for gelatinous Horner-Trantas dots and the upper tarsus for >1 mm papillae.",
+      "linkedTimestamp": "11:00",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 3,
+      "title": "Initiate Dual-Acting Drops & Tear Dilution",
+      "action": "Prescribe olopatadine/ketotifen drops + chilled preservative-free artificial tears + cold compresses.",
+      "detail": "Chilled artificial tears dilute allergens and inflammatory mediators on the ocular surface; advise against eye rubbing (keratoconus risk).",
+      "linkedTimestamp": "22:30",
+      "linkedPage": 9,
+      "pearls": ["Chronic eye rubbing in VKC/AKC is strongly associated with keratoconus."]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Steroid-Sparing Immunomodulation (VKC/AKC)",
+      "action": "Use short-pulse soft steroids (loteprednol/fluorometholone) for acute flares and transition to topical cyclosporine or tacrolimus.",
+      "detail": "Coordinate with ophthalmology for intraocular pressure (IOP) checks whenever topical steroids exceed 7–10 days.",
+      "linkedTimestamp": "32:15",
+      "linkedPage": 13
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "oc1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Bilateral Pruritic Red Eye",
+          "kind": "entry",
+          "subtitle": "Itching + tearing / mucoid discharge",
+          "rationale": "Confirm ocular pruritus and inspect eyelids, tarsal conjunctiva, and cornea.",
+          "pdfSnippet": "Pruritus is the cardinal symptom separating allergic from infectious/dry-eye conjunctivitis.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "oc2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Visual Red Flags Present?",
+          "kind": "decision",
+          "subtitle": "Photophobia, pain, vision loss, shield ulcer?",
+          "rationale": "Corneal involvement or severe VKC/AKC requires urgent ophthalmology slit-lamp exam.",
+          "pdfSnippet": "Photophobia, pain, or decreased acuity mandates urgent ophthalmic evaluation.",
+          "linkedPage": 5,
+          "linkedTimestamp": "11:00"
+        }
+      },
+      {
+        "id": "oc3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent Ophthalmology Referral",
+          "kind": "alert",
+          "subtitle": "Slit-lamp + IOP + Corneal Shield Ulcer Care",
+          "rationale": "Rule out HSV keratitis, bacterial ulcer, or VKC shield ulcer before any steroid drops.",
+          "pdfSnippet": "Topical steroids without slit-lamp exam risk HSV perforation and glaucoma.",
+          "linkedPage": 11,
+          "linkedTimestamp": "32:15"
+        }
+      },
+      {
+        "id": "oc4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "SAC / PAC / Mild GPC?",
+          "kind": "decision",
+          "subtitle": "No giant papillae or corneal signs",
+          "rationale": "Uncomplicated SAC/PAC responds rapidly to dual-acting antihistamine/mast-cell stabilizer drops.",
+          "pdfSnippet": "Olopatadine/ketotifen + chilled preservative-free tears + stop eye rubbing.",
+          "linkedPage": 9,
+          "linkedTimestamp": "22:30"
+        }
+      },
+      {
+        "id": "oc5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Dual-Acting Drop + Cold Compress",
+          "kind": "outcome",
+          "subtitle": "Olopatadine / Ketotifen + Artificial Tears",
+          "rationale": "Provides both rapid H1 relief and mast-cell stabilization; treat concomitant allergic rhinitis with INCS.",
+          "pdfSnippet": "Intranasal corticosteroids also improve reflex naso-ocular symptoms.",
+          "linkedPage": 9,
+          "linkedTimestamp": "25:00"
+        }
+      },
+      {
+        "id": "oc6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "VKC / AKC: Topical CsA / Tacrolimus",
+          "kind": "action",
+          "subtitle": "Short pulse loteprednol + steroid-sparing",
+          "rationale": "Cyclosporine 0.05–0.1% or tacrolimus 0.03% prevents steroid glaucoma while controlling giant papillae.",
+          "pdfSnippet": "Topical calcineurin inhibitors are the cornerstone of chronic VKC/AKC maintenance.",
+          "linkedPage": 13,
+          "linkedTimestamp": "35:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "oce1-2", "source": "oc1", "target": "oc2", "condition": "neutral" },
+      { "id": "oce2-3", "source": "oc2", "target": "oc3", "label": "Yes", "condition": "no" },
+      { "id": "oce2-4", "source": "oc2", "target": "oc4", "label": "No", "condition": "yes" },
+      { "id": "oce4-5", "source": "oc4", "target": "oc5", "label": "SAC/PAC", "condition": "yes" },
+      { "id": "oce4-6", "source": "oc4", "target": "oc6", "label": "VKC/AKC", "condition": "no" }
+    ]
+  }
+}

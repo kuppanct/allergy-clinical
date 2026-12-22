@@ -1,0 +1,144 @@
+{
+  "id": "class-31",
+  "number": 31,
+  "title": "Pathophysiology of Allergy: Gell & Coombs Types I–IV & Alarmins",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["pathophysiology", "Gell-Coombs", "Type-I", "Type-IV", "mast-cell", "eosinophil"],
+  "summary": "Mechanistic foundation of hypersensitivity reactions (Gell & Coombs Types I–IV) and epithelial alarmin signaling (TSLP, IL-33, IL-25): connecting cellular pathways (IgE/FcεRI, cytotoxic, immune-complex, T-cell) directly to bedside diagnostics and targeted biologics.",
+  "pdf": {
+    "filePath": "/pdfs/Pathophysiology of Allergy.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Gell & Coombs I–IV Classification" },
+      { "page": 5, "label": "Type I IgE Cross-Linking & Mediators" },
+      { "page": 9, "label": "Type II & III Drug/Serum Reactions" },
+      { "page": 12, "label": "Type IV (a–d) T-Cell Endotypes" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Pathophysiology of Allergy.mp4",
+    "duration": "42:00",
+    "chapters": [
+      { "time": "00:00", "label": "Overview of Gell & Coombs Types I–IV" },
+      { "time": "11:15", "label": "Type I: FcεRI Cross-Linking & Mast Cell Degranulation" },
+      { "time": "22:30", "label": "Type II & Type III (Serum Sickness / Hypersensitivity Pneumonitis)" },
+      { "time": "32:00", "label": "Type IVa–IVd Delayed Hypersensitivity" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Type I (Immediate IgE-mediated): Allergen cross-links ≥2 IgE molecules bound to high-affinity FcεRI on mast cells/basophils -> rapid Ca2+ influx -> histamine/tryptase release (early) + leukotrienes/prostaglandins/cytokines (late).",
+      "Type II (Cytotoxic IgG/IgM): Antibody-mediated cell destruction (e.g., penicillin-induced hemolytic anemia, drug-induced thrombocytopenia); Coombs test positive.",
+      "Type III (Immune Complex IgG/IgM): Soluble antigen-antibody complexes deposit in vessels/alveoli and activate complement (C3a/C5a) -> Serum Sickness, Arthus reaction, acute Hypersensitivity Pneumonitis.",
+      "Type IV (Delayed T-Cell, 24–72h+): IVa Th1/macrophage (PPD, ACD), IVb Th2/eosinophil (DRESS, chronic asthma), IVc CD8+ perforin/granzyme (SJS/TEN), IVd Th17/neutrophil/CXCL8 (AGEP)."
+    ],
+    "diagnosticCriteria": [
+      "Match clinical latency and morphology to Gell & Coombs mechanism before selecting diagnostic tests",
+      "Type I (<1–2h): SPT, sIgE, acute serum tryptase",
+      "Type IV (24–72h+): Patch testing (for ACD/non-SCAR) — NEVER challenge/patch SJS/TEN (IVc) or DRESS (IVb)"
+    ],
+    "tables": [
+      {
+        "title": "Gell & Coombs Hypersensitivity Mechanisms & Bedside Diagnostics",
+        "headers": ["Type", "Immune Effector", "Prototype Clinical Syndromes", "Diagnostic Test"],
+        "rows": [
+          ["Type I", "IgE + Mast cell / Basophil (FcεRI)", "Anaphylaxis, Allergic Rhinitis, Food Allergy", "SPT, ImmunoCAP sIgE, Acute Tryptase"],
+          ["Type II", "IgG / IgM against cell-surface Ag", "Drug-induced hemolytic anemia / thrombocytopenia", "Direct Antiglobulin (Coombs), anti-platelet Ab"],
+          ["Type III", "Circulating Immune Complexes + C'", "Serum Sickness, Arthus reaction, Acute HP", "Low C3/C4, Precipitins (HP), Biopsy"],
+          ["Type IVa–d", "CD4+ / CD8+ T cells (no IgE)", "ACD (IVa), DRESS (IVb), SJS/TEN (IVc), AGEP (IVd)", "Patch Test (ACD); NEVER test/challenge SCAR"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Ordering Skin Prick Testing or sIgE for Type II, III, or IV reactions (e.g., ACD, serum sickness, DRESS, SJS/TEN) yields false-negative results and delays correct diagnosis.",
+      "Type IVc (SJS/TEN) and Type IVb (DRESS) carry high mortality — immediate culprit withdrawal is the single most critical intervention.",
+      "Mast-cell degranulation can also occur via non-IgE MRGPRX2 receptor activation (fluoroquinolones, vancomycin, opioids, atracurium) — clinically mimicking Type I anaphylaxis."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Map Latency & Morphology to Gell & Coombs Type",
+      "action": "Use onset timing (<2h vs days–weeks) and target tissue to identify Type I, II, III, IV, or MRGPRX2.",
+      "detail": "Remember that MRGPRX2 pseudo-allergy (e.g., vancomycin flushing) mimics Type I without prior sensitization or positive sIgE.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Select Mechanism-Appropriate Diagnostic Test",
+      "action": "Use SPT/sIgE/tryptase for Type I; Coombs for Type II; complement/precipitins for Type III; Patch test for Type IVa.",
+      "detail": "Avoid SPT/challenge in Type II, III, and severe Type IV (SCAR) syndromes.",
+      "linkedTimestamp": "22:30",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 3,
+      "title": "Align Targeted Biologic or Small-Molecule Therapy",
+      "action": "Match Type 2 endotypes to anti-IgE, anti-IL-4Rα, anti-IL-5/5R, or anti-TSLP when standard therapy fails.",
+      "detail": "Inhibiting upstream epithelial alarmins (TSLP) blocks both allergic and non-allergic Type 2 cascades.",
+      "linkedTimestamp": "32:00",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "pp1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Immune Hypersensitivity Presentation",
+          "kind": "entry",
+          "subtitle": "Classify Latency & Tissue Target",
+          "rationale": "Select diagnostic strategy based on Gell & Coombs mechanism.",
+          "pdfSnippet": "Type I is immediate IgE; Type IV is delayed T-cell mediated.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "pp2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Immediate (<2h) vs Delayed (>6h–Weeks)?",
+          "kind": "decision",
+          "subtitle": "Type I / MRGPRX2 vs Type II / III / IV",
+          "rationale": "IgE tests only apply to immediate Type I reactions.",
+          "pdfSnippet": "Non-IgE reactions will be negative on SPT and ImmunoCAP.",
+          "linkedPage": 5,
+          "linkedTimestamp": "11:15"
+        }
+      },
+      {
+        "id": "pp3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Immediate: SPT / sIgE / Tryptase",
+          "kind": "action",
+          "subtitle": "Check FcεRI vs MRGPRX2",
+          "rationale": "Confirm IgE sensitization or direct mast-cell activation.",
+          "pdfSnippet": "Acute tryptase confirms mast-cell degranulation.",
+          "linkedPage": 5,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "pp4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Delayed: Coombs / C3-C4 / Patch (No SCAR)",
+          "kind": "outcome",
+          "subtitle": "Stop culprit immediately if Type II/III/SCAR",
+          "rationale": "Match diagnostic tool to Type II, III, or IV mechanism safely.",
+          "pdfSnippet": "Never challenge or skin-test SJS/TEN or DRESS.",
+          "linkedPage": 12,
+          "linkedTimestamp": "32:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ppe1-2", "source": "pp1", "target": "pp2", "condition": "neutral" },
+      { "id": "ppe2-3", "source": "pp2", "target": "pp3", "label": "Immediate", "condition": "yes" },
+      { "id": "ppe2-4", "source": "pp2", "target": "pp4", "label": "Delayed", "condition": "no" }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "class-16",
+  "number": 16,
+  "title": "Drug Allergy & Its Management: Risk Stratification & Delabeling",
+  "module": "emergency-acute",
+  "tags": ["drug-allergy", "penicillin", "PEN-FAST", "SCAR", "desensitization", "challenge"],
+  "summary": "Systematic clinical approach to adverse drug reactions: distinguishing immediate IgE-mediated vs delayed T-cell reactions, screening for Severe Cutaneous Adverse Reactions (SCAR), applying PEN-FAST for penicillin delabeling, and executing graded drug challenges or rapid desensitization.",
+  "pdf": {
+    "filePath": "/pdfs/Drug Allergy & its Management.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Gell & Coombs Drug Hypersensitivity" },
+      { "page": 4, "label": "SCAR Red Flags (SJS/TEN, DRESS, AGEP)" },
+      { "page": 8, "label": "Penicillin Allergy & PEN-FAST" },
+      { "page": 12, "label": "Graded Challenge vs Desensitization" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/DA 26.mp4",
+    "duration": "46:30",
+    "chapters": [
+      { "time": "00:00", "label": "Immediate vs Delayed Drug Reactions" },
+      { "time": "11:45", "label": "SCAR Recognition & Urgent Withdrawal" },
+      { "time": "23:10", "label": "Penicillin Delabeling & Direct Challenge" },
+      { "time": "35:20", "label": "Rapid Drug Desensitization Protocols" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Over 90% of patients carrying a 'penicillin allergy' label are NOT truly allergic and can be safely delabeled via PEN-FAST + direct oral amoxicillin challenge.",
+      "Immediate reactions occur within 1–6 hours (urticaria, angioedema, bronchospasm, anaphylaxis); delayed reactions occur >6 hours to weeks (maculopapular exanthem, DRESS, SJS/TEN).",
+      "Graded drug challenge is a diagnostic test for LOW-risk patients to rule out allergy; Desensitization induces temporary tolerance in TRUE IgE-allergic patients when no alternative exists.",
+      "Cefazolin shares no R1 side chain with penicillins and is safe in virtually all penicillin-allergic patients (except severe SCAR)."
+    ],
+    "diagnosticCriteria": [
+      "Timeline: exact time from first/last dose to symptom onset (immediate <1–6h vs delayed >6h)",
+      "Morphology: urticaria/angioedema vs benign morbilliform rash vs mucosal/blistering/systemic SCAR",
+      "PEN-FAST Score (0–5): ≤5 yrs ago (+2), Anaphylaxis/angioedema OR SCAR (+2), Required treatment (+1); Score <3 = <5% risk"
+    ],
+    "tables": [
+      {
+        "title": "SCAR (Severe Cutaneous Adverse Reactions) Rapid Recognition",
+        "headers": ["Syndrome", "Typical Latency", "Hallmark Clinical & Lab Features", "Action"],
+        "rows": [
+          ["SJS / TEN", "4–28 days", "Mucosal erosions (≥2 sites), dusky targets, Nikolsky (+), epidermal detachment", "STOP drug immediately; burn/ICU care"],
+          ["DRESS", "2–8 weeks", "Fever, facial edema, eosinophilia, atypical lymphs, transaminitis/nephritis", "STOP drug; systemic steroids; avoid re-challenge"],
+          ["AGEP", "1–4 days", "Hundreds of sterile non-follicular pustules on erythema, neutrophilia, fever", "STOP drug; supportive + topical steroids"],
+          ["Serum Sickness", "1–3 weeks", "Fever, urticaria/purpura, arthralgias, lymphadenopathy", "STOP drug; short steroid course if severe"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER perform skin testing, oral challenge, or desensitization in patients with a history of SJS/TEN, DRESS, AGEP, or organ-specific drug toxicity.",
+      "Mucosal involvement (oral, ocular, genital), skin pain, fever, or Nikolsky sign mandates immediate cessation of ALL culprit and non-essential drugs.",
+      "Desensitization tolerance is temporary and lost within 48 hours of stopping the drug — must re-desensitize for future courses."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Timeline & Morphology Classification",
+      "action": "Determine latency from dose to onset (<1–6h immediate vs >6h delayed) and classify rash/systemic signs.",
+      "detail": "Document exact drug name, route, concurrent medications, and whether the patient tolerated the drug on prior or subsequent exposures.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Screen for SCAR & Contraindications",
+      "action": "Check for mucosal erosions, blisters, fever, lymphadenopathy, eosinophilia, or LFT/renal elevation.",
+      "detail": "Any SCAR feature permanently contraindicates re-exposure, challenge, and desensitization for that culprit.",
+      "linkedTimestamp": "11:45",
+      "linkedPage": 4,
+      "redFlags": ["Skin pain + mucosal ulceration = SJS/TEN until proven otherwise."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Risk-Stratify & Delabel (PEN-FAST)",
+      "action": "Score PEN-FAST for penicillin labels; perform direct 1- or 2-step oral amoxicillin challenge if score <3.",
+      "detail": "Patients with distant (>5–10 yr) benign childhood rashes or unknown history can undergo direct oral challenge with 60-minute observation.",
+      "linkedTimestamp": "23:10",
+      "linkedPage": 8,
+      "pearls": ["Delabeling reduces MRSA, C. difficile, and VRE infections from broad-spectrum alternatives."]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Skin Testing vs Rapid Desensitization",
+      "action": "Perform SPT/IDT for high-risk immediate reactions; use 12-step desensitization if true allergy & no alternative.",
+      "detail": "Desensitization starts at 1:1000–1:10,000 target dose and doubles every 15 minutes in a monitored setting.",
+      "linkedTimestamp": "35:20",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "da1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Drug Hypersensitivity",
+          "kind": "entry",
+          "subtitle": "History, Latency & Drug Timeline",
+          "rationale": "Separate predictable Type A side effects from immune-mediated Type B hypersensitivity.",
+          "pdfSnippet": "Record exact latency (hours vs days/weeks) and mucocutaneous morphology.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "da2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "SCAR Features Present?",
+          "kind": "decision",
+          "subtitle": "Mucosal erosions, blisters, fever, DRESS?",
+          "rationale": "Any severe cutaneous adverse reaction mandates immediate permanent drug avoidance.",
+          "pdfSnippet": "SCAR (SJS/TEN, DRESS, AGEP): absolute contraindication to re-challenge or desensitization.",
+          "linkedPage": 4,
+          "linkedTimestamp": "11:45"
+        }
+      },
+      {
+        "id": "da3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "STOP Drug & Permanent Avoidance",
+          "kind": "alert",
+          "subtitle": "Urgent inpatient/burn care if SJS/TEN",
+          "rationale": "Withdraw all suspect agents immediately, check CBC/CMP, and issue medical alert.",
+          "pdfSnippet": "Never re-challenge or desensitize SCAR.",
+          "linkedPage": 4,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "da4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Immediate Risk (PEN-FAST / SPT)?",
+          "kind": "decision",
+          "subtitle": "Low risk (<3) vs High risk (≥3 / Anaphylaxis)",
+          "rationale": "Low-risk benign reactions can proceed directly to supervised oral challenge.",
+          "pdfSnippet": "PEN-FAST <3 has >96% negative predictive value for penicillin allergy.",
+          "linkedPage": 8,
+          "linkedTimestamp": "23:10"
+        }
+      },
+      {
+        "id": "da5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Direct Graded Oral Challenge",
+          "kind": "action",
+          "subtitle": "Observe 60 min -> Delabel if negative",
+          "rationale": "Single- or 2-step oral challenge safely removes inaccurate allergy labels.",
+          "pdfSnippet": "Direct amoxicillin challenge (250–500 mg) with 60-min monitoring.",
+          "linkedPage": 10,
+          "linkedTimestamp": "27:00"
+        }
+      },
+      {
+        "id": "da6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "SPT/IDT -> Alternative or Desensitize",
+          "kind": "action",
+          "subtitle": "12-step rapid desensitization if essential",
+          "rationale": "Use non-cross-reactive alternative or perform ICU/monitored rapid desensitization.",
+          "pdfSnippet": "Desensitization induces temporary tolerance while drug is continuously administered.",
+          "linkedPage": 12,
+          "linkedTimestamp": "35:20"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "dae1-2", "source": "da1", "target": "da2", "condition": "neutral" },
+      { "id": "dae2-3", "source": "da2", "target": "da3", "label": "Yes (SCAR)", "condition": "no" },
+      { "id": "dae2-4", "source": "da2", "target": "da4", "label": "No", "condition": "yes" },
+      { "id": "dae4-5", "source": "da4", "target": "da5", "label": "Low Risk", "condition": "yes" },
+      { "id": "dae4-6", "source": "da4", "target": "da6", "label": "High Risk", "condition": "no" }
+    ]
+  }
+}

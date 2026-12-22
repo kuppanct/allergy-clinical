@@ -1,0 +1,181 @@
+{
+  "id": "class-32",
+  "number": 32,
+  "title": "Pulmonary Function Testing: Spirometry, Reversibility & FeNO",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["PFT", "spirometry", "FEV1", "reversibility", "FeNO", "bronchial-challenge"],
+  "summary": "Systematic interpretation of Pulmonary Function Testing in allergy and asthma: ATS/ERS acceptability & repeatability criteria, obstructive vs restrictive flow-volume loops, bronchodilator reversibility (≥12% and ≥200 mL), FeNO airway inflammation phenotyping, and methacholine challenge.",
+  "pdf": {
+    "filePath": "/pdfs/Pulmonary Function Testing .pdf",
+    "keyPages": [
+      { "page": 1, "label": "ATS/ERS Spirometry Quality Criteria" },
+      { "page": 5, "label": "Obstructive vs Restrictive Patterns" },
+      { "page": 9, "label": "Bronchodilator Reversibility & Challenge" },
+      { "page": 13, "label": "Flow-Volume Loops & FeNO" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/PFT.mp4",
+    "duration": "43:00",
+    "chapters": [
+      { "time": "00:00", "label": "Quality Control: Acceptability & Repeatability" },
+      { "time": "11:15", "label": "Obstructive, Restrictive & Mixed Defects" },
+      { "time": "22:40", "label": "Bronchodilator Response & Methacholine" },
+      { "time": "34:00", "label": "Flow-Volume Loops & FeNO Interpretation" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Always verify ATS/ERS quality before interpreting: ≥3 acceptable maneuvers with the two highest FEV1 and FVC values within ≤150 mL of each other (≤100 mL if FVC ≤1.0 L).",
+      "Airflow obstruction is defined by FEV1/FVC < Lower Limit of Normal (LLN) — or <0.70–0.75 fixed ratio in adults; severity is graded by FEV1 % predicted (GLI reference).",
+      "Positive bronchodilator reversibility (GINA): increase in FEV1 ≥12% AND ≥200 mL from baseline 10–15 minutes after 200–400 mcg salbutamol (albuterol).",
+      "FeNO (Fractional Exhaled Nitric Oxide) >25 ppb (adults) / >20 ppb (children) indicates eosinophilic/IL-13 Type 2 airway inflammation and predicts ICS responsiveness."
+    ],
+    "diagnosticCriteria": [
+      "Obstruction: FEV1/FVC < LLN (or <0.75–0.80 in children/young adults) with concave 'scooped' expiratory flow-volume curve",
+      "Bronchodilator Reversibility: ΔFEV1 ≥12% AND ≥200 mL (or >10% of predicted FEV1 per updated 2021 ATS/ERS)",
+      "Airway Hyperresponsiveness: Methacholine PC20 ≤8 mg/mL (or >10% fall in FEV1 on exercise challenge)"
+    ],
+    "tables": [
+      {
+        "title": "PFT Pattern & Flow-Volume Loop Rapid Interpretation",
+        "headers": ["Pattern", "FEV1 / FVC", "FVC", "TLC (Body Box)", "Key Clinical Examples"],
+        "rows": [
+          ["Obstructive", "Reduced (<LLN)", "Normal or Reduced", "Normal or Increased", "Asthma, COPD, Bronchiectasis"],
+          ["Restrictive", "Normal or High", "Reduced (<LLN)", "Reduced (<LLN)", "ILD, Kyphoscoliosis, Obesity, Neuromuscular"],
+          ["Mixed", "Reduced (<LLN)", "Reduced (<LLN)", "Reduced (<LLN)", "Asthma + ILD, Sarcoidosis, CF"],
+          ["Upper Airway (VCD)", "Variable", "Normal", "Normal", "Flattened inspiratory loop (Vocal Cord Dysfunction)"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "A 'restrictive' pattern on spirometry alone (low FVC with normal FEV1/FVC) can actually be severe air-trapping/pseudorestriction — confirm true restriction with Total Lung Capacity (TLC).",
+      "Flattened inspiratory loop on flow-volume curve in a 'refractory asthma' patient = suspect Vocal Cord Dysfunction (ILO) or fixed extrathoracic tracheal stenosis.",
+      "Hold SABA 4–6h, LABA 12–24h, and LAMA 24–36h before diagnostic bronchodilator reversibility or methacholine challenge."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Verify Pre-Test Holds & ATS/ERS Quality",
+      "action": "Confirm bronchodilator hold times and inspect spirogram for rapid start, no cough/glottis closure, and ≥150 mL repeatability.",
+      "detail": "Back-extrapolated volume (BEV) must be ≤5% of FVC or ≤0.100 L; exhalation should reach plateau.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Classify Pattern (FEV1/FVC & Flow-Volume Loop)",
+      "action": "Check FEV1/FVC against LLN first, then inspect FVC and inspiratory/expiratory loop morphology.",
+      "detail": "Scooped expiratory curve = peripheral obstruction; flattened inspiratory curve = variable extrathoracic obstruction (VCD/ILO).",
+      "linkedTimestamp": "11:15",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 3,
+      "title": "Assess Bronchodilator Reversibility & FeNO",
+      "action": "Administer 400 mcg salbutamol via spacer; repeat spirometry at 15 min and measure FeNO beforehand.",
+      "detail": "FeNO must be measured BEFORE spirometry maneuvers, as forced exhalation transiently lowers exhaled NO.",
+      "linkedTimestamp": "22:40",
+      "linkedPage": 9,
+      "pearls": ["Always perform FeNO measurement BEFORE spirometry."]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Methacholine Challenge / Lung Volumes if Normal",
+      "action": "If baseline spirometry is normal despite asthma symptoms, order methacholine challenge (PC20 <8 mg/mL) or PEF diary.",
+      "detail": "A negative methacholine challenge (PC20 >16 mg/mL) in a symptomatic patient off ICS strongly rules out active asthma.",
+      "linkedTimestamp": "34:00",
+      "linkedPage": 13
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "pf1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Measure FeNO -> Pre-BD Spirometry",
+          "kind": "entry",
+          "subtitle": "Verify ATS/ERS quality & repeatability",
+          "rationale": "Obtain FeNO prior to forced spirometry, then evaluate FEV1/FVC against LLN.",
+          "pdfSnippet": "3 acceptable curves with best two FEV1 & FVC within 150 mL.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "pf2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "FEV1 / FVC < LLN?",
+          "kind": "decision",
+          "subtitle": "Airflow obstruction present?",
+          "rationale": "Separates obstructive airway disease from normal or restrictive physiology.",
+          "pdfSnippet": "FEV1/FVC < LLN defines airflow obstruction.",
+          "linkedPage": 5,
+          "linkedTimestamp": "11:15"
+        }
+      },
+      {
+        "id": "pf3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Obstruction: Post-BD Reversibility",
+          "kind": "action",
+          "subtitle": "400 mcg salbutamol -> ΔFEV1 ≥12% & ≥200 mL",
+          "rationale": "Significant bronchodilator response confirms variable airflow limitation (asthma).",
+          "pdfSnippet": "Positive BD response: ≥12% and ≥200 mL increase in FEV1.",
+          "linkedPage": 9,
+          "linkedTimestamp": "22:40"
+        }
+      },
+      {
+        "id": "pf4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "FVC < LLN or Flattened Loop?",
+          "kind": "decision",
+          "subtitle": "Normal spirometry vs Restriction / VCD",
+          "rationale": "Low FVC requires TLC measurement; flattened inspiratory loop points to VCD.",
+          "pdfSnippet": "Confirm restriction with body plethysmography TLC < LLN.",
+          "linkedPage": 13,
+          "linkedTimestamp": "34:00"
+        }
+      },
+      {
+        "id": "pf5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Normal Spirometry -> Methacholine",
+          "kind": "outcome",
+          "subtitle": "PC20 ≤8 mg/mL = AHR; >16 excludes asthma",
+          "rationale": "High negative predictive value for excluding active asthma when patient is symptomatic.",
+          "pdfSnippet": "Negative methacholine challenge makes active asthma unlikely.",
+          "linkedPage": 10,
+          "linkedTimestamp": "28:00"
+        }
+      },
+      {
+        "id": "pf6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "Low FVC -> TLC; Flat Loop -> Laryngoscopy",
+          "kind": "alert",
+          "subtitle": "Differentiate ILD vs Vocal Cord Dysfunction",
+          "rationale": "Avoid escalating asthma steroids when symptoms stem from VCD or restrictive ILD.",
+          "pdfSnippet": "VCD mimics refractory asthma with inspiratory loop flattening.",
+          "linkedPage": 13,
+          "linkedTimestamp": "37:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "pfe1-2", "source": "pf1", "target": "pf2", "condition": "neutral" },
+      { "id": "pfe2-3", "source": "pf2", "target": "pf3", "label": "Yes", "condition": "yes" },
+      { "id": "pfe2-4", "source": "pf2", "target": "pf4", "label": "No", "condition": "no" },
+      { "id": "pfe4-5", "source": "pf4", "target": "pf5", "label": "Normal", "condition": "yes" },
+      { "id": "pfe4-6", "source": "pf4", "target": "pf6", "label": "Abnormal", "condition": "no" }
+    ]
+  }
+}

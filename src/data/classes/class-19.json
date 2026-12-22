@@ -1,0 +1,144 @@
+{
+  "id": "class-19",
+  "number": 19,
+  "title": "Hematology in Allergy: Eosinophilia, HES & Systemic Mastocytosis",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["eosinophilia", "HES", "EGPA", "mastocytosis", "tryptase", "FIP1L1-PDGFRA"],
+  "summary": "Hematologic evaluation in allergy and immunology: differentiating reactive atopic eosinophilia from Hypereosinophilic Syndrome (HES), EGPA (Churg-Strauss), and Systemic Mastocytosis, with tiered workup (AEC, peripheral smear, vitamin B12, tryptase, FIP1L1-PDGFRA, KIT D816V) and end-organ protection.",
+  "pdf": {
+    "filePath": "/pdfs/Hematology Chapter.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Eosinophil Biology & Severity Grading" },
+      { "page": 5, "label": "Reactive vs Primary Clonal Eosinophilia" },
+      { "page": 9, "label": "HES End-Organ Damage & FIP1L1-PDGFRA" },
+      { "page": 12, "label": "Systemic Mastocytosis & KIT D816V" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Eosinophilia Grading & Secondary Causes" },
+      { "time": "12:00", "label": "HES, EGPA & Systemic Mastocytosis" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Absolute Eosinophil Count (AEC) grading: Mild (500–1500/µL), Moderate (1500–5000/µL), Severe (>5000/µL). Atopy/allergic rhinitis rarely drives AEC >1500/µL — persistent AEC ≥1500/µL requires non-atopic/HES workup.",
+      "Hypereosinophilic Syndrome (HES) is defined by persistent AEC ≥1500/µL (≥2 occasions ≥1 month apart) PLUS eosinophil-mediated end-organ damage (cardiac, pulmonary, skin, GI, neuropathy).",
+      "Always screen persistent hypereosinophilia for FIP1L1-PDGFRA fusion (FISH/RT-PCR, elevated serum B12/tryptase, splenomegaly) because imatinib induces rapid complete remission in PDGFRA-rearranged disease.",
+      "Baseline serum tryptase >20 ng/mL (or >11.4 ng/mL with hereditary alpha-tryptasemia / unprovoked anaphylaxis) warrants evaluation for Systemic Mastocytosis (peripheral blood KIT D816V & bone marrow biopsy)."
+    ],
+    "diagnosticCriteria": [
+      "Calculate Absolute Eosinophil Count (AEC = WBC × % eosinophils) and review peripheral smear for dysplastic/hypogranular eosinophils or blasts",
+      "Exclude secondary causes first: helminth/parasitic infection (Strongyloides serology before steroids!), drug hypersensitivity (DRESS), ABPA, and EGPA (ANCA, sinusitis, mononeuritis multiplex)",
+      "Screen end-organ injury in AEC ≥1500/µL: ECG, troponin, echocardiogram (endomyocardial fibrosis), PFTs/CXR, LFTs"
+    ],
+    "tables": [
+      {
+        "title": "Hypereosinophilia & Mast-Cell Hematologic Workup Matrix",
+        "headers": ["Entity", "Key Lab / Molecular Clue", "Target Organ Risk", "First-Line Therapy"],
+        "rows": [
+          ["Reactive Atopy / Helminth", "AEC usually 500–1500/µL; Strongyloides IgG (+)", "Usually benign; hyperinfection if given steroids", "Treat parasite (ivermectin) / underlying atopy"],
+          ["FIP1L1-PDGFRA Myeloid HES", "High B12, high tryptase, splenomegaly, PDGFRA (+)", "Endomyocardial fibrosis, mural thrombus", "Imatinib 100–400 mg/day (steroid-resistant!)"],
+          ["Lymphocytic / Idiopathic HES", "AEC ≥1500/µL; aberrant T-cell clone (CD3-CD4+)", "Skin, lungs, GI, heart, nerves", "Systemic steroids -> Mepolizumab 300 mg SC q4w"],
+          ["EGPA (Churg-Strauss)", "Asthma + nasal polyps + AEC >1500 + MPO-ANCA (~40%)", "Mononeuritis multiplex, myocarditis, RPGN", "High-dose steroids ± Mepolizumab / Cyclophosphamide"],
+          ["Systemic Mastocytosis", "Baseline tryptase >20 ng/mL, KIT D816V (+), urticaria pigmentosa", "Recurrent severe anaphylaxis (venom!), osteopenia", "H1/H2 blockers + 2× Epi + Avapritinib / Midostaurin"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER start empiric systemic corticosteroids in unexplained hypereosinophilia from endemic regions without ruling out Strongyloides stercoralis — risks fatal Strongyloides hyperinfection syndrome.",
+      "Cardiac troponin elevation or echocardiographic apical thrombus in HES = eosinophilic myocarditis (Loeffler endocarditis) — medical emergency requiring immediate high-dose IV corticosteroids.",
+      "Insect-venom anaphylaxis with hypotensive syncope and NO hives + baseline tryptase >11.4–20 ng/mL = suspect Indolent Systemic Mastocytosis (lifelong venom AIT indicated)."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Calculate AEC & Exclude Parasites / Drugs",
+      "action": "Confirm AEC ≥1500/µL, review medication timeline (DRESS), and send stool O&P + Strongyloides serology.",
+      "detail": "Also check Total IgE (>1000 IU/mL -> ABPA) and ANCA (MPO/PR3 -> EGPA).",
+      "linkedPage": 5,
+      "linkedTimestamp": "00:00",
+      "redFlags": ["Rule out Strongyloides before starting high-dose corticosteroids."]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Screen End-Organ Injury (Heart, Lung, Nerve)",
+      "action": "Order troponin, ECG, echocardiogram, CXR/CT, and neurologic exam for any persistent AEC ≥1500/µL.",
+      "detail": "Eosinophilic cardiac involvement can be clinically silent early before progressing to restrictive cardiomyopathy.",
+      "linkedPage": 9,
+      "linkedTimestamp": "06:00"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Clonal vs Reactive Workup (B12, Tryptase, PDGFRA, KIT)",
+      "action": "Send peripheral blood FIP1L1-PDGFRA FISH/PCR, serum B12, baseline tryptase, and KIT D816V.",
+      "detail": "Refer to Hematology for bone marrow biopsy if clonal myeloid/mast-cell features are present.",
+      "linkedPage": 12,
+      "linkedTimestamp": "12:00"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "hm1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Elevated AEC (≥1500/µL) or High Tryptase",
+          "kind": "entry",
+          "subtitle": "Exclude Drugs, Parasites & ABPA First",
+          "rationale": "Persistent hypereosinophilia >1500/µL is rarely due to simple allergic rhinitis.",
+          "pdfSnippet": "Screen Strongyloides, DRESS, and ABPA before diagnosing primary HES.",
+          "linkedPage": 5,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "hm2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Cardiac / Neurologic Red Flags?",
+          "kind": "decision",
+          "subtitle": "Elevated troponin, echo abnormality, mononeuritis?",
+          "rationale": "End-organ eosinophilic injury requires urgent corticosteroid + hematology intervention.",
+          "pdfSnippet": "Troponin + echo screen for Loeffler eosinophilic myocarditis.",
+          "linkedPage": 9,
+          "linkedTimestamp": "06:00"
+        }
+      },
+      {
+        "id": "hm3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent IV Steroids (+ Ivermectin if endemic)",
+          "kind": "alert",
+          "subtitle": "Protect myocardium & organs",
+          "rationale": "Immediate high-dose corticosteroids prevent irreversible endomyocardial fibrosis.",
+          "pdfSnippet": "Start IV methylprednisolone urgently for eosinophilic myocarditis.",
+          "linkedPage": 9,
+          "linkedTimestamp": "08:00"
+        }
+      },
+      {
+        "id": "hm4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "FIP1L1-PDGFRA / KIT D816V / ANCA",
+          "kind": "action",
+          "subtitle": "Clonal HES vs EGPA vs Mastocytosis",
+          "rationale": "Match targeted molecular or biologic therapy to the underlying driver.",
+          "pdfSnippet": "PDGFRA (+) -> Imatinib; Idiopathic/EGPA -> Mepolizumab; Mastocytosis -> KIT workup.",
+          "linkedPage": 12,
+          "linkedTimestamp": "12:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "hme1-2", "source": "hm1", "target": "hm2", "condition": "neutral" },
+      { "id": "hme2-3", "source": "hm2", "target": "hm3", "label": "Organ Injury", "condition": "no" },
+      { "id": "hme2-4", "source": "hm2", "target": "hm4", "label": "Stable Workup", "condition": "yes" }
+    ]
+  }
+}

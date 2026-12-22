@@ -1,0 +1,182 @@
+{
+  "id": "class-07",
+  "number": 7,
+  "title": "Allergy & Laryngology: Allergic Laryngitis, LPR & Vocal Fold Edema",
+  "module": "upper-airway",
+  "tags": ["laryngitis", "dysphonia", "LPR", "VCD", "stroboscopy", "ICS-dysphonia"],
+  "summary": "Point-of-care evaluation of laryngeal allergy and dysphonia: differentiating Allergic Laryngitis from Laryngopharyngeal Reflux (LPR), Inhaled Corticosteroid (ICS) laryngeal candidiasis/bowing, and Inducible Laryngeal Obstruction (VCD), with videolaryngostroboscopy criteria and targeted voice-sparing therapy.",
+  "pdf": {
+    "filePath": "/pdfs/Allergy & Laryngology.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Allergic Laryngitis & Unified Airway" },
+      { "page": 4, "label": "Laryngoscopic Signs vs LPR" },
+      { "page": 8, "label": "ICS Dysphonia & Spacer Prevention" },
+      { "page": 11, "label": "VCD / ILO & Voice Rehabilitation" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/A.Laryngitis.mp4",
+    "duration": "36:45",
+    "chapters": [
+      { "time": "00:00", "label": "Laryngeal Allergy & Unified Airway" },
+      { "time": "09:50", "label": "Allergic Laryngitis vs LPR on Stroboscopy" },
+      { "time": "19:30", "label": "ICS-Induced Dysphonia & Vocal Fold Bowing" },
+      { "time": "28:10", "label": "Vocal Cord Dysfunction (VCD) & Breathing Retraining" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Allergic laryngitis presents with chronic throat clearing, hoarseness, globus sensation, and sticky thick endolaryngeal mucus — often coexisting with allergic rhinitis or asthma.",
+      "On laryngoscopy, look for pale/edematous vocal folds and thick stringy mucus bridging the glottis (whereas LPR typically shows posterior commissure hypertrophy and arytenoid erythema).",
+      "Inhaled corticosteroids (ICS) can cause steroid-induced vocal fold bowing/myopathy and laryngeal candidiasis; always use a valved holding chamber (spacer) and rinse/gargle after dosing.",
+      "Inducible Laryngeal Obstruction (VCD) causes inspiratory stridor and paradoxical vocal fold adduction during inspiration; treat with laryngeal control breathing exercises, NOT escalating asthma steroids."
+    ],
+    "diagnosticCriteria": [
+      "Chronic/fluctuating dysphonia, throat clearing, or cough correlating with allergen exposure or rhinitis/asthma flares",
+      "Videolaryngoscopy/stroboscopy: diffuse vocal fold edema, thick mucoid strands, and exclusion of structural lesions (nodules, polyps, neoplasm)",
+      "Screen for ICS technique errors, LPR (Reflux Symptom Index >13), and VCD (flattened inspiratory flow-volume loop)"
+    ],
+    "tables": [
+      {
+        "title": "Laryngeal Allergy vs LPR vs ICS Myopathy vs VCD",
+        "headers": ["Condition", "Key Laryngoscopic Finding", "Hallmark Symptom", "Primary Management"],
+        "rows": [
+          ["Allergic Laryngitis", "Pale vocal fold edema + thick sticky mucus", "Throat clearing, fluctuating hoarseness", "INCS + 2nd-gen H1 (avoid drying) + hydration / AIT"],
+          ["Laryngopharyngeal Reflux", "Posterior commissure pachydermia, arytenoid erythema", "Globus, morning hoarseness, post-nasal drip feel", "Alginate / PPI trial + diet & head-of-bed elevation"],
+          ["ICS Dysphonia", "Vocal fold bowing (atrophy) or white candidal plaques", "Breathy weak voice after starting ICS", "Spacer + rinse/gargle; nystatin if candidiasis; ciclesonide"],
+          ["VCD / ILO", "Paradoxical anterior vocal fold adduction on inspiration", "Sudden inspiratory stridor/throat tightness", "Speech-language pathology laryngeal breathing retraining"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Hoarseness persisting >4 weeks (especially in smokers or with otalgia, dysphagia, hemoptysis, or neck mass) MUST undergo laryngoscopy to rule out laryngeal malignancy.",
+      "Inspiratory stridor unresponsive to bronchodilators requires urgent airway assessment to distinguish VCD from true glottic/subglottic stenosis or anaphylaxis.",
+      "Oral first-generation antihistamines dry laryngeal mucosa and worsen vocal fold viscosity and dysphonia."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Voice History & Red-Flag Screen (>4 Wks Hoarseness)",
+      "action": "Assess duration, vocal load, ICS use, reflux triggers, and alarm symptoms (smoking, dysphagia, otalgia, weight loss).",
+      "detail": "Any dysphonia lasting >4 weeks without an obvious acute viral cause warrants direct laryngeal visualization.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1,
+      "redFlags": ["Never treat >4 weeks of unexplained hoarseness empirically without laryngoscopy."]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Videolaryngoscopy / Stroboscopy Differentiation",
+      "action": "Inspect vocal fold mucosa, mucus bridging, posterior commissure, and inspiratory glottic motion.",
+      "detail": "Separate allergic edema/mucus from LPR, candidal plaques, ICS vocal fold bowing, and paradoxical VCD adduction.",
+      "linkedTimestamp": "09:50",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 3,
+      "title": "Optimize Unified Airway & Hydration",
+      "action": "Treat concomitant allergic rhinitis with INCS + saline irrigation; add spacer/rinse for ICS users.",
+      "detail": "Systemic hydration and steam inhalation thin sticky endolaryngeal secretions; avoid drying 1st-gen antihistamines and decongestants.",
+      "linkedTimestamp": "19:30",
+      "linkedPage": 8,
+      "pearls": ["Switching to ciclesonide (prodrug activated in lungs) often resolves ICS-induced dysphonia."]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Targeted SLP / Reflux / AIT Escalation",
+      "action": "Refer VCD to speech-language pathology; add alginate/PPI for LPR; consider AIT if allergen-driven.",
+      "detail": "Laryngeal control therapy achieves >80% symptom resolution in VCD and avoids unnecessary systemic steroid courses.",
+      "linkedTimestamp": "28:10",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "la1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Chronic Dysphonia / Throat Clearing",
+          "kind": "entry",
+          "subtitle": "Assess duration, ICS, & atopy",
+          "rationale": "Evaluate whether laryngeal symptoms exceed 4 weeks or carry red flags.",
+          "pdfSnippet": "Larynx is part of the unified airway; allergic inflammation often coexists with AR/asthma.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "la2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Hoarseness >4 Wks or Alarm Signs?",
+          "kind": "decision",
+          "subtitle": "Smoker, dysphagia, otalgia, stridor?",
+          "rationale": "Mandates direct videolaryngoscopy before empiric allergy/reflux therapy.",
+          "pdfSnippet": "Laryngoscopy is mandatory for persistent dysphonia >4 weeks.",
+          "linkedPage": 4,
+          "linkedTimestamp": "09:50"
+        }
+      },
+      {
+        "id": "la3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent Videolaryngoscopy",
+          "kind": "alert",
+          "subtitle": "Exclude mass, palsy, or stenosis",
+          "rationale": "Visualize vocal folds directly to rule out malignancy or structural lesions.",
+          "pdfSnippet": "Direct visualization separates mass lesions from allergic edema and VCD.",
+          "linkedPage": 4,
+          "linkedTimestamp": "12:00"
+        }
+      },
+      {
+        "id": "la4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Identify Dominant Mechanism",
+          "kind": "decision",
+          "subtitle": "Allergic vs ICS Bowing vs LPR vs VCD",
+          "rationale": "Tailor therapy to the specific laryngeal driver.",
+          "pdfSnippet": "Avoid drying 1st-gen antihistamines in voice professionals.",
+          "linkedPage": 8,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "la5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Allergic / ICS: INCS + Spacer + Hydration",
+          "kind": "action",
+          "subtitle": "Switch to ciclesonide if bowing",
+          "rationale": "Treating nasal inflammation reduces post-nasal throat clearing; spacer prevents ICS myopathy.",
+          "pdfSnippet": "Spacer + rinse-and-spit prevents laryngeal candidiasis.",
+          "linkedPage": 8,
+          "linkedTimestamp": "22:00"
+        }
+      },
+      {
+        "id": "la6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "VCD / LPR: SLP Breathing / Alginate",
+          "kind": "outcome",
+          "subtitle": "Laryngeal control therapy / reflux care",
+          "rationale": "SLP breathing retraining resolves paradoxical vocal fold adduction.",
+          "pdfSnippet": "SLP laryngeal retraining is first-line for VCD.",
+          "linkedPage": 11,
+          "linkedTimestamp": "28:10"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "lae1-2", "source": "la1", "target": "la2", "condition": "neutral" },
+      { "id": "lae2-3", "source": "la2", "target": "la3", "label": "Yes", "condition": "no" },
+      { "id": "lae2-4", "source": "la2", "target": "la4", "label": "No / Cleared", "condition": "yes" },
+      { "id": "lae4-5", "source": "la4", "target": "la5", "label": "Allergic/ICS", "condition": "yes" },
+      { "id": "lae4-6", "source": "la4", "target": "la6", "label": "VCD/LPR", "condition": "neutral" }
+    ]
+  }
+}

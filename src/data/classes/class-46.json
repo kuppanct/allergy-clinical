@@ -1,0 +1,137 @@
+{
+  "id": "class-46",
+  "number": 46,
+  "title": "Local Anesthetic & Perioperative Allergy: Esters, Amides & Challenges",
+  "module": "emergency-acute",
+  "tags": ["local-anesthetic", "lidocaine", "perioperative", "NMBAs", "chlorhexidine", "provocation"],
+  "summary": "Diagnostic and delabeling protocol for suspected Local Anesthetic (LA) and Perioperative hypersensitivity: distinguishing vasovagal/epinephrine/toxicity reactions (<1% true LA IgE allergy), ester vs amide classification, screening hidden perioperative culprits (NMBAs, cefazolin, chlorhexidine, patent blue, latex), and graded SC provocation.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/LA.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "True LA Allergy (<1%) vs Vasovagal / Epinephrine" },
+      { "time": "10:15", "label": "Ester vs Amide Structure & Preservatives" },
+      { "time": "19:30", "label": "Hidden Perioperative Culprits (NMBA, Chlorhexidine)" },
+      { "time": "27:45", "label": "SPT / IDT & Graded Subcutaneous Challenge" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "True IgE-mediated allergy to Local Anesthetics is exceedingly rare (<1% of reported reactions) — most events are vasovagal syncope, endogenous/co-administered epinephrine tachycardia/tremor, or intravascular toxicity.",
+      "Esters (procaine, benzocaine, tetracaine) are metabolized to PABA and cause more contact/allergic reactions; Amides (lidocaine, bupivacaine, mepivacaine, articaine) rarely cause IgE allergy and do NOT cross-react with esters.",
+      "In perioperative anaphylaxis, ALWAYS test all concurrent exposures: Neuromuscular Blocking Agents (rocuronium, succinylcholine — #1 cause in many regions), cefazolin, chlorhexidine, sugammadex, latex, and patent blue dye.",
+      "A negative SPT/IDT followed by a graded subcutaneous challenge with preservative-free, epinephrine-free amide LA (e.g., 0.1 mL -> 0.5 mL -> 1.0 mL at 20-min intervals) safely clears >98% of patients."
+    ],
+    "diagnosticCriteria": [
+      "Review dental/surgical anesthesia record for exact agent, epinephrine co-formulation, latex/chlorhexidine exposure, and onset timing",
+      "Differentiate IgE signs (urticaria, bronchospasm, hypotension) from vasovagal (bradycardia, diaphoresis) or epinephrine response (palpitations, anxiety, hypertension)",
+      "Confirm safety via SPT (undiluted), IDT (1:100 / 1:10), and graded SC provocation with preservative-free, epinephrine-free LA"
+    ],
+    "tables": [
+      {
+        "title": "Local Anesthetic Classes & Perioperative Anaphylaxis Culprits",
+        "headers": ["Category / Agent", "Examples", "Cross-Reactivity / Notes", "Diagnostic Approach"],
+        "rows": [
+          ["Amide LAs (Preferred)", "Lidocaine, Bupivacaine, Mepivacaine, Articaine", "Extremely rare IgE; no cross-reactivity with esters", "SPT -> IDT (1:100) -> Graded SC challenge"],
+          ["Ester LAs", "Procaine, Benzocaine, Tetracaine", "Metabolized to PABA; higher contact ACD risk", "Switch to preservative-free Amide LA"],
+          ["NMBAs & Sugammadex", "Rocuronium, Succinylcholine, Atracurium", "Leading perioperative anaphylaxis culprit", "Acute tryptase + SPT/IDT + BAT"],
+          ["Chlorhexidine / Cefazolin / Latex", "Prep solutions, surgical prophylaxis, gloves", "Frequently overlooked hidden perioperative triggers", "Include in full perioperative allergy panel"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER assume a dental 'allergy' reaction was due to lidocaine without checking for latex gloves, chlorhexidine rinse, or epinephrine tachycardia.",
+      "True amide LA allergy can occasionally be driven by methylparaben/metabisulfite preservatives in multi-dose vials — always test with single-dose PRESERVATIVE-FREE vials.",
+      "In delayed localized eczematous swelling after topical benzocaine/lidocaine cream, perform Patch Testing (Type IV ACD), not just SC challenge."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Differentiate LA Toxicity / Epinephrine / Vasovagal",
+      "action": "Analyze symptoms: bradycardia/pallor (vasovagal) vs palpitations/tremor (epinephrine) vs hives/wheeze/shock (IgE).",
+      "detail": "Obtain exact dental or surgical record including antibiotics, chlorhexidine, NMBAs, opioids, and latex.",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Screen Perioperative Culprits if General/Regional Surgery",
+      "action": "Include NMBAs, cefazolin, chlorhexidine, sugammadex, latex, and colloid/dyes alongside LA testing.",
+      "detail": "Check acute vs baseline tryptase if reaction occurred in the OR.",
+      "linkedTimestamp": "19:30",
+      "redFlags": ["Missing chlorhexidine or cefazolin in perioperative workup risks repeat intraoperative anaphylaxis."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Preservative-Free Amide SPT / IDT & Graded SC Challenge",
+      "action": "Perform SPT (neat) -> IDT (1:100, 1:10) -> graded SC challenge (0.1 -> 0.5 -> 1.0 mL) using epinephrine-free amide LA.",
+      "detail": "Observe 30–60 minutes after final dose and issue a clear written clearance letter naming the tolerated amide.",
+      "linkedTimestamp": "27:45"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "laa1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Local Anesthetic / OR Reaction",
+          "kind": "entry",
+          "subtitle": "Review anesthesia / dental record",
+          "rationale": "Most reported LA reactions are non-allergic (vasovagal or epinephrine).",
+          "pdfSnippet": "True IgE-mediated LA allergy accounts for <1% of reported events.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "laa2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "True Perioperative Anaphylaxis?",
+          "kind": "decision",
+          "subtitle": "Hypotension, bronchospasm, tryptase rise?",
+          "rationale": "Full OR anaphylaxis requires testing all concurrent surgical exposures.",
+          "pdfSnippet": "Test NMBAs, cefazolin, chlorhexidine, latex, and dyes.",
+          "linkedPage": 1,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "laa3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Full Perioperative Culprit Panel",
+          "kind": "alert",
+          "subtitle": "NMBA + Cefazolin + Chlorhexidine + Latex",
+          "rationale": "Identify the exact OR trigger and provide safe alternative anesthesia list.",
+          "pdfSnippet": "NMBAs and cefazolin are top perioperative anaphylaxis triggers.",
+          "linkedPage": 1,
+          "linkedTimestamp": "21:00"
+        }
+      },
+      {
+        "id": "laa4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Preservative-Free Amide SPT/IDT + Challenge",
+          "kind": "outcome",
+          "subtitle": "0.1 -> 0.5 -> 1.0 mL SC -> Issue Clearance",
+          "rationale": "Graded SC provocation with epinephrine-free amide safely delabels >98% of patients.",
+          "pdfSnippet": "Use single-dose preservative-free lidocaine or bupivacaine.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "laae1-2", "source": "laa1", "target": "laa2", "condition": "neutral" },
+      { "id": "laae2-3", "source": "laa2", "target": "laa3", "label": "OR Anaphylaxis", "condition": "no" },
+      { "id": "laae2-4", "source": "laa2", "target": "laa4", "label": "Isolated LA", "condition": "yes" }
+    ]
+  }
+}

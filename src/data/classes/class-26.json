@@ -1,0 +1,173 @@
+{
+  "id": "class-26",
+  "number": 26,
+  "title": "Headache, Migraine & Allergy: Separating Sinus Headache from Migraine",
+  "module": "upper-airway",
+  "tags": ["migraine", "sinus-headache", "allergic-rhinitis", "CGRP", "triptans", "SNOT-22"],
+  "summary": "Clinical differentiation of Migraine vs 'Sinus Headache' in allergy/ENT clinics: why >80–90% of self-diagnosed 'sinus headaches' are actually migraine with cranial autonomic symptoms, ICHD-3 criteria, SNOOP4 red flags, and targeted acute/preventive migraine therapy alongside rhinitis control.",
+  "pdf": {
+    "filePath": "/pdfs/Migraine & Allergy pdf .pdf",
+    "keyPages": [
+      { "page": 1, "label": "The 'Sinus Headache' Misdiagnosis" },
+      { "page": 4, "label": "ICHD-3 Migraine vs Rhinosinusitis" },
+      { "page": 8, "label": "SNOOP4 Secondary Headache Red Flags" },
+      { "page": 11, "label": "Triptans, CGRP & Unified Management" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Headache, Migraine and Allergy.mp4",
+    "duration": "38:30",
+    "chapters": [
+      { "time": "00:00", "label": "Why 'Sinus Headache' Is Usually Migraine" },
+      { "time": "10:15", "label": "Trigeminovascular Cranial Autonomic Symptoms" },
+      { "time": "20:00", "label": "True Acute/Chronic Rhinosinusitis vs Migraine" },
+      { "time": "29:15", "label": "SNOOP4 Red Flags & Dual Management" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Over 80–90% of patients presenting with self-diagnosed 'sinus headache' and normal nasal endoscopy/CT actually meet ICHD-3 criteria for Migraine.",
+      "Trigeminovascular activation in migraine frequently triggers cranial autonomic symptoms (nasal congestion, clear rhinorrhea, lacrimation, facial pressure) — mimicking sinusitis.",
+      "True rhinosinusitis headache is accompanied by purulent nasal discharge, hyposmia/anosmia, or endoscopic/CT mucosal disease — NOT photophobia, phonophobia, or nausea.",
+      "Allergic rhinitis and migraine frequently co-occur and share histamine/mast-cell/CGRP neurogenic pathways; treating allergic rhinitis (INCS) reduces migraine frequency in comorbid patients."
+    ],
+    "diagnosticCriteria": [
+      "ICHD-3 Migraine: ≥5 attacks lasting 4–72 hrs with ≥2 of (unilateral, pulsating, moderate-severe, aggravated by activity) + ≥1 of (nausea/vomiting OR photophobia + phonophobia)",
+      "True Rhinosinusitis Headache: clinical/endoscopic/CT evidence of sinus inflammation + headache correlating temporally with sinusitis onset/resolution",
+      "Screen every headache patient with SNOOP4 red flags before diagnosing primary migraine"
+    ],
+    "tables": [
+      {
+        "title": "Migraine (w/ Nasal Symptoms) vs True Rhinosinusitis Headache",
+        "headers": ["Feature", "Migraine w/ Autonomic Signs", "Acute / Chronic Rhinosinusitis", "Clinical Action"],
+        "rows": [
+          ["Pain Quality & Duration", "Throbbing, 4–72 hrs, worsens w/ stairs/activity", "Dull facial pressure, days–weeks", "Screen ICHD-3 criteria"],
+          ["Associated Symptoms", "Photophobia, phonophobia, nausea, aura", "Purulent discharge, fever (acute), hyposmia", "Ask about light/sound sensitivity!"],
+          ["Nasal Endoscopy / CT", "Normal mucosa or mild AR turbinate edema", "Middle meatus pus, polyps, or CT opacification", "Avoid unnecessary antibiotics/sinus surgery"],
+          ["First-Line Treatment", "Triptan (sumatriptan) / Gepant + INCS if AR", "Saline + INCS (± Abx if acute bacterial)", "Never treat migraine with repeated antibiotics"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "SNOOP4 Red Flags: Systemic symptoms (fever/weight loss), Neurologic deficit, Onset sudden ('thunderclap' <1 min), Older age (>50 yrs new onset), Pattern change / Positional / Papilledema -> urgent neuroimaging (CT/MRI).",
+      "Thunderclap headache or headache with fever/neck stiffness/papilledema requires emergent workup for subarachnoid hemorrhage, meningitis, or venous sinus thrombosis.",
+      "Sphenoid sinusitis can present with isolated vertex/occipital headache and cranial nerve VI palsy — obtain CT/MRI if refractory."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Screen SNOOP4 Red Flags First",
+      "action": "Exclude thunderclap onset, fever, focal neuro deficits, new onset >50 yrs, or papilledema.",
+      "detail": "Any SNOOP4 red flag mandates urgent neuroimaging before attributing pain to migraine or sinusitis.",
+      "linkedTimestamp": "29:15",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 2,
+      "title": "Separate Migraine vs True Rhinosinusitis",
+      "action": "Ask about photophobia, phonophobia, and nausea; perform anterior rhinoscopy / DNE if purulence or hyposmia exists.",
+      "detail": "If DNE and CT are normal, stop repeated antibiotic/decongestant cycles and diagnose migraine.",
+      "linkedTimestamp": "10:15",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 3,
+      "title": "Treat Migraine + Coexisting Allergic Rhinitis",
+      "action": "Prescribe triptan/gepant for acute migraine (plus CGRP/propranolol/amitriptyline prevention if ≥4d/mo) and INCS for comorbid AR.",
+      "detail": "Note: avoid propranolol for migraine prevention in patients with active asthma — use topiramate, candesartan, amitriptyline, or CGRP mAbs instead.",
+      "linkedTimestamp": "20:00",
+      "linkedPage": 11,
+      "pearls": ["Avoid beta-blockers (propranolol) for migraine prophylaxis in asthmatics!"]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "mg1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "'Sinus Headache' / Facial Pressure",
+          "kind": "entry",
+          "subtitle": "Screen SNOOP4 + ICHD-3 Criteria",
+          "rationale": ">80% of self-reported sinus headaches are migraine with cranial autonomic symptoms.",
+          "pdfSnippet": "Check photophobia, phonophobia, nausea, and throbbing pain.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "mg2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "SNOOP4 Red Flags Present?",
+          "kind": "decision",
+          "subtitle": "Thunderclap, fever, neuro deficit, >50y?",
+          "rationale": "Secondary headaches require urgent CT/MRI.",
+          "pdfSnippet": "Any SNOOP4 flag mandates neuroimaging.",
+          "linkedPage": 8,
+          "linkedTimestamp": "29:15"
+        }
+      },
+      {
+        "id": "mg3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent Neuroimaging (CT / MRI)",
+          "kind": "alert",
+          "subtitle": "Exclude SAH, mass, or sphenoiditis",
+          "rationale": "Rule out life-threatening secondary headache causes.",
+          "pdfSnippet": "Thunderclap or papilledema = emergency imaging.",
+          "linkedPage": 8,
+          "linkedTimestamp": "31:00"
+        }
+      },
+      {
+        "id": "mg4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Purulent DNE / CT Sinusitis?",
+          "kind": "decision",
+          "subtitle": "True Sinusitis vs Migraine",
+          "rationale": "Normal DNE confirms primary migraine rather than sinusitis.",
+          "pdfSnippet": "Avoid antibiotics when endoscopy shows no mucopus.",
+          "linkedPage": 4,
+          "linkedTimestamp": "20:00"
+        }
+      },
+      {
+        "id": "mg5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Migraine: Triptan/Gepant + INCS (if AR)",
+          "kind": "outcome",
+          "subtitle": "Avoid propranolol if asthmatic",
+          "rationale": "Treat migraine directly and control comorbid allergic rhinitis.",
+          "pdfSnippet": "Use CGRP mAb/gepant/topiramate instead of beta-blockers in asthma.",
+          "linkedPage": 11,
+          "linkedTimestamp": "24:00"
+        }
+      },
+      {
+        "id": "mg6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "True Sinusitis: INCS + Saline (± Abx)",
+          "kind": "action",
+          "subtitle": "Targeted rhinosinusitis care",
+          "rationale": "Treat documented bacterial or polypoid sinusitis.",
+          "pdfSnippet": "Reserve antibiotics for acute bacterial rhinosinusitis criteria.",
+          "linkedPage": 6,
+          "linkedTimestamp": "22:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "mge1-2", "source": "mg1", "target": "mg2", "condition": "neutral" },
+      { "id": "mge2-3", "source": "mg2", "target": "mg3", "label": "Red Flag", "condition": "no" },
+      { "id": "mge2-4", "source": "mg2", "target": "mg4", "label": "Cleared", "condition": "yes" },
+      { "id": "mge4-5", "source": "mg4", "target": "mg5", "label": "DNE Normal", "condition": "yes" },
+      { "id": "mge4-6", "source": "mg4", "target": "mg6", "label": "Sinusitis", "condition": "neutral" }
+    ]
+  }
+}

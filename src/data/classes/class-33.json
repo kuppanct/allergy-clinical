@@ -1,0 +1,144 @@
+{
+  "id": "class-33",
+  "number": 33,
+  "title": "Rhinomanometry & Objective Nasal Airway Patency Testing",
+  "module": "upper-airway",
+  "tags": ["rhinomanometry", "PNIF", "nasal-resistance", "NPT", "decongestant-test", "turbinates"],
+  "summary": "Objective assessment of nasal airflow and resistance: Active Anterior Rhinomanometry (AAR), 4-Phase Rhinomanometry, Peak Nasal Inspiratory Flow (PNIF), pre/post-decongestant reversibility (mucosal vs structural obstruction), and standardized Nasal Provocation Testing (NPT).",
+  "pdf": {
+    "filePath": "/pdfs/Rhinomanometry.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Principles: Pressure-Flow (R = ΔP / V)" },
+      { "page": 4, "label": "Active Anterior Rhinomanometry Technique" },
+      { "page": 8, "label": "Decongestant Test: Mucosal vs Structural" },
+      { "page": 11, "label": "Nasal Provocation Testing (NPT) Criteria" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Rhinomanometry.mp4",
+    "duration": "33:40",
+    "chapters": [
+      { "time": "00:00", "label": "Physics of Nasal Resistance & Nasal Cycle" },
+      { "time": "09:30", "label": "Active Anterior Rhinomanometry & PNIF" },
+      { "time": "18:45", "label": "Decongestant Test (Mucosal vs Septal)" },
+      { "time": "26:10", "label": "Nasal Provocation Testing (NPT) Protocol" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Rhinomanometry objectively measures nasal airflow (V) and transnasal pressure gradient (ΔP) to compute nasal airway resistance (R = ΔP / V) at a standard reference pressure of 150 Pa.",
+      "Active Anterior Rhinomanometry (AAR) is the clinical gold standard: one nostril is sealed with a pressure-sensing probe while the patient breathes quietly through the contralateral nostril.",
+      "Pre/post-topical decongestant (xylometazoline) rhinomanometry differentiates REVERSIBLE mucosal congestion (allergic/vasomotor rhinitis — resistance drops >35–40%) from FIXED structural obstruction (deviated septum, nasal valve collapse, polyps).",
+      "Peak Nasal Inspiratory Flow (PNIF) is a simple, inexpensive handheld bedside alternative (normal adult >120 L/min) that correlates well with AAR for monitoring treatment and NPT."
+    ],
+    "diagnosticCriteria": [
+      "Standard reference pressure: ΔP = 150 Pa (total bilateral nasal resistance normally <0.25–0.30 Pa·s/cm³)",
+      "Significant mucosal reversibility: ≥35–40% decrease in unilateral/total resistance 10 min after topical decongestant",
+      "Positive Nasal Provocation Test (NPT): ≥40% drop in nasal airflow (or ≥100% rise in resistance) at 150 Pa PLUS symptom score increase"
+    ],
+    "tables": [
+      {
+        "title": "Objective Nasal Airflow Modalities & Clinical Interpretation",
+        "headers": ["Test", "What It Measures", "Key Normal / Positive Cutoff", "Best Clinical Use"],
+        "rows": [
+          ["Active Anterior Rhinomanometry (AAR)", "Unilateral pressure-flow at 150 Pa", "Total R <0.25–0.30 Pa·s/cm³", "Pre-op septoplasty/turbinate & NPT"],
+          ["Decongestant Reversibility", "ΔResistance 10 min post-xylometazoline", "≥35–40% R drop = Mucosal; <20% = Fixed", "Medical (INCS) vs Surgical (septoplasty) triage"],
+          ["Peak Nasal Inspiratory Flow (PNIF)", "Maximal bilateral inspiratory flow (L/min)", "Normal >120 L/min; ≥20% drop = (+) NPT", "Rapid clinic/serial INCS response tracking"],
+          ["Acoustic Rhinometry", "Cross-sectional area (CSA) by sound reflection", "MCA1/MCA2 at nasal valve & turbinate", "Pinpoints exact site of anatomic narrowing"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Active Anterior Rhinomanometry CANNOT be performed if one nostril is completely occluded or if a septal perforation is present (use posterior rhinomanometry or acoustic rhinometry instead).",
+      "Always allow 15–20 minutes of indoor climate acclimatization before testing, and account for the physiological alternating Nasal Cycle.",
+      "Keep 1:1000 IM epinephrine available during Nasal Provocation Testing (NPT) in case of rare lower-airway bronchospasm or systemic reaction."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Acclimatize & Screen Contraindications",
+      "action": "Rest patient 15–20 min indoors; check for septal perforation or total unilateral blockage before AAR.",
+      "detail": "Hold topical decongestants 24h and oral antihistamines 5–7d if performing Allergen Nasal Provocation Testing.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 2,
+      "title": "Baseline AAR / PNIF & Decongestant Challenge",
+      "action": "Measure baseline bilateral resistance at 150 Pa, apply xylometazoline, and repeat at 10 minutes.",
+      "detail": "A ≥35–40% resistance drop confirms reversible mucosal edema; persistent high resistance indicates fixed septal/valve pathology.",
+      "linkedTimestamp": "18:45",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 3,
+      "title": "Nasal Provocation Test (NPT) for Local Allergic Rhinitis",
+      "action": "If SPT/sIgE are negative despite classic allergic symptoms (LAR), perform graded allergen NPT with AAR/PNIF.",
+      "detail": "Confirm negative diluent control first, then apply allergen spray and measure airflow drop (≥40%) + Lebel/TNSS score at 15 min.",
+      "linkedTimestamp": "26:10",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "rm1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Objective Nasal Obstruction Assessment",
+          "kind": "entry",
+          "subtitle": "Active Anterior Rhinomanometry / PNIF",
+          "rationale": "Quantify nasal airway resistance at 150 Pa after 15-min acclimatization.",
+          "pdfSnippet": "Normal total bilateral nasal resistance is <0.25-0.30 Pa·s/cm³.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "rm2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Resistance Drops ≥35–40% Post-Decongestant?",
+          "kind": "decision",
+          "subtitle": "10 min after topical xylometazoline",
+          "rationale": "Separates medical mucosal inflammation from fixed structural obstruction.",
+          "pdfSnippet": "Reversible drop = mucosal edema; fixed high resistance = septal/valve.",
+          "linkedPage": 8,
+          "linkedTimestamp": "18:45"
+        }
+      },
+      {
+        "id": "rm3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Mucosal: INCS / INAH / NPT if LAR",
+          "kind": "action",
+          "subtitle": "Medical therapy; consider NPT if SPT (-)",
+          "rationale": "Optimize intranasal steroids; use NPT to diagnose Local Allergic Rhinitis.",
+          "pdfSnippet": "NPT positive = ≥40% flow drop at 150 Pa + symptom rise.",
+          "linkedPage": 11,
+          "linkedTimestamp": "26:10"
+        }
+      },
+      {
+        "id": "rm4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Fixed Structural: DNE / ENT Surgical Eval",
+          "kind": "outcome",
+          "subtitle": "Septoplasty, valve repair, or polypectomy",
+          "rationale": "Objective rhinomanometry documents surgical candidacy for deviated septum or valve collapse.",
+          "pdfSnippet": "Combine AAR with DNE before structural nasal surgery.",
+          "linkedPage": 8,
+          "linkedTimestamp": "22:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "rme1-2", "source": "rm1", "target": "rm2", "condition": "neutral" },
+      { "id": "rme2-3", "source": "rm2", "target": "rm3", "label": "Reversible", "condition": "yes" },
+      { "id": "rme2-4", "source": "rm2", "target": "rm4", "label": "Fixed", "condition": "no" }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "class-47",
+  "number": 47,
+  "title": "Legume Allergy & Cross-Reactivity: Peanut, Soy, Lentil & Chickpea",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["legumes", "peanut", "soy", "lentil", "chickpea", "cross-reactivity"],
+  "summary": "Clinical management of legume allergy: separating high in-vitro serologic cross-reactivity among Fabaceae (peanut, soy, lentil, chickpea, green pea, lupine, fenugreek) from true clinical co-allergy, component testing (Ara h 2, Gly m 5/6/8), and targeted Oral Food Challenges.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/Legumes.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Fabaceae Taxonomy & Serologic Cross-Reactivity" },
+      { "time": "10:30", "label": "Peanut vs Lentil, Chickpea, Lupine & Fenugreek" },
+      { "time": "20:00", "label": "Component Diagnostics & Avoiding Blanket Elimination" },
+      { "time": "27:45", "label": "Oral Food Challenges & Dietary Liberalization" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Up to 50–80% of peanut-allergic patients have positive SPT/sIgE to other legumes (soy, green pea, lentil, chickpea) due to homologous storage proteins — YET >90% clinically tolerate those other legumes.",
+      "NEVER restrict all legumes empirically based solely on peanut allergy or positive screening SPT/sIgE; keep already-tolerated legumes in the diet.",
+      "Notable exceptions with higher clinical co-reactivity: Lupine (often hidden in European/specialty bakery flours) and Fenugreek (curry spices) cross-react clinically in ~15–20% of peanut-allergic patients.",
+      "In Mediterranean/Indian diets, lentil (Len c 1) and chickpea (Cic a 1) are frequent primary legume allergens in children, often presenting alongside green pea sensitization."
+    ],
+    "diagnosticCriteria": [
+      "Reproducible clinical reaction to a specific legume (peanut, soy, lentil, chickpea, lupine) rather than asymptomatic lab sensitization",
+      "Component sIgE: Ara h 2 (peanut), Gly m 5/6/8 (systemic soy) vs Gly m 4 (birch-pollen PFAS soy)",
+      "Supervised Oral Food Challenge (OFC) to confirm clinical reactivity before banning nutritionally important dietary legumes"
+    ],
+    "tables": [
+      {
+        "title": "Legume Cross-Reactivity & Clinical Co-Allergy Risk",
+        "headers": ["Legume", "Serologic Cross-Reactivity w/ Peanut", "Actual Clinical Co-Allergy", "Clinical Recommendation"],
+        "rows": [
+          ["Soybean", "High (~50%)", "Low (<5–10%)", "Do NOT restrict if already tolerated; check Gly m 5/6/8"],
+          ["Lentil / Chickpea / Pea", "Moderate–High", "Low in peanut-allergic (~5%); higher if primary", "Challenge unconsumed legumes if dietarily staple"],
+          ["Lupine (Lupin flour)", "Moderate", "Notable (~15–20%)", "Screen/counsel peanut-allergic patients on lupin labels"],
+          ["Fenugreek (Methi)", "Moderate", "Notable (~10–20%)", "Caution in severe peanut-allergic patients with spice reactions"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Hidden lupine flour in gluten-free or specialty breads/pastries can trigger severe anaphylaxis in peanut-allergic patients.",
+      "Eliminating ALL legumes (soy, lentils, chickpeas, beans) in vegetarian/pediatric patients without OFC confirmation causes severe protein-calorie and micronutrient malnutrition.",
+      "Heating/boiling does NOT destroy legume storage proteins (vicilins/legumins); cooked lentils/peanuts remain allergenic in sensitized patients."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Audit Currently Tolerated Legumes",
+      "action": "Document which legumes (soy, lentils, chickpeas, peas, beans) the patient already eats safely without symptoms.",
+      "detail": "Never test or eliminate any legume that the patient regularly consumes without reaction.",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Targeted Testing & Hidden Lupine/Fenugreek Screen",
+      "action": "Test only culprit/unconsumed staple legumes; use Ara h 2 and Gly m 5/6/8 components when available.",
+      "detail": "Counsel peanut-allergic patients specifically on hidden lupine flour and fenugreek in spice blends.",
+      "linkedTimestamp": "10:30"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Liberalize via Supervised Oral Food Challenge",
+      "action": "Offer graded OFC for unconsumed staple legumes that test mildly positive due to cross-reactivity.",
+      "detail": "Passing an OFC prevents unnecessary lifelong vegetarian/dietary protein restriction.",
+      "linkedTimestamp": "27:45"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "lg1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Confirmed Peanut / Primary Legume Allergy",
+          "kind": "entry",
+          "subtitle": "Audit diet for other Fabaceae legumes",
+          "rationale": "Separate high serologic cross-reactivity from true clinical co-allergy.",
+          "pdfSnippet": "Keep all currently tolerated legumes in the diet without testing.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "lg2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Other Legume Already Tolerated?",
+          "kind": "decision",
+          "subtitle": "Soy, lentil, chickpea eaten regularly?",
+          "rationale": "Clinical tolerance supersedes positive SPT/sIgE.",
+          "pdfSnippet": ">90% of peanut-allergic patients tolerate soy and other legumes.",
+          "linkedPage": 1,
+          "linkedTimestamp": "20:00"
+        }
+      },
+      {
+        "id": "lg3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Keep in Diet (Do Not Test)",
+          "kind": "outcome",
+          "subtitle": "Avoid malnutrition & over-restriction",
+          "rationale": "Continue regular dietary intake of tolerated legumes.",
+          "pdfSnippet": "Avoid blanket legume elimination.",
+          "linkedPage": 1,
+          "linkedTimestamp": "22:00"
+        }
+      },
+      {
+        "id": "lg4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Targeted sIgE + Supervised OFC",
+          "kind": "action",
+          "subtitle": "Screen lupine/fenugreek; OFC if staple",
+          "rationale": "Perform supervised OFC for unconsumed staple legumes to confirm or rule out co-allergy.",
+          "pdfSnippet": "Lupine and fenugreek carry higher clinical co-reactivity with peanut.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "lge1-2", "source": "lg1", "target": "lg2", "condition": "neutral" },
+      { "id": "lge2-3", "source": "lg2", "target": "lg3", "label": "Yes", "condition": "yes" },
+      { "id": "lge2-4", "source": "lg2", "target": "lg4", "label": "Never Eaten", "condition": "no" }
+    ]
+  }
+}

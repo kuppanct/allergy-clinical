@@ -1,0 +1,144 @@
+{
+  "id": "class-27",
+  "number": 27,
+  "title": "Nonallergic Rhinitis (PDF Reference): Differential & Mixed Rhinitis",
+  "module": "upper-airway",
+  "tags": ["nonallergic-rhinitis", "mixed-rhinitis", "pregnancy-rhinitis", "NARES", "capsaicin"],
+  "summary": "Comprehensive reference on Nonallergic Rhinitis (NAR) and Mixed Rhinitis: distinguishing pregnancy-induced, occupational, senile, atrophic, and hormonal rhinitis from allergic rhinitis, interpreting nasal cytology, and step-up management including intranasal azelastine, ipratropium, and posterior nasal nerve therapies.",
+  "pdf": {
+    "filePath": "/pdfs/Nonallergic Rhinitis.pdf",
+    "keyPages": [
+      { "page": 1, "label": "NAR Classification & Mixed Rhinitis" },
+      { "page": 4, "label": "Pregnancy, Hormonal & Drug-Induced" },
+      { "page": 8, "label": "Nasal Cytology & Smear Interpretation" },
+      { "page": 11, "label": "Refractory NAR & Procedural Options" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Allergic Rhinitis.mp4",
+    "duration": "44:10",
+    "chapters": [
+      { "time": "00:00", "label": "Rhinitis Differential: Allergic vs Nonallergic" },
+      { "time": "10:30", "label": "Phenotyping & Exam" },
+      { "time": "20:45", "label": "Intranasal Sprays & Combination Therapy" },
+      { "time": "33:00", "label": "Rhinitis Medicamentosa & Refractory Cases" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Up to 30–40% of rhinitis patients have Mixed Rhinitis (both IgE-mediated allergy AND non-allergic vasomotor hyperreactivity); treating only allergens leaves residual irritant symptoms.",
+      "Pregnancy rhinitis occurs in ~20% of pregnancies (typically 2nd–3rd trimester) and resolves within 2 weeks postpartum — manage with isotonic saline, nasal strips, and budesonide INCS if needed (avoid oral decongestants in 1st trimester).",
+      "Atrophic rhinitis (ozena) presents with paradoxical severe nasal congestion, foul crusting, and roomy nasal cavities — treat with intensive saline/oil irrigations and culture-guided antibiotics, NOT decongestants.",
+      "Refractory vasomotor rhinitis may benefit from intranasal capsaicin (TRPV1 desensitization) or endoscopic posterior nasal nerve cryoablation/radiofrequency."
+    ],
+    "diagnosticCriteria": [
+      "Negative SPT and allergen-specific IgE (for pure NAR) with chronic nasal symptoms >1 hr/day",
+      "Nasal cytology smear: >5–20% eosinophils suggests NARES (good INCS response); neutrophilia suggests infectious rhinosinusitis",
+      "Diagnostic nasal endoscopy to exclude polyps, septal deviation, and sinonasal tumors"
+    ],
+    "tables": [
+      {
+        "title": "Special Nonallergic Rhinitis Subtypes & Safe Management",
+        "headers": ["Subtype", "Clinical Context", "Avoid", "Preferred Treatment"],
+        "rows": [
+          ["Pregnancy Rhinitis", "2nd–3rd trimester congestion, resolves postpartum", "Oral pseudoephedrine (1st tri), chronic oxymetazoline", "Saline irrigation + external nasal strips ± budesonide INCS"],
+          ["Atrophic Rhinitis", "Wide crusty nasal cavities, foul odor (ozena)", "Topical vasoconstrictors & excessive cautery", "High-volume saline + glucose-glycerin / mupirocin rinses"],
+          ["Occupational (Irritant)", "Chlorine, wood dust, solvents, smoke", "Unprotected workplace exposure", "Engineering controls/PPE + saline + INAH/INCS"],
+          ["Mixed Rhinitis", "Positive SPT + strong perfume/weather triggers", "Oral H1 monotherapy alone", "Fixed-dose INCS + INAH (fluticasone/azelastine)"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Oral decongestants (pseudoephedrine, phenylephrine) should be avoided in first-trimester pregnancy (gastroschisis risk), uncontrolled hypertension, and severe BPH.",
+      "Crusting, septal perforation, and epistaxis with saddle-nose deformity = suspect Granulomatosis with Polyangiitis (GPA) or cocaine/vasculitis -> check ANCA & biopsy.",
+      "Clear unilateral watery drip = rule out CSF leak (beta-2 transferrin)."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Separate Pure NAR vs Mixed Rhinitis",
+      "action": "Compare SPT/sIgE against irritant/hormonal/pregnancy/medication triggers.",
+      "detail": "Mixed rhinitis requires addressing both IgE inflammation and neurogenic hyperreactivity.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Screen Special Contexts (Pregnancy, Atrophic, GPA)",
+      "action": "Check pregnancy status, nasal crusting/septal perforation (ANCA/GPA), and systemic drugs.",
+      "detail": "In pregnancy, prioritize non-pharmacologic saline and budesonide (Category B legacy / safest INCS profile).",
+      "linkedTimestamp": "10:30",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 3,
+      "title": "Targeted Intranasal Regimen & Procedural Escalation",
+      "action": "Use INAH + INCS for mixed/vasomotor/NARES, ipratropium for watery drip, or posterior nasal nerve therapy if refractory.",
+      "detail": "Verify lateral-aiming spray technique to prevent septal epistaxis.",
+      "linkedTimestamp": "20:45",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "nrp1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Nonallergic / Mixed Rhinitis Evaluation",
+          "kind": "entry",
+          "subtitle": "Negative SPT or residual irritant symptoms",
+          "rationale": "Classify special subtypes (pregnancy, atrophic, NARES, drug-induced).",
+          "pdfSnippet": "30-40% of rhinitis patients have Mixed Rhinitis.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "nrp2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Septal Crusting / Pregnancy / Red Flags?",
+          "kind": "decision",
+          "subtitle": "Perforation (GPA), pregnancy, unilateral drip?",
+          "rationale": "Special populations and vasculitis require tailored management.",
+          "pdfSnippet": "Crusting + septal perforation -> check ANCA for GPA.",
+          "linkedPage": 4,
+          "linkedTimestamp": "10:30"
+        }
+      },
+      {
+        "id": "nrp3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Pregnancy: Saline + Budesonide; GPA: ANCA",
+          "kind": "alert",
+          "subtitle": "Avoid 1st-tri decongestants; biopsy crusting",
+          "rationale": "Protect fetal safety and diagnose systemic vasculitis early.",
+          "pdfSnippet": "Saline + nasal strips + budesonide INCS are safest in pregnancy.",
+          "linkedPage": 4,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "nrp4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "INAH + INCS / Ipratropium -> PNN Therapy",
+          "kind": "outcome",
+          "subtitle": "Capsaicin or PNN cryoablation if refractory",
+          "rationale": "Control neurogenic and eosinophilic inflammation effectively.",
+          "pdfSnippet": "Posterior nasal nerve cryoablation/RF for refractory vasomotor rhinitis.",
+          "linkedPage": 11,
+          "linkedTimestamp": "20:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "nrpe1-2", "source": "nrp1", "target": "nrp2", "condition": "neutral" },
+      { "id": "nrpe2-3", "source": "nrp2", "target": "nrp3", "label": "Special/Red Flag", "condition": "no" },
+      { "id": "nrpe2-4", "source": "nrp2", "target": "nrp4", "label": "Standard", "condition": "yes" }
+    ]
+  }
+}

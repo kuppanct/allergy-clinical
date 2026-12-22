@@ -1,0 +1,137 @@
+{
+  "id": "class-41",
+  "number": 41,
+  "title": "Component-Resolved Diagnostics (CRD): Molecular Allergology",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["CRD", "molecular-allergy", "Ara-h-2", "Bet-v-1", "LTP", "omega-5-gliadin"],
+  "summary": "Precision molecular allergy diagnostics using purified/recombinant allergen components: distinguishing genuine primary sensitization (storage proteins, LTPs) from benign pollen cross-reactivity (PR-10, profilins, CCDs), predicting anaphylaxis risk, and guiding targeted allergen immunotherapy.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/Component RD.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Whole Extracts vs Molecular Components" },
+      { "time": "10:30", "label": "Storage Proteins & LTPs (High Risk)" },
+      { "time": "20:00", "label": "PR-10, Profilins & CCDs (Low Risk)" },
+      { "time": "28:15", "label": "CRD in Venom & AIT Selection" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Heat- and digestion-STABLE proteins (Seed Storage Proteins: Ara h 2, Cor a 14, Ana o 3; Lipid Transfer Proteins: Pru p 3) carry HIGH risk of systemic anaphylaxis.",
+      "Heat- and digestion-LABILE proteins (PR-10 / Bet v 1 homologs: Ara h 8, Cor a 1, Mal d 1; Profilins: Bet v 2) cause mild local Oral Allergy Syndrome (PFAS) and are tolerated when cooked.",
+      "In Hymenoptera venom double-positivity (bee + wasp on whole extract), CRD (Api m 1 / Api m 10 vs Ves v 1 / Ves v 5) distinguishes true dual sensitization from CCD cross-reactivity, preventing unnecessary dual-venom AIT.",
+      "Alpha-gal (galactose-α-1,3-galactose) sIgE identifies delayed (3–6h) mammalian meat anaphylaxis and cetuximab reactions following tick bites."
+    ],
+    "diagnosticCriteria": [
+      "Use CRD as a second-line precision tool when whole-extract SPT/sIgE shows polysensitization or unclear clinical risk",
+      "Peanut risk stratification: Ara h 2 (≥0.35 kUA/L) = high systemic risk; isolated Ara h 8 = birch-pollen PFAS",
+      "Wheat FDEIA: Omega-5 gliadin (Tri a 19) sIgE confirms exercise-co-factor wheat anaphylaxis"
+    ],
+    "tables": [
+      {
+        "title": "Molecular Allergen Protein Families & Risk Stratification",
+        "headers": ["Protein Family", "Key Components", "Heat / Acid Stability", "Clinical Risk Profile"],
+        "rows": [
+          ["Seed Storage Proteins", "Ara h 1/2/3/6, Cor a 9/14, Ana o 3", "Very Stable (roasting resistant)", "High risk of systemic anaphylaxis"],
+          ["nsLTP (Lipid Transfer)", "Pru p 3 (peach), Jug r 3, Ara h 9", "Stable", "Systemic reactions (often co-factor dependent)"],
+          ["PR-10 (Bet v 1-like)", "Bet v 1, Ara h 8, Cor a 1, Gly m 4", "Labile (destroyed by cooking)", "Mild local Oral Allergy Syndrome (PFAS)"],
+          ["Profilins & CCDs", "Phl p 12, Bet v 2, MUXF3 (CCD)", "Labile / Non-protein glycan", "Broad pollen/plant false-(+); minimal clinical risk"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Do NOT exclude peanut/tree-nut allergy solely on negative Ara h 8 — always check storage proteins (Ara h 2, Ara h 6, Cor a 14, Ana o 3).",
+      "Isolated Gly m 4 (soy PR-10) can occasionally trigger severe reactions to large volumes of unprocessed soy milk in birch-allergic adults.",
+      "Api m 10 under-representation in some honeybee venom extracts can predict treatment failure in bee-venom AIT."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Identify Polysensitization or Risk Ambiguity",
+      "action": "Order CRD when whole-extract SPT/sIgE is positive to multiple plant foods, nuts, or both bee & wasp venoms.",
+      "detail": "Avoid ordering expensive multiplex CRD arrays (ISAC/ALEX) when a targeted singleplex component (e.g., Ara h 2) answers the clinical question.",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Stratify Heat-Stable vs Heat-Labile Components",
+      "action": "Separate storage proteins/LTPs (systemic risk) from PR-10/profilins/CCDs (local PFAS or benign cross-reactivity).",
+      "detail": "Patients with isolated PR-10 sensitization can typically eat well-cooked/baked forms of the fruit or nut safely.",
+      "linkedTimestamp": "10:30",
+      "pearls": ["Ara h 2 is the single best predictor of clinically relevant peanut allergy."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Resolve Venom & Aeroallergen AIT Targets",
+      "action": "Use Api m 1 vs Ves v 5 (and Phl p 1/5, Bet v 1) to select genuine primary sensitizers for AIT.",
+      "detail": "Patients sensitized only to minor cross-reactive profilins/polcalcins (Phl p 7/12) respond poorly to grass AIT.",
+      "linkedTimestamp": "28:15"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "cr1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Positive Whole-Extract SPT / sIgE",
+          "kind": "entry",
+          "subtitle": "Polysensitized or equivocal risk",
+          "rationale": "Apply molecular components to distinguish primary sensitization from cross-reactivity.",
+          "pdfSnippet": "Whole extracts contain both high-risk storage proteins and benign cross-reactive panallergens.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "cr2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Storage Protein / LTP Positive?",
+          "kind": "decision",
+          "subtitle": "Ara h 2, Cor a 14, Ana o 3, Pru p 3?",
+          "rationale": "Heat- and digestion-stable components carry high systemic anaphylaxis risk.",
+          "pdfSnippet": "Storage proteins & LTPs resist gastric digestion -> systemic risk.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:30"
+        }
+      },
+      {
+        "id": "cr3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "High Systemic Risk: Avoid + 2× Epi",
+          "kind": "alert",
+          "subtitle": "Strict avoidance & emergency plan",
+          "rationale": "Prescribe epinephrine auto-injectors and counsel on co-factors if LTP-positive.",
+          "pdfSnippet": "Positive Ara h 2 / Cor a 14 strongly predicts systemic reactivity.",
+          "linkedPage": 1,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "cr4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Isolated PR-10 / Profilin / CCD?",
+          "kind": "outcome",
+          "subtitle": "Ara h 8, Bet v 1, MUXF3 -> Low Risk",
+          "rationale": "Consistent with pollen-food syndrome or benign glycan cross-reactivity; consider OFC if uncertain.",
+          "pdfSnippet": "PR-10 & profilins are heat-labile and rarely cause systemic anaphylaxis.",
+          "linkedPage": 1,
+          "linkedTimestamp": "20:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "cre1-2", "source": "cr1", "target": "cr2", "condition": "neutral" },
+      { "id": "cre2-3", "source": "cr2", "target": "cr3", "label": "Yes", "condition": "no" },
+      { "id": "cre2-4", "source": "cr2", "target": "cr4", "label": "PR-10/CCD Only", "condition": "yes" }
+    ]
+  }
+}

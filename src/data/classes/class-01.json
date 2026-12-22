@@ -1,0 +1,232 @@
+{
+  "id": "class-01",
+  "number": 1,
+  "title": "Anaphylaxis: Acute Recognition & IM Epinephrine Protocol",
+  "module": "emergency-acute",
+  "tags": ["emergency", "epinephrine", "airway", "shock", "biphasic", "tryptase"],
+  "summary": "Point-of-care emergency protocol for rapid diagnosis of anaphylaxis, immediate weight-based intramuscular epinephrine into the anterolateral thigh, fluid resuscitation, refractory shock escalation, and biphasic observation.",
+  "pdf": {
+    "filePath": "/pdfs/Anaphylaxis.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Diagnostic Criteria (WAO / Sampson)" },
+      { "page": 3, "label": "IM Epinephrine Dosing & Site" },
+      { "page": 5, "label": "Refractory Shock & IV Infusion" },
+      { "page": 7, "label": "Observation & Discharge Plan" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Anaphylaxis 2026.mp4",
+    "duration": "38:20",
+    "chapters": [
+      { "time": "00:00", "label": "Diagnostic Criteria & Pitfalls" },
+      { "time": "08:15", "label": "First-Line IM Epinephrine" },
+      { "time": "17:40", "label": "Positioning & Fluid Resuscitation" },
+      { "time": "25:10", "label": "Refractory Anaphylaxis & Glucagon" },
+      { "time": "32:05", "label": "Tryptase Timing & Biphasic Risk" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "First-line treatment is ALWAYS intramuscular epinephrine (1:1000 = 1 mg/mL) into the mid-anterolateral thigh (vastus lateralis). Never delay for antihistamines or steroids.",
+      "Adult dose: 0.3–0.5 mg IM (max 0.5 mg/dose). Pediatric dose: 0.01 mg/kg IM (max 0.3 mg/dose). Repeat every 5–15 minutes if symptoms persist.",
+      "Place patient supine with lower extremities elevated (left lateral decubitus if vomiting/pregnant; semi-recumbent only if severe respiratory distress). Sudden upright posture risks empty-ventricle cardiac arrest.",
+      "Serum tryptase peaks 15–180 minutes after onset; draw acute sample within 30–120 min and compare against a baseline >24h later (significant if > [1.2 × baseline + 2] ng/mL)."
+    ],
+    "diagnosticCriteria": [
+      "Acute onset (min–hours) involving skin/mucosal tissue PLUS respiratory compromise OR reduced BP/end-organ dysfunction",
+      "OR ≥2 systems (skin/mucosa, respiratory, hypotension, persistent GI symptoms) rapidly after exposure to a likely allergen",
+      "OR isolated hypotension (SBP <90 mmHg or >30% drop from baseline) after exposure to a known allergen for that patient"
+    ],
+    "tables": [
+      {
+        "title": "Epinephrine Dosing & Route Matrix (1 mg/mL = 1:1000)",
+        "headers": ["Patient Group", "Dose", "Volume (1:1000)", "Max Single Dose", "Repeat Interval"],
+        "rows": [
+          ["Adult & Child >30 kg", "0.3–0.5 mg IM", "0.3–0.5 mL", "0.5 mg", "q 5–15 min PRN"],
+          ["Child 15–30 kg", "0.15 mg IM", "0.15 mL", "0.3 mg", "q 5–15 min PRN"],
+          ["Infant / Child <15 kg", "0.01 mg/kg IM", "0.01 mL/kg", "0.15 mg", "q 5–15 min PRN"],
+          ["Refractory Shock (IV)", "0.05–0.1 mcg/kg/min", "1 mg in 250 mL NS (4 mcg/mL)", "Titrate to MAP", "Continuous infusion"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Absence of urticaria/cutaneous signs occurs in 10–20% of fatal anaphylaxis — do not rule out anaphylaxis if skin is clear.",
+      "Never administer IV bolus 1:1000 epinephrine outside cardiac arrest; risk of fatal arrhythmia and hypertensive crisis.",
+      "Patients on beta-blockers may be epinephrine-resistant: administer IV glucagon 1–5 mg over 5 min followed by 5–15 mcg/min infusion."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Rapid Triage & Diagnostic Trigger",
+      "action": "Assess ABCDE and confirm acute multi-system involvement or known-allergen hypotension.",
+      "detail": "Look for stridor, wheeze, hoarseness, tongue/uvular edema, hypotension, or severe crampy abdominal pain/vomiting within minutes to 2 hours of trigger exposure. Call for resuscitation team immediately.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1,
+      "pearls": [
+        "Up to 20% of cases present without hives or flushing, especially in perioperative or insect-venom anaphylaxis."
+      ],
+      "redFlags": [
+        "Hoarseness, stridor, or drooling signals impending upper airway obstruction — prepare early airway cart."
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Immediate IM Epinephrine (0.01 mg/kg)",
+      "action": "Inject 1:1000 (1 mg/mL) epinephrine IM into the mid-anterolateral thigh (vastus lateralis).",
+      "detail": "Use 0.3–0.5 mg in adults (0.01 mg/kg in children, max 0.3 mg). Anterolateral thigh achieves peak plasma levels in ~8 minutes versus ~34 minutes in deltoid or subcutaneous tissue.",
+      "linkedTimestamp": "08:15",
+      "linkedPage": 3,
+      "pearls": [
+        "Remove the offending trigger if still present (stop IV infusion, scrape stinger) without delaying epinephrine."
+      ],
+      "redFlags": [
+        "Subcutaneous injection or deltoid IM significantly delays therapeutic plasma concentration."
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Positioning, O2 & Rapid Crystalloid Bolus",
+      "action": "Lay patient supine with legs elevated; apply 100% O2 (10–15 L/min) and infuse 20 mL/kg isotonic crystalloid.",
+      "detail": "Up to 35% of intravascular volume can extravasate within 10 minutes due to histamine-mediated capillary leak. Establish 2 large-bore IVs and run normal saline wide open.",
+      "linkedTimestamp": "17:40",
+      "linkedPage": 4,
+      "pearls": [
+        "Pregnant patients: place in left lateral decubitus to avoid aortocaval compression."
+      ],
+      "redFlags": [
+        "Never sit or stand an anaphylactic patient up suddenly — empty-ventricle syndrome can cause immediate PEA arrest."
+      ]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Reassess q5–15m & Escalate Refractory Shock",
+      "action": "Repeat IM epinephrine every 5–15 minutes; start IV epinephrine infusion if ≥2 IM doses fail.",
+      "detail": "Mix 1 mg epinephrine in 250 mL NS (4 mcg/mL) and titrate 0.05–0.1 mcg/kg/min under continuous ECG/BP monitoring. Add nebulized albuterol for persistent bronchospasm.",
+      "linkedTimestamp": "25:10",
+      "linkedPage": 5,
+      "pearls": [
+        "For patients on beta-blockers with refractory hypotension/bradycardia, give IV glucagon 1–5 mg over 5 min."
+      ],
+      "redFlags": [
+        "Antihistamines (H1/H2) and corticosteroids are strictly second-line adjuncts and do NOT relieve airway edema or shock."
+      ]
+    },
+    {
+      "stepNumber": 5,
+      "title": "Tryptase Draw, Observation & Auto-Injector Handoff",
+      "action": "Draw acute serum tryptase at 30–120 min; observe 4–12 hours for biphasic reaction and prescribe 2 epinephrine auto-injectors.",
+      "detail": "Higher risk of biphasic reaction (up to 20%) occurs in severe initial presentations, delayed epinephrine (>30 min), or >1 dose required. Provide written Anaphylaxis Action Plan and allergy referral.",
+      "linkedTimestamp": "32:05",
+      "linkedPage": 7,
+      "pearls": [
+        "Ensure patient demonstrates proper auto-injector technique before discharge."
+      ]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "n1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Acute Allergic Reaction",
+          "kind": "entry",
+          "subtitle": "Acute onset (min–hrs)",
+          "rationale": "Any acute mucocutaneous, respiratory, cardiovascular, or GI presentation following potential allergen exposure requires immediate triage against WAO/Sampson criteria.",
+          "pdfSnippet": "WAO Diagnostic Criteria: Acute onset involving skin/mucosa plus respiratory or hemodynamic compromise, OR >=2 systems after likely allergen.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00",
+          "criteria": ["Skin/mucosa + Respiratory OR Hypotension", ">=2 systems after likely allergen", "Isolated SBP <90 mmHg after known allergen"]
+        }
+      },
+      {
+        "id": "n2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Meets Anaphylaxis Criteria?",
+          "kind": "decision",
+          "subtitle": "Airway, Breathing, or Circulation involved?",
+          "rationale": "Do not wait for urticaria if respiratory distress or hypotension is present after a known or likely trigger.",
+          "pdfSnippet": "10-20% of fatal anaphylaxis lacks cutaneous manifestations at presentation.",
+          "linkedPage": 2,
+          "linkedTimestamp": "03:40"
+        }
+      },
+      {
+        "id": "n3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Isolated Mild Urticaria Only",
+          "kind": "outcome",
+          "subtitle": "No respiratory, GI, or CV signs",
+          "rationale": "If strictly limited to skin without mucosal swelling, respiratory, GI, or hemodynamic features, treat with second-generation H1 antihistamine and observe closely.",
+          "pdfSnippet": "Non-anaphylactic urticaria: oral cetirizine/loratadine and 1-2h observation for progression.",
+          "linkedPage": 2,
+          "linkedTimestamp": "06:10"
+        }
+      },
+      {
+        "id": "n4",
+        "position": { "x": 440, "y": 290 },
+        "data": {
+          "label": "IM Epinephrine 1:1000 Immediately",
+          "kind": "alert",
+          "subtitle": "0.3–0.5 mg (0.01 mg/kg) Anterolateral Thigh",
+          "rationale": "Vastus lateralis IM achieves rapid peak plasma epinephrine (~8 min). Simultaneously position supine with legs elevated, give 100% O2, and establish IV access.",
+          "pdfSnippet": "First-line: 1 mg/mL (1:1000) IM mid-anterolateral thigh. Repeat q5-15m if inadequate response.",
+          "linkedPage": 3,
+          "linkedTimestamp": "08:15",
+          "criteria": ["Adult: 0.3–0.5 mg IM", "Pediatric: 0.01 mg/kg (max 0.3 mg)", "Supine + legs elevated", "NS 20 mL/kg bolus"]
+        }
+      },
+      {
+        "id": "n5",
+        "position": { "x": 440, "y": 440 },
+        "data": {
+          "label": "Response After 5–10 Min?",
+          "kind": "decision",
+          "subtitle": "Reassess BP, stridor, SpO2, wheeze",
+          "rationale": "Approximately 10–20% of patients require a second or third dose of epinephrine.",
+          "pdfSnippet": "If symptoms persist or worsen at 5-15 min, repeat IM epinephrine and escalate fluid resuscitation.",
+          "linkedPage": 4,
+          "linkedTimestamp": "17:40"
+        }
+      },
+      {
+        "id": "n6",
+        "position": { "x": 220, "y": 590 },
+        "data": {
+          "label": "Stabilized: Observe 4–12h",
+          "kind": "outcome",
+          "subtitle": "Tryptase + 2x Auto-Injectors",
+          "rationale": "Monitor for biphasic recurrence (especially if >1 epinephrine dose was needed). Draw acute tryptase within 30–120 min and discharge with action plan.",
+          "pdfSnippet": "Observe 4-6h (up to 12-24h if severe/refractory). Prescribe 2 epinephrine auto-injectors.",
+          "linkedPage": 7,
+          "linkedTimestamp": "32:05"
+        }
+      },
+      {
+        "id": "n7",
+        "position": { "x": 620, "y": 590 },
+        "data": {
+          "label": "Refractory Shock Protocol",
+          "kind": "alert",
+          "subtitle": "IV Epinephrine Drip + Glucagon if on Beta-Blocker",
+          "rationale": "Start continuous IV epinephrine (0.05–0.1 mcg/kg/min), repeat crystalloid boluses, consider vasopressin/norepinephrine, and give IV glucagon 1–5 mg if beta-blocked.",
+          "pdfSnippet": "Refractory anaphylaxis: IV epinephrine infusion (4 mcg/mL), ICU transfer, glucagon for beta-blocker resistance.",
+          "linkedPage": 5,
+          "linkedTimestamp": "25:10"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "e1-2", "source": "n1", "target": "n2", "condition": "neutral" },
+      { "id": "e2-3", "source": "n2", "target": "n3", "label": "No", "condition": "no" },
+      { "id": "e2-4", "source": "n2", "target": "n4", "label": "Yes", "condition": "yes" },
+      { "id": "e4-5", "source": "n4", "target": "n5", "condition": "neutral" },
+      { "id": "e5-6", "source": "n5", "target": "n6", "label": "Improved", "condition": "yes" },
+      { "id": "e5-7", "source": "n5", "target": "n7", "label": "Refractory", "condition": "no" }
+    ]
+  }
+}

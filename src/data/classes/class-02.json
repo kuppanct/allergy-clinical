@@ -1,0 +1,207 @@
+{
+  "id": "class-02",
+  "number": 2,
+  "title": "Allergic Rhinitis: ARIA Classification & Stepwise Therapy",
+  "module": "upper-airway",
+  "tags": ["rhinitis", "ARIA", "intranasal-steroids", "antihistamines", "SLIT", "SCIT"],
+  "summary": "Structured clinical evaluation and ARIA-guided stepwise management of allergic rhinitis—differentiating intermittent vs. persistent and mild vs. moderate-severe disease, optimizing intranasal corticosteroid technique, and selecting combination INCS+INAH or allergen immunotherapy.",
+  "pdf": {
+    "filePath": "/pdfs/Chapter 9 Allergic Rhinitis.pdf",
+    "keyPages": [
+      { "page": 1, "label": "ARIA Classification Matrix" },
+      { "page": 4, "label": "Differential Diagnosis & Red Flags" },
+      { "page": 8, "label": "Pharmacotherapy Step-Up" },
+      { "page": 12, "label": "Immunotherapy Indications" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Allergic Rhinitis.mp4",
+    "duration": "44:10",
+    "chapters": [
+      { "time": "00:00", "label": "Pathophysiology: Early vs Late Phase" },
+      { "time": "10:30", "label": "ARIA Phenotyping & Exam" },
+      { "time": "20:45", "label": "INCS Technique & Combination Sprays" },
+      { "time": "33:00", "label": "Rhinitis Medicamentosa & AIT" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Intranasal corticosteroids (INCS) are the single most effective monotherapy for all nasal symptoms, especially nasal congestion.",
+      "Direct INCS nozzle slightly laterally (toward the outer canthus of the ipsilateral eye) using the contralateral hand to minimize septal epistaxis.",
+      "Combination intranasal corticosteroid + intranasal antihistamine (e.g., fluticasone/azelastine) provides faster onset (<30 min) and superior symptom relief over INCS alone in moderate-severe AR.",
+      "Limit topical nasal decongestants (oxymetazoline/xylometazoline) to ≤3–5 consecutive days to prevent rhinitis medicamentosa."
+    ],
+    "diagnosticCriteria": [
+      "≥2 nasal symptoms (watery rhinorrhea, sneezing, nasal obstruction, nasal pruritus) for >1 hour/day on most days",
+      "Supportive physical signs: pale/bluish boggy inferior turbinates, allergic shiners, Dennie-Morgan folds, transverse nasal crease",
+      "Sensitization confirmed via Skin Prick Test (SPT) or allergen-specific IgE correlating with clinical history"
+    ],
+    "tables": [
+      {
+        "title": "ARIA Classification & First-Line Selection",
+        "headers": ["ARIA Category", "Duration / Frequency", "Severity Impact", "First-Line Pharmacotherapy"],
+        "rows": [
+          ["Intermittent Mild", "<4 days/wk OR <4 wks/yr", "Normal sleep, work, school", "2nd-gen oral/intranasal H1 antihistamine PRN"],
+          ["Intermittent Mod–Severe", "<4 days/wk OR <4 wks/yr", "Impaired sleep or daily function", "INCS daily OR INCS + INAH combination"],
+          ["Persistent Mild", "≥4 days/wk AND ≥4 wks/yr", "Normal sleep, work, school", "INCS daily (or 2nd-gen oral antihistamine)"],
+          ["Persistent Mod–Severe", "≥4 days/wk AND ≥4 wks/yr", "Impaired sleep or daily function", "INCS + INAH; evaluate for SCIT/SLIT if refractory"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Unilateral nasal obstruction, unilateral epistaxis, or blood-stained rhinorrhea — rule out sinonasal neoplasm, foreign body, or inverted papilloma via nasal endoscopy.",
+      "Clear unilateral watery rhinorrhea worsened by leaning forward (positive halo sign / beta-2 transferrin) — suspect CSF rhinorrhea.",
+      "First-generation sedating antihistamines (diphenhydramine, chlorpheniramine) impair psychomotor performance and should be avoided."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Symptom Phenotyping & Comorbidity Screen",
+      "action": "Classify frequency (Intermittent vs Persistent) and severity (Mild vs Moderate-Severe) per ARIA; screen for asthma.",
+      "detail": "Up to 40% of allergic rhinitis patients have concomitant asthma, and 80% of asthma patients have rhinitis. Ask about nocturnal cough, wheeze, and exercise limitation.",
+      "linkedTimestamp": "10:30",
+      "linkedPage": 1,
+      "pearls": [
+        "Distinguish 'runners/sneezers' (histamine-predominant) from 'blockers' (late-phase eosinophilic inflammation requiring INCS)."
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Exclude Mimics & Red Flags",
+      "action": "Perform anterior rhinoscopy; check for unilateral pathology, polyps, or septal perforation.",
+      "detail": "Unilateral symptoms, purulent facial pain, anosmia, or recurrent epistaxis are NOT typical of uncomplicated allergic rhinitis and warrant diagnostic nasal endoscopy.",
+      "linkedTimestamp": "14:20",
+      "linkedPage": 4,
+      "redFlags": [
+        "Unilateral mass or bleeding requires urgent ENT endoscopic evaluation."
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Initiate Targeted Pharmacotherapy & Spray Coaching",
+      "action": "Start INCS (or INCS + INAH for moderate-severe) and demonstrate lateral-aiming spray technique.",
+      "detail": "Prime bottle, clear nose with isotonic saline rinse first, tilt head slightly forward, aim toward outer eye corner, and sniff gently (avoid deep inhalation into pharynx).",
+      "linkedTimestamp": "20:45",
+      "linkedPage": 8,
+      "pearls": [
+        "Advise patients that INCS peak efficacy takes 7–14 days of daily use, unlike decongestants."
+      ]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Allergen Testing & Immunotherapy Evaluation",
+      "action": "Perform SPT/sIgE if refractory to pharmacotherapy or patient desires disease-modifying therapy.",
+      "detail": "Consider SCIT or SLIT when symptoms persist despite optimal INCS + INAH, or to prevent asthma progression in sensitized children.",
+      "linkedTimestamp": "33:00",
+      "linkedPage": 12,
+      "pearls": [
+        "Hold oral antihistamines for 5–7 days prior to Skin Prick Testing to avoid false-negative wheals."
+      ]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "r1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Chronic/Recurrent Nasal Symptoms",
+          "kind": "entry",
+          "subtitle": "Rhinorrhea, sneezing, itch, congestion",
+          "rationale": "Confirm bilateral symptom pattern and rule out structural, infectious, or drug-induced mimics.",
+          "pdfSnippet": "Evaluate symptom laterality, seasonality, indoor triggers (HDM, pets), and topical decongestant overuse.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:30"
+        }
+      },
+      {
+        "id": "r2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Red Flags Present?",
+          "kind": "decision",
+          "subtitle": "Unilateral block, epistaxis, polyps, CSF leak?",
+          "rationale": "Unilateral symptoms or bleeding mandate endoscopy/imaging before empiric rhinitis therapy.",
+          "pdfSnippet": "Red flags: unilateral obstruction, recurrent epistaxis, orbital symptoms, severe facial pain.",
+          "linkedPage": 4,
+          "linkedTimestamp": "14:20"
+        }
+      },
+      {
+        "id": "r3",
+        "position": { "x": 30, "y": 290 },
+        "data": {
+          "label": "ENT Nasal Endoscopy / CT",
+          "kind": "alert",
+          "subtitle": "Exclude mass, polyp, or CSF leak",
+          "rationale": "Refer for diagnostic nasal endoscopy before starting long-term intranasal steroids.",
+          "pdfSnippet": "Diagnostic nasal endoscopy evaluates middle meatus, sphenoethmoidal recess, and unilateral lesions.",
+          "linkedPage": 4,
+          "linkedTimestamp": "16:00"
+        }
+      },
+      {
+        "id": "r4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "ARIA Severity Assessment",
+          "kind": "decision",
+          "subtitle": "Mild vs Moderate-Severe impact?",
+          "rationale": "Sleep disturbance or impairment of daily activities/work/school classifies disease as Moderate-Severe.",
+          "pdfSnippet": "ARIA Moderate-Severe: >=1 of abnormal sleep, impaired daily/sport/leisure, impaired school/work, troublesome symptoms.",
+          "linkedPage": 1,
+          "linkedTimestamp": "12:15"
+        }
+      },
+      {
+        "id": "r5",
+        "position": { "x": 300, "y": 440 },
+        "data": {
+          "label": "Mild: 2nd-Gen Antihistamine or INCS",
+          "kind": "action",
+          "subtitle": "Cetirizine / Fexofenadine or low-dose INCS",
+          "rationale": "Non-sedating oral or intranasal H1 antihistamine suffices for mild intermittent symptoms.",
+          "pdfSnippet": "Mild intermittent AR: 2nd-gen oral H1 antihistamine or INAH PRN.",
+          "linkedPage": 8,
+          "linkedTimestamp": "20:45"
+        }
+      },
+      {
+        "id": "r6",
+        "position": { "x": 600, "y": 440 },
+        "data": {
+          "label": "Mod–Severe: INCS + INAH Combo",
+          "kind": "action",
+          "subtitle": "Fluticasone/Azelastine + Saline Rinse",
+          "rationale": "INCS + INAH combination outperforms monotherapy for congestion and ocular symptoms with rapid onset.",
+          "pdfSnippet": "Moderate-severe persistent AR: INCS daily or fixed-dose INCS + INAH.",
+          "linkedPage": 8,
+          "linkedTimestamp": "24:30"
+        }
+      },
+      {
+        "id": "r7",
+        "position": { "x": 450, "y": 590 },
+        "data": {
+          "label": "Refractory at 4 Wks? -> SPT + AIT",
+          "kind": "outcome",
+          "subtitle": "Consider SCIT or SLIT",
+          "rationale": "Verify adherence and spray technique first; if still symptomatic with confirmed IgE sensitization, initiate allergen immunotherapy.",
+          "pdfSnippet": "AIT (SCIT/SLIT) is the only disease-modifying treatment for IgE-mediated allergic rhinitis.",
+          "linkedPage": 12,
+          "linkedTimestamp": "33:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "re1-2", "source": "r1", "target": "r2", "condition": "neutral" },
+      { "id": "re2-3", "source": "r2", "target": "r3", "label": "Yes", "condition": "no" },
+      { "id": "re2-4", "source": "r2", "target": "r4", "label": "No", "condition": "yes" },
+      { "id": "re4-5", "source": "r4", "target": "r5", "label": "Mild", "condition": "neutral" },
+      { "id": "re4-6", "source": "r4", "target": "r6", "label": "Mod-Severe", "condition": "yes" },
+      { "id": "re5-7", "source": "r5", "target": "r7", "condition": "neutral" },
+      { "id": "re6-7", "source": "r6", "target": "r7", "condition": "neutral" }
+    ]
+  }
+}

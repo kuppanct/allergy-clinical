@@ -1,0 +1,37 @@
+[
+  {
+    "id": "emergency-acute",
+    "number": 1,
+    "title": "Emergency & Acute Allergic Care",
+    "description": "Rapid recognition, IM epinephrine protocols, airway stabilization, and biphasic observation.",
+    "accent": "#ef4444"
+  },
+  {
+    "id": "upper-airway",
+    "number": 2,
+    "title": "Upper Airway & ENT Allergy",
+    "description": "Allergic rhinitis, diagnostic nasal endoscopy, LPR/laryngitis, OME, and sinusitis pathways.",
+    "accent": "#0284c7"
+  },
+  {
+    "id": "lower-airway",
+    "number": 3,
+    "title": "Lower Airway & Asthma",
+    "description": "Chronic stable asthma, GINA stepwise escalation, biologics, and inhaled corticosteroid stewardship.",
+    "accent": "#0d9488"
+  },
+  {
+    "id": "cutaneous-ocular",
+    "number": 4,
+    "title": "Cutaneous & Ocular Allergy",
+    "description": "Atopic dermatitis, allergic contact dermatitis patch testing, urticaria, and allergic conjunctivitis.",
+    "accent": "#6366f1"
+  },
+  {
+    "id": "diagnostics-immunotherapy",
+    "number": 5,
+    "title": "Diagnostics, Aerobiology & Immunotherapy",
+    "description": "Skin prick testing, component-resolved diagnostics, cross-reactivity, and AIT protocols.",
+    "accent": "#d97706"
+  }
+]

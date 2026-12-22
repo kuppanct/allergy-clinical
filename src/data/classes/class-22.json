@@ -1,0 +1,165 @@
+{
+  "id": "class-22",
+  "number": 22,
+  "title": "Inborn Errors of Immunity (IEI): Jeffrey Modell Warning Signs & Workup",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["IEI", "immunodeficiency", "CVID", "SCID", "IGRT", "warning-signs"],
+  "summary": "Point-of-care recognition and first-line immunologic workup for Inborn Errors of Immunity (Primary Immunodeficiencies): Jeffrey Modell 10 Warning Signs, age-adjusted IgG/IgA/IgM interpretation, lymphocyte subsets (T/B/NK), vaccine antibody responses, and urgent SCID newborn/live-vaccine precautions.",
+  "pdf": {
+    "filePath": "/pdfs/Inborn Errors in Immunity.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Jeffrey Modell 10 Warning Signs" },
+      { "page": 5, "label": "IUIS Phenotypic Classification" },
+      { "page": 9, "label": "Tiered Lab Workup (CBC, Ig, Subsets)" },
+      { "page": 13, "label": "IGRT, Prophylaxis & Live Vaccine Rules" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Recognizing IEI vs Severe Atopy" },
+      { "time": "12:00", "label": "Tiered Immunologic Testing" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Suspect IEI when infections are Severe, Persistent, Unusual (opportunistic), or Recurrent ('SPUR'), or when severe early-onset atopy/eczema coexists with infections and autoimmunity.",
+      "Always check Absolute Lymphocyte Count (ALC) on a routine CBC — ALC <2500–3000/µL in an infant is a medical emergency (suspect SCID until flow cytometry proves otherwise).",
+      "Antibody deficiencies (CVID, XLA, Selective IgA Deficiency) account for >50% of all IEIs; always measure quantitative IgG, IgA, IgM, IgE AND functional vaccine titers (tetanus, diphtheria, pneumococcal 23-valent).",
+      "In Selective IgA Deficiency (IgA <7 mg/dL with normal IgG/IgM), screen for celiac disease (use IgG-based tTG/DGP, NOT IgA-tTG) and be aware of rare anti-IgA transfusion reactions."
+    ],
+    "diagnosticCriteria": [
+      "≥2 Jeffrey Modell Warning Signs (e.g., ≥4 new ear infections/yr, ≥2 serious sinus infections/yr, ≥2 pneumonias/yr, ≥2 deep-seated infections, FTT, need for IV antibiotics)",
+      "Tier 1 Labs: CBC with differential (ALC & ANC), quantitative IgG/IgA/IgM/IgE, HIV screen, CH50 (complement)",
+      "Tier 2 Labs: T/B/NK lymphocyte subsets (flow cytometry), protein & polysaccharide vaccine responses, DHR123 oxidative burst (CGD)"
+    ],
+    "tables": [
+      {
+        "title": "IEI Phenotypic Clues & First-Line Diagnostic Pattern",
+        "headers": ["IEI Compartment", "Hallmark Infections / Clues", "Key Screening Lab", "Urgent / First-Line Action"],
+        "rows": [
+          ["B-Cell / Antibody (CVID, XLA)", "Sinopulmonary encapsulated bacteria (S. pneumo, H. flu) >6m", "Low IgG + Low IgA/IgM + poor vaccine response", "IVIG / SCIG replacement (trough IgG >700–800 mg/dL)"],
+          ["Combined / T-Cell (SCID)", "Thrush, PJP, viral pneumonia, chronic diarrhea <6m, FTT", "ALC <2500/µL; absent CD3+ T cells; low TRECs", "HOLD ALL LIVE VACCINES; irradiated CMV-neg blood; HSCT"],
+          ["Phagocyte (CGD, LAD)", "Deep liver/lung abscesses (S. aureus, Aspergillus, Serratia)", "Abnormal DHR123 oxidative burst; delayed cord separation", "TMP-SMX + itraconazole prophylaxis; IFN-γ / HSCT"],
+          ["Complement (C5–C9 / C3)", "Recurrent Neisseria meningitidis / encapsulated sepsis", "CH50 = 0 (classical) or AH50 = 0 (alternative)", "Meningococcal/pneumococcal vaccination + prophylaxis"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER administer live-attenuated vaccines (Rotavirus, BCG, MMR, Varicella, OPV, LAIV) to infants/patients with suspected T-cell/SCID or severe combined immunodeficiency.",
+      "Always transfuse ONLY irradiated, leukoreduced, CMV-negative blood products in suspected SCID/T-cell defects to prevent fatal transfusion-associated GVHD.",
+      "Severe eczema + eosinophilia + elevated IgE + recurrent cold staphylococcal abscesses + retained primary teeth = suspect STAT3 Hyper-IgE (Job) Syndrome, not simple atopic dermatitis."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Apply SPUR & Jeffrey Modell Warning Signs",
+      "action": "Screen for Severe, Persistent, Unusual, or Recurrent infections, family history, and syndromic atopy.",
+      "detail": "Note age of onset: <6 months points to T-cell/phagocyte defects; >6 months (after maternal IgG wanes) points to B-cell/antibody defects.",
+      "linkedPage": 1,
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Tier 1 Labs (CBC ALC/ANC + Quantitative Ig + CH50)",
+      "action": "Check Absolute Lymphocyte Count, Absolute Neutrophil Count, IgG/IgA/IgM/IgE, and CH50.",
+      "detail": "Compare Ig levels against age-specific pediatric reference ranges (not adult norms).",
+      "linkedPage": 9,
+      "linkedTimestamp": "06:00",
+      "redFlags": ["Infant ALC <2500/µL = urgent flow cytometry for SCID; hold live vaccines immediately."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Tier 2 Functional Testing & Vaccine Responses",
+      "action": "Order T/B/NK subsets, tetanus/pneumococcal pre/post-vaccine titers, or DHR123 for abscesses.",
+      "detail": "A ≥2–4-fold rise in ≥50–70% of pneumococcal serotypes after PPV23 confirms intact polysaccharide antibody function.",
+      "linkedPage": 10,
+      "linkedTimestamp": "12:00"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Initiate IGRT, Antimicrobial Prophylaxis & Genetics",
+      "action": "Start IVIG/SCIG (400–600 mg/kg q3–4w) for significant hypogammaglobulinemia; send targeted IEI gene panel.",
+      "detail": "Coordinate early Immunology/HSCT referral for SCID, CGD, or syndromic IEIs.",
+      "linkedPage": 13,
+      "linkedTimestamp": "18:00"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ie1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "SPUR Infections / Syndromic Atopy",
+          "kind": "entry",
+          "subtitle": "≥2 Jeffrey Modell Warning Signs",
+          "rationale": "Initiate Tier 1 immunologic screening based on infection compartment and age.",
+          "pdfSnippet": "Check CBC with differential (ALC/ANC), IgG/IgA/IgM/IgE, and CH50.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ie2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Infant ALC <2500 or Opportunistic?",
+          "kind": "decision",
+          "subtitle": "Suspected SCID / T-cell defect?",
+          "rationale": "Lymphopenia in an infant is an immunologic emergency.",
+          "pdfSnippet": "Absent T cells / low TRECs requires immediate isolation and live-vaccine hold.",
+          "linkedPage": 9,
+          "linkedTimestamp": "06:00"
+        }
+      },
+      {
+        "id": "ie3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "SCID Protocol: Hold Live Vaccines + HSCT",
+          "kind": "alert",
+          "subtitle": "Irradiated CMV-neg blood + PJP prophylaxis",
+          "rationale": "Urgent flow cytometry (T/B/NK) and Pediatric Immunology transfer.",
+          "pdfSnippet": "Never give Rotavirus/BCG/MMR to suspected SCID.",
+          "linkedPage": 13,
+          "linkedTimestamp": "08:00"
+        }
+      },
+      {
+        "id": "ie4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Check IgG/A/M + Vaccine Titers / DHR",
+          "kind": "action",
+          "subtitle": "CVID/XLA vs CGD vs Complement",
+          "rationale": "Confirm antibody or phagocyte defect with functional assays.",
+          "pdfSnippet": "Assess tetanus & 23-valent pneumococcal responses.",
+          "linkedPage": 10,
+          "linkedTimestamp": "12:00"
+        }
+      },
+      {
+        "id": "ie5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "IGRT (IVIG/SCIG) + Gene Panel",
+          "kind": "outcome",
+          "subtitle": "Target trough IgG >700–800 mg/dL",
+          "rationale": "Prevents recurrent sinopulmonary infections and bronchiectasis.",
+          "pdfSnippet": "Subcutaneous or IV IgG replacement plus targeted genetic testing.",
+          "linkedPage": 13,
+          "linkedTimestamp": "18:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "iee1-2", "source": "ie1", "target": "ie2", "condition": "neutral" },
+      { "id": "iee2-3", "source": "ie2", "target": "ie3", "label": "Yes (SCID Risk)", "condition": "no" },
+      { "id": "iee2-4", "source": "ie2", "target": "ie4", "label": "No", "condition": "yes" },
+      { "id": "iee4-5", "source": "ie4", "target": "ie5", "condition": "neutral" }
+    ]
+  }
+}

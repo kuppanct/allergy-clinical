@@ -1,0 +1,212 @@
+{
+  "id": "class-03",
+  "number": 3,
+  "title": "Chronic Stable Asthma: GINA Stepwise Management & MART",
+  "module": "lower-airway",
+  "tags": ["asthma", "GINA", "ICS-formoterol", "MART", "spirometry", "biologics"],
+  "summary": "Evidence-based outpatient management of chronic stable asthma using GINA Track 1 (ICS-formoterol as anti-inflammatory reliever and maintenance), objective spirometry confirmation, inhaler technique verification, and phenotype-driven biologic referral for severe asthma.",
+  "pdf": {
+    "filePath": "/pdfs/Chronic Stable Asthma.pdf",
+    "keyPages": [
+      { "page": 2, "label": "Spirometry & Bronchodilator Reversibility" },
+      { "page": 5, "label": "GINA Track 1 Stepwise Ladder" },
+      { "page": 9, "label": "Inhaler Device & Adherence Audit" },
+      { "page": 13, "label": "Type 2 Biologics Selection" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Chronic Stable Asthma.mp4",
+    "duration": "51:05",
+    "chapters": [
+      { "time": "00:00", "label": "Confirming Variable Airflow Limitation" },
+      { "time": "12:40", "label": "Why SABA-Only Therapy Is Obsolete" },
+      { "time": "23:15", "label": "GINA Track 1 & MART Dosing" },
+      { "time": "37:50", "label": "Difficult-to-Treat vs Severe Asthma" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "SABA-only monotherapy is NO LONGER recommended in adults/adolescents due to increased risk of severe exacerbations and asthma-related death.",
+      "GINA Track 1 (preferred): Low-dose ICS-formoterol (budesonide-formoterol 160/4.5 mcg) as both reliever and maintenance (MART) reduces severe exacerbations by ~60% vs SABA reliever.",
+      "Before stepping up controller dose, always verify: (1) Inhaler technique, (2) Adherence, (3) Ongoing allergen/smoke exposure, (4) Comorbid rhinitis/GERD/OSA.",
+      "Biologic phenotyping (blood eosinophils ≥150–300/µL, FeNO ≥25 ppb, total IgE) is indicated at Step 5 for persistent exacerbations despite high-dose ICS-LABA."
+    ],
+    "diagnosticCriteria": [
+      "History of variable respiratory symptoms (wheeze, SOB, chest tightness, cough — worse at night/early morning)",
+      "Confirmed variable expiratory airflow limitation: FEV1/FVC <0.75–0.80 (adults) with bronchodilator reversibility ≥12% AND ≥200 mL increase in FEV1 after 200–400 mcg salbutamol",
+      "OR positive bronchial challenge (methacholine PC20 <8 mg/mL) or excessive PEF diurnal variability (>10%)"
+    ],
+    "tables": [
+      {
+        "title": "GINA Track 1 Stepwise Controller & Reliever Protocol (Adults/Adolescents)",
+        "headers": ["GINA Step", "Symptom Pattern", "Preferred Controller + Reliever", "Max Daily Formoterol"],
+        "rows": [
+          ["Step 1–2", "Symptoms <4–5 days/wk", "As-needed low-dose ICS-formoterol only", "12 inhalations/day (72 mcg)"],
+          ["Step 3", "Symptoms most days or waking ≥1x/wk", "Low-dose ICS-formoterol MART (1–2 puffs BID + PRN)", "12 inhalations/day"],
+          ["Step 4", "Daily symptoms or low lung function", "Medium-dose ICS-formoterol MART (2 puffs BID + PRN)", "12 inhalations/day"],
+          ["Step 5", "Uncontrolled on Step 4", "Add LAMA (tiotropium) + Phenotype for Biologic", "Specialist referral"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Using >2 SABA canisters per year or ≥3 reliever puffs/week indicates poor control and high exacerbation risk.",
+      "Never prescribe LABA monotherapy without an ICS in asthma (black-box risk of severe exacerbation/death).",
+      "Oral corticosteroids (OCS) should be reserved for acute exacerbations; ≥2 courses/year warrants urgent Step 5 specialist review."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm Diagnosis & Variable Airflow Limitation",
+      "action": "Perform pre/post-bronchodilator spirometry before committing to lifelong controller therapy.",
+      "detail": "Document FEV1, FVC, and reversibility (≥12% and ≥200 mL). If spirometry is normal during an asymptomatic visit, use FeNO (>25–50 ppb) or 2-week PEF variability log.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 2,
+      "pearls": [
+        "Up to 30% of empirically diagnosed 'asthma' lacks objective airflow variability on formal testing."
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Assess Symptom Control & Exacerbation Risk",
+      "action": "Score daytime symptoms, nocturnal waking, reliever use, and activity limitation over the past 4 weeks.",
+      "detail": "Check exacerbation triggers: viral URIs, dust mites, mold, NSAIDs (AERD), beta-blockers, and occupational sensitizers.",
+      "linkedTimestamp": "12:40",
+      "linkedPage": 4,
+      "redFlags": [
+        "History of ICU intubation or ≥1 severe exacerbation in the past year predicts high future mortality risk."
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Initiate GINA Track 1 (ICS-Formoterol)",
+      "action": "Prescribe budesonide-formoterol 160/4.5 mcg (1–2 puffs PRN or MART) and eliminate SABA-only rescue.",
+      "detail": "Formoterol provides rapid bronchodilation (1–3 min onset) paired with anti-inflammatory ICS delivery whenever symptoms flare.",
+      "linkedTimestamp": "23:15",
+      "linkedPage": 5,
+      "pearls": [
+        "Remind patients to rinse mouth after maintenance doses to prevent oral candidiasis and dysphonia."
+      ]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Audit Technique Before Stepping Up",
+      "action": "Observe patient using their actual inhaler; treat comorbid allergic rhinitis and check adherence.",
+      "detail": "Up to 70% of patients make critical inhaler errors (inadequate breath-hold, poor MDI actuation-inhalation coordination). Switch to DPI or add spacer if needed.",
+      "linkedTimestamp": "30:10",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 5,
+      "title": "Step 5 Biologic Phenotyping (Severe Asthma)",
+      "action": "Check blood eosinophils, FeNO, and total/specific IgE for anti-IgE, anti-IL5/5R, anti-IL4R, or anti-TSLP.",
+      "detail": "Omalizumab (allergic IgE), Mepolizumab/Benralizumab (eosinophilic ≥150–300), Dupilumab (eosinophils ≥150 or FeNO ≥25 or OCS-dependent), Tezepelumab (all severe phenotypes).",
+      "linkedTimestamp": "37:50",
+      "linkedPage": 13
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "a1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Chronic Asthma",
+          "kind": "entry",
+          "subtitle": "Variable wheeze, cough, dyspnea",
+          "rationale": "Establish objective variable expiratory airflow limitation before escalating therapy.",
+          "pdfSnippet": "Spirometry with >=12% and >=200 mL FEV1 reversibility confirms asthma.",
+          "linkedPage": 2,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "a2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Symptom Frequency?",
+          "kind": "decision",
+          "subtitle": "GINA Track 1 Baseline Triage",
+          "rationale": "Determine initial step based on symptom days per week and nocturnal awakenings.",
+          "pdfSnippet": "GINA Track 1 uses ICS-formoterol across Steps 1-4 as anti-inflammatory reliever.",
+          "linkedPage": 5,
+          "linkedTimestamp": "23:15"
+        }
+      },
+      {
+        "id": "a3",
+        "position": { "x": 60, "y": 290 },
+        "data": {
+          "label": "Step 1–2: PRN ICS-Formoterol",
+          "kind": "action",
+          "subtitle": "<4–5 days/wk, no night waking",
+          "rationale": "As-needed low-dose budesonide-formoterol only; avoids SABA-only airway inflammation.",
+          "pdfSnippet": "Step 1-2: As-needed low-dose ICS-formoterol.",
+          "linkedPage": 5,
+          "linkedTimestamp": "24:40"
+        }
+      },
+      {
+        "id": "a4",
+        "position": { "x": 480, "y": 290 },
+        "data": {
+          "label": "Step 3–4: MART Regimen",
+          "kind": "action",
+          "subtitle": "Daily ICS-Formoterol + PRN Reliever",
+          "rationale": "Low-dose (Step 3) or medium-dose (Step 4) maintenance plus as-needed puffs up to 12/day.",
+          "pdfSnippet": "MART reduces severe exacerbations while lowering cumulative oral steroid exposure.",
+          "linkedPage": 6,
+          "linkedTimestamp": "27:00"
+        }
+      },
+      {
+        "id": "a5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Controlled at 3-Month Review?",
+          "kind": "decision",
+          "subtitle": "Check technique, adherence & rhinitis first",
+          "rationale": "Never step up before verifying inhaler technique, adherence, and environmental triggers.",
+          "pdfSnippet": "Audit: Inhaler technique -> Adherence -> Comorbidities (AR, GERD) -> Triggers.",
+          "linkedPage": 9,
+          "linkedTimestamp": "30:10"
+        }
+      },
+      {
+        "id": "a6",
+        "position": { "x": 60, "y": 590 },
+        "data": {
+          "label": "Maintain / Step Down After 3m",
+          "kind": "outcome",
+          "subtitle": "Lowest effective ICS dose",
+          "rationale": "Once well controlled for 3+ months, consider stepping down ICS dose by 25–50% while retaining ICS.",
+          "pdfSnippet": "Consider step-down after 3 months of sustained control; never stop ICS completely.",
+          "linkedPage": 10,
+          "linkedTimestamp": "35:00"
+        }
+      },
+      {
+        "id": "a7",
+        "position": { "x": 480, "y": 590 },
+        "data": {
+          "label": "Step 5: Add LAMA + Biologic Workup",
+          "kind": "alert",
+          "subtitle": "Eosinophils, FeNO, IgE Phenotyping",
+          "rationale": "Add tiotropium and refer for Type 2 biologic (anti-IgE, anti-IL5/5R, anti-IL4R, or anti-TSLP).",
+          "pdfSnippet": "Severe asthma workup: blood eos >=150-300, FeNO >=25 ppb, total IgE.",
+          "linkedPage": 13,
+          "linkedTimestamp": "37:50"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ae1-2", "source": "a1", "target": "a2", "condition": "neutral" },
+      { "id": "ae2-3", "source": "a2", "target": "a3", "label": "<4d/wk", "condition": "neutral" },
+      { "id": "ae2-4", "source": "a2", "target": "a4", "label": "Most days", "condition": "yes" },
+      { "id": "ae3-5", "source": "a3", "target": "a5", "condition": "neutral" },
+      { "id": "ae4-5", "source": "a4", "target": "a5", "condition": "neutral" },
+      { "id": "ae5-6", "source": "a5", "target": "a6", "label": "Controlled", "condition": "yes" },
+      { "id": "ae5-7", "source": "a5", "target": "a7", "label": "Uncontrolled", "condition": "no" }
+    ]
+  }
+}

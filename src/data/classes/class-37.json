@@ -1,0 +1,167 @@
+{
+  "id": "class-37",
+  "number": 37,
+  "title": "Urticaria & Angioedema: EAACI/GA²LEN Stepwise Protocol",
+  "module": "cutaneous-ocular",
+  "tags": ["urticaria", "CSU", "angioedema", "omalizumab", "antihistamines", "UAS7"],
+  "summary": "EAACI/GA²LEN/EuroGuiDerm point-of-care management of Acute and Chronic Spontaneous Urticaria (CSU): differentiating transient wheals (<24h) from urticarial vasculitis (>24h with bruising), 4-fold updosing of 2nd-generation H1 antihistamines, and Step 3 omalizumab escalation.",
+  "pdf": {
+    "filePath": "/pdfs/Urticaria & Angioedema.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Acute (<6 wks) vs Chronic (≥6 wks)" },
+      { "page": 5, "label": "Urticarial Vasculitis Red Flags" },
+      { "page": 9, "label": "EAACI 3-Step CSU Treatment Ladder" },
+      { "page": 13, "label": "Omalizumab & Cyclosporine Escalation" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Urticaria and Angioedema.mp4",
+    "duration": "44:20",
+    "chapters": [
+      { "time": "00:00", "label": "Acute vs Chronic Spontaneous & Inducible Urticaria" },
+      { "time": "11:10", "label": "Individual Wheal Duration (<24h) & Vasculitis" },
+      { "time": "22:30", "label": "Step 1–2: Updosing 2nd-Gen H1 Antihistamines (4×)" },
+      { "time": "33:45", "label": "Step 3–4: Omalizumab 300 mg & Cyclosporine" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Chronic Spontaneous Urticaria (CSU) is defined by daily or almost-daily pruritic wheals ± angioedema lasting ≥6 weeks; most cases are autoimmune/autoallergic (NOT food allergy) and do NOT need broad allergy testing.",
+      "Individual urticarial wheals are fleeting and resolve within <24 hours without residual bruising or hyperpigmentation.",
+      "EAACI Step 1: Standard-dose 2nd-generation non-sedating H1 antihistamine daily (cetirizine, bilastine, fexofenadine, loratadine). Step 2: Updose up to 4-FOLD if uncontrolled after 2–4 weeks.",
+      "EAACI Step 3: Add Omalizumab 300 mg SC every 4 weeks if refractory to 4× H1 antihistamine; Step 4: Cyclosporine (3–5 mg/kg/day) for omalizumab non-responders."
+    ],
+    "diagnosticCriteria": [
+      "Circumscribed superficial pruritic wheals with surrounding reflex erythema, resolving within 30 min–24h",
+      "Chronic (>6 wks): check limited baseline labs ONLY — CBC with diff, CRP/ESR (plus IgG anti-TPO and Total IgE as CSU predictors)",
+      "Inducible urticaria (CIndU): confirm with targeted provocation (FricTest for symptomatic dermographism, ice-cube test for cold urticaria)"
+    ],
+    "tables": [
+      {
+        "title": "EAACI/GA²LEN Stepwise CSU Management & Vasculitis Differentiation",
+        "headers": ["Step / Entity", "Regimen / Feature", "Assessment Window", "Key Clinical Rule"],
+        "rows": [
+          ["Step 1 (First-Line)", "2nd-Gen H1 Antihistamine (1× standard daily)", "2–4 weeks", "Avoid 1st-gen sedating antihistamines"],
+          ["Step 2 (Updosing)", "Increase SAME 2nd-Gen H1 up to 4× daily", "2–4 weeks", "Do NOT combine multiple different H1s arbitrarily"],
+          ["Step 3 (Biologic)", "Add Omalizumab 300 mg SC q4w", "12–24 weeks", "High efficacy regardless of baseline IgE"],
+          ["Step 4 (Refractory)", "Add Cyclosporine A (up to 5 mg/kg/day)", "Monitor BP & Cr", "Reserve for omalizumab failures; avoid chronic OCS"],
+          ["Urticarial Vasculitis", "Wheals >24–48h, burning/pain, purpura/bruising", "Punch biopsy + C3/C4", "Biopsy shows leukocytoclastic vasculitis"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Individual wheals lasting >24 hours, painful/burning (rather than itchy), or leaving residual bruising/hyperpigmentation = suspect Urticarial Vasculitis -> skin biopsy + complement (C3/C4).",
+      "Recurrent angioedema WITHOUT wheals (especially with abdominal pain or family history) = rule out Bradykinin-mediated HAE or ACE-inhibitor angioedema.",
+      "Avoid chronic oral corticosteroids in CSU; limit OCS to ≤10-day short rescue bursts only for severe acute flares."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Classify Duration & Screen Wheal Duration (<24h)",
+      "action": "Separate acute (<6 wks) from chronic (≥6 wks) and confirm individual wheals fade within 24 hours without bruising.",
+      "detail": "Screen for NSAID exacerbation, ACE-inhibitor use, and physical inducible triggers (cold, pressure, cholinergic, dermographism).",
+      "linkedTimestamp": "11:10",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 2,
+      "title": "Minimal Lab Workup & UAS7 Tracking",
+      "action": "Order CBC, CRP/ESR (plus Total IgE & anti-TPO in CSU); avoid broad food/aeroallergen panels.",
+      "detail": "Track Urticaria Activity Score (UAS7, 0–42) and Angioedema Activity Score weekly.",
+      "linkedTimestamp": "16:40",
+      "linkedPage": 6
+    },
+    {
+      "stepNumber": 3,
+      "title": "Step 1 -> Step 2 (Updose 2nd-Gen H1 up to 4×)",
+      "action": "Start daily 2nd-gen H1 antihistamine; if UAS7 remains >6 after 2–4 weeks, updose to 4× daily.",
+      "detail": "Warn patients about mild dose-dependent sedation with cetirizine at 4×; bilastine/fexofenadine remain non-sedating.",
+      "linkedTimestamp": "22:30",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 4,
+      "title": "Step 3 Omalizumab 300 mg SC q4w",
+      "action": "Add omalizumab 300 mg SC q4w if refractory to 4× antihistamine; avoid chronic oral steroids.",
+      "detail": "Step down/up-titrate interval once complete control (UAS7 = 0) is sustained.",
+      "linkedTimestamp": "33:45",
+      "linkedPage": 13
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ur1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Chronic Urticaria (≥6 Weeks)",
+          "kind": "entry",
+          "subtitle": "Wheals ± Angioedema; Check UAS7",
+          "rationale": "Confirm fleeting wheals (<24h) and screen for inducible triggers or NSAID aggravation.",
+          "pdfSnippet": "CSU is rarely caused by food allergy; avoid undirected IgE panels.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ur2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Wheals >24h / Bruising / Fever?",
+          "kind": "decision",
+          "subtitle": "Screen for Urticarial Vasculitis / Autoinflammatory",
+          "rationale": "Fixed painful or purpuric lesions require skin biopsy.",
+          "pdfSnippet": "Wheals >24h with residual bruising -> biopsy for leukocytoclastic vasculitis.",
+          "linkedPage": 5,
+          "linkedTimestamp": "11:10"
+        }
+      },
+      {
+        "id": "ur3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Skin Biopsy + C3/C4 / Systemic Workup",
+          "kind": "alert",
+          "subtitle": "Exclude Urticarial Vasculitis / Schnitzler",
+          "rationale": "Check serum complement, SPEP, and histopathology before CSU protocol.",
+          "pdfSnippet": "Hypocomplementemic urticarial vasculitis requires rheumatology/immunology care.",
+          "linkedPage": 5,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "ur4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Step 1–2: 2nd-Gen H1 (1× -> 4× Daily)",
+          "kind": "action",
+          "subtitle": "Reassess UAS7 after 2–4 weeks",
+          "rationale": "Updosing a single non-sedating H1 up to 4× controls ~60% of CSU patients.",
+          "pdfSnippet": "Updose 2nd-gen H1 up to 4-fold before adding biologics.",
+          "linkedPage": 9,
+          "linkedTimestamp": "22:30"
+        }
+      },
+      {
+        "id": "ur5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Step 3–4: Omalizumab 300 mg -> CsA",
+          "kind": "outcome",
+          "subtitle": "SC q4w if refractory to 4× H1",
+          "rationale": "Omalizumab achieves rapid control in antihistamine-refractory CSU.",
+          "pdfSnippet": "Omalizumab 300 mg q4w is standard Step 3 therapy; cyclosporine at Step 4.",
+          "linkedPage": 13,
+          "linkedTimestamp": "33:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ure1-2", "source": "ur1", "target": "ur2", "condition": "neutral" },
+      { "id": "ure2-3", "source": "ur2", "target": "ur3", "label": "Yes", "condition": "no" },
+      { "id": "ure2-4", "source": "ur2", "target": "ur4", "label": "No (<24h)", "condition": "yes" },
+      { "id": "ure4-5", "source": "ur4", "target": "ur5", "label": "Refractory", "condition": "neutral" }
+    ]
+  }
+}

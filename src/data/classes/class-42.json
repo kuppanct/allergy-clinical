@@ -1,0 +1,135 @@
+{
+  "id": "class-42",
+  "number": 42,
+  "title": "Food Allergy: Oral Food Challenges & Emergency Readiness (Video)",
+  "module": "emergency-acute",
+  "tags": ["food-allergy", "OFC", "baked-milk", "baked-egg", "anaphylaxis", "LEAP"],
+  "summary": "Video-led practical guide to Oral Food Challenges (OFC), baked-milk and baked-egg dietary ladders, early peanut/egg introduction in high-risk infants, and emergency epinephrine auto-injector counseling.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/F Allergy.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "When to Perform an Oral Food Challenge" },
+      { "time": "10:15", "label": "OFC Dosing Protocol & Stopping Rules" },
+      { "time": "19:30", "label": "Baked-Milk & Baked-Egg Tolerance" },
+      { "time": "27:45", "label": "Early Introduction & Epinephrine Action Plans" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Open or single-blind placebo-controlled Oral Food Challenge (OFC) is the definitive gold standard to confirm food allergy or prove tolerance resolution.",
+      "Pre-OFC safety checklist: (1) Hold antihistamines 5–7 days, (2) Stable asthma (FEV1 ≥80%, no recent SABA/OCS), (3) No acute febrile illness, (4) Weight-based IM epinephrine drawn/ready.",
+      "Standard OFC doses escalate every 15–20 minutes (e.g., 1%, 4%, 10%, 20%, 25%, 40% of total age-appropriate serving) followed by 2 hours of post-challenge observation.",
+      "Stop the OFC immediately at the first objective sign (≥2 hives, angioedema, repetitive vomiting, wheeze, stridor, drop in BP) and administer IM epinephrine if systemic/respiratory."
+    ],
+    "diagnosticCriteria": [
+      "Equivocal SPT (3–7 mm) or sIgE below 95% PPV cutoff, OR ≥50% serial sIgE decline suggesting tolerance",
+      "Patient clinically stable (no active asthma flare, eczema flare, or intercurrent infection)",
+      "Informed written consent obtained prior to challenge"
+    ],
+    "tables": [
+      {
+        "title": "Oral Food Challenge (OFC) Graded Dosing & Stopping Criteria",
+        "headers": ["OFC Phase", "Protocol / Criteria", "Observation", "Action"],
+        "rows": [
+          ["Pre-OFC Gate", "Hold H1 5–7d; FEV1 ≥80%; no fever/wheeze", "Baseline vitals & lung exam", "Defer if asthma unstable"],
+          ["Graded Dosing", "5–7 escalating steps q15–20m (total ~1 serving)", "Assess skin/oropharynx/lungs pre-dose", "Hold/repeat step if mild subjective itch"],
+          ["Positive Stop", "Objective hives, angioedema, wheeze, vomiting", "Treat immediately", "H1 for mild skin; IM Epi for systemic/airway"],
+          ["Passed OFC", "Full serving tolerated without objective signs", "Observe 2 hours post-final dose", "Incorporate food regularly (≥2–3×/wk)"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Subjective oral itching alone (without objective signs) is NOT an automatic stop — observe closely and repeat/continue cautiously; objective respiratory/CV signs require immediate IM epinephrine.",
+      "Once a patient passes an OFC, regular dietary intake (2–3×/week) is recommended to maintain long-term tolerance."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Pre-Challenge Safety & Consent Check",
+      "action": "Verify antihistamine hold (5–7d), stable asthma, baseline vitals, and signed consent.",
+      "detail": "Pre-calculate weight-based IM epinephrine (0.01 mg/kg) before giving the first food dose.",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Execute Graded Dosing (q15–20 Min)",
+      "action": "Administer incremental portions of the test food every 15–20 minutes while examining skin, throat, and lungs.",
+      "detail": "Stop immediately upon any objective cutaneous, GI, respiratory, or cardiovascular sign.",
+      "linkedTimestamp": "10:15"
+    },
+    {
+      "stepNumber": 3,
+      "title": "2-Hour Observation & Dietary Liberalization",
+      "action": "Observe 2 hours after final dose; counsel family to keep passed foods in regular rotation.",
+      "detail": "For positive challenges, observe 4+ hours post-epinephrine and update the Anaphylaxis Action Plan.",
+      "linkedTimestamp": "27:45"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "fc1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Candidate for Oral Food Challenge (OFC)",
+          "kind": "entry",
+          "subtitle": "Verify H1 Hold + Asthma Stability",
+          "rationale": "Confirm safety before administering graded food doses.",
+          "pdfSnippet": "Hold H1 blockers 5-7d; ensure FEV1 ≥80%.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "fc2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Objective Reaction During Graded Dosing?",
+          "kind": "decision",
+          "subtitle": "Hives, wheeze, vomiting, hypotension?",
+          "rationale": "Any objective sign terminates the challenge.",
+          "pdfSnippet": "Stop immediately at first objective sign.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:15"
+        }
+      },
+      {
+        "id": "fc3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Stop OFC -> Treat (IM Epi if Systemic)",
+          "kind": "alert",
+          "subtitle": "Observe 4h + Action Plan",
+          "rationale": "Confirm allergy, treat promptly, and prescribe 2× epinephrine auto-injectors.",
+          "pdfSnippet": "Administer IM epinephrine immediately for respiratory/CV/multisystem signs.",
+          "linkedPage": 1,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "fc4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Passed OFC -> Observe 2h + Liberalize",
+          "kind": "outcome",
+          "subtitle": "Eat regularly (≥2–3×/wk) to maintain tolerance",
+          "rationale": "Removes unnecessary dietary restriction.",
+          "pdfSnippet": "2-hour observation post final serving.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "fce1-2", "source": "fc1", "target": "fc2", "condition": "neutral" },
+      { "id": "fce2-3", "source": "fc2", "target": "fc3", "label": "Positive", "condition": "no" },
+      { "id": "fce2-4", "source": "fc2", "target": "fc4", "label": "Passed", "condition": "yes" }
+    ]
+  }
+}

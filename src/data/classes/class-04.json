@@ -1,0 +1,144 @@
+{
+  "id": "class-04",
+  "number": 4,
+  "title": "Allergic Children & the Environment: Exposome, Pets, Smoke & School",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["paediatric-allergy", "environment", "tobacco-smoke", "PM2.5", "pets", "school-plan"],
+  "summary": "Pediatric environmental allergy management: mitigating second/third-hand tobacco smoke, indoor/outdoor air pollution (PM2.5, NO2), early-life microbiome & pet paradoxes, school/daycare anaphylaxis & asthma readiness, and evidence-based home bedroom remediation.",
+  "pdf": {
+    "filePath": "/pdfs/Allergic Children and the Environment 2026.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Pediatric Exposome & Atopic March" },
+      { "page": 5, "label": "Tobacco Smoke, Biomass & PM2.5" },
+      { "page": 9, "label": "Bedroom Remediation & Pet Exposure" },
+      { "page": 13, "label": "School Asthma & Anaphylaxis Plans" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Allergic Child and the Environment.mp4",
+    "duration": "41:30",
+    "chapters": [
+      { "time": "00:00", "label": "Early-Life Exposome & Atopic March" },
+      { "time": "11:00", "label": "Tobacco Smoke, Biomass Fuel & Traffic PM2.5" },
+      { "time": "22:15", "label": "Pets, Dust Mites & Bedroom Control" },
+      { "time": "32:40", "label": "School & Daycare Emergency Preparedness" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Prenatal and postnatal Environmental Tobacco Smoke (ETS) and indoor biomass cooking smoke are the #1 modifiable triggers of pediatric wheezing, asthma exacerbations, and steroid resistance.",
+      "Third-hand smoke residues on caregivers' clothing, hair, and upholstery persist for weeks and continue to irritate infant airways — smoke-free home/car policies must be total.",
+      "Once a child is sensitized to cat (Fel d 1) or dog (Can f 1), HEPA filtration and keeping pets out of the bedroom help, though pet removal is most effective for severe refractory asthma (note Fel d 1 lingers for months).",
+      "Every school-aged child with asthma or food/venom anaphylaxis needs a written, annually updated School Action Plan + in-school rescue inhaler/spacer and 2 epinephrine auto-injectors."
+    ],
+    "diagnosticCriteria": [
+      "Obtain structured Pediatric Environmental History: home dampness/mold, carpeting, stuffed toys, pets, cooking fuel, parental smoking, traffic proximity",
+      "Screen for indoor/outdoor trigger correlation (nocturnal cough/wheeze -> bedroom HDM/pet; school/playground -> pollen/exercise)",
+      "Verify school/daycare emergency medication availability before every academic term"
+    ],
+    "tables": [
+      {
+        "title": "Pediatric Environmental Triggers & Practical Mitigation",
+        "headers": ["Exposure", "Clinical Impact in Children", "Ineffective Myth", "Evidence-Based Action"],
+        "rows": [
+          ["Tobacco / Vaping Smoke", "↑ Severe asthma, OME, steroid resistance", "Smoking near open window or in another room", "Complete smoke-free home/car + cessation support"],
+          ["Traffic PM2.5 / Biomass", "Airway remodeling, ↑ ED visits", "Surgical cloth masks alone for fine PM2.5", "HEPA purifier in bedroom; clean cooking ventilation"],
+          ["Bedroom HDM & Stuffed Toys", "Perennial rhinitis & nocturnal asthma", "Vacuuming without HEPA / encasings", "Impermeable encasings + >55°C weekly wash + <50% RH"],
+          ["Cat / Dog Dander", "Chronic asthma in sensitized children", "Hypoallergenic dog/cat breeds (still shed Fel d 1/Can f 1)", "Keep pet out of bedroom + HEPA; consider rehoming if severe"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "There is NO such thing as a truly 'hypoallergenic' cat or dog breed — all shed major allergens (Fel d 1, Can f 1) in saliva, dander, and urine.",
+      "Ozone-generating 'air purifiers' worsen airway inflammation and bronchospasm — prescribe ONLY true mechanical HEPA (H13/H14) purifiers without ionizers.",
+      "Uncontrolled exposure to indoor dampness/mold or ETS markedly blunts inhaled corticosteroid (ICS) responsiveness."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Structured Pediatric Environmental Audit",
+      "action": "Screen for ETS/vaping, cooking fuel, bedroom carpeting, stuffed toys, dampness, and pets.",
+      "detail": "Ask specifically about caregivers smoking outside and changing clothes before holding infants (third-hand smoke).",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Targeted Bedroom Remediation",
+      "action": "Prioritize the child's bedroom (where 10–12 hours/day are spent): allergen encasings, >55°C wash, <50% RH, and HEPA.",
+      "detail": "Freeze non-washable stuffed toys overnight monthly or reduce to washable favorites.",
+      "linkedTimestamp": "22:15",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 3,
+      "title": "School & Daycare Action Plan Handoff",
+      "action": "Provide signed Asthma & Anaphylaxis Action Plans, spacer-paired rescue inhaler, and 2 epinephrine auto-injectors.",
+      "detail": "Counsel parents on self-carry readiness for older children and staff training for younger children.",
+      "linkedTimestamp": "32:40",
+      "linkedPage": 13
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ac1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Pediatric Allergic Child — Home & School",
+          "kind": "entry",
+          "subtitle": "Environmental & Exposome Screen",
+          "rationale": "Identify modifiable indoor/outdoor exposures driving airway inflammation.",
+          "pdfSnippet": "Tobacco smoke, biomass fuel, and HDM are top modifiable pediatric triggers.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ac2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Active ETS / Mold / Severe Pet Exposure?",
+          "kind": "decision",
+          "subtitle": "Driving uncontrolled asthma or steroid resistance?",
+          "rationale": "Ongoing smoke or mold exposure prevents controller medications from achieving control.",
+          "pdfSnippet": "ETS impairs ICS responsiveness and increases OME and wheezing.",
+          "linkedPage": 5,
+          "linkedTimestamp": "11:00"
+        }
+      },
+      {
+        "id": "ac3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Smoke-Free Mandate + Dampness Fix",
+          "kind": "alert",
+          "subtitle": "True HEPA (No Ozone) + Cessation Support",
+          "rationale": "Eliminate indoor/car smoke and repair water leaks before escalating systemic therapy.",
+          "pdfSnippet": "Avoid ozone-generating purifiers; use true mechanical HEPA.",
+          "linkedPage": 7,
+          "linkedTimestamp": "16:00"
+        }
+      },
+      {
+        "id": "ac4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Bedroom HDM Bundle + School Action Plan",
+          "kind": "outcome",
+          "subtitle": "Encasings + >55°C Wash + School Epi/Spacer",
+          "rationale": "Focus remediation on the child's sleeping environment and ensure school emergency readiness.",
+          "pdfSnippet": "Equip schools with updated Asthma/Anaphylaxis Action Plans.",
+          "linkedPage": 13,
+          "linkedTimestamp": "32:40"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ace1-2", "source": "ac1", "target": "ac2", "condition": "neutral" },
+      { "id": "ace2-3", "source": "ac2", "target": "ac3", "label": "Yes", "condition": "no" },
+      { "id": "ace2-4", "source": "ac2", "target": "ac4", "label": "Standard", "condition": "yes" }
+    ]
+  }
+}

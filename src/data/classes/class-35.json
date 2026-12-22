@@ -1,0 +1,151 @@
+{
+  "id": "class-35",
+  "number": 35,
+  "title": "Specific Diagnosis of Allergy: Skin Prick, Intradermal & Provocation",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["SPT", "intradermal", "histamine", "provocation", "allergen-extracts", "wheal"],
+  "summary": "Bedside technical and clinical mastery of Specific Allergy Diagnostics: standardized Skin Prick Testing (SPT) controls, medication washout windows, wheal-and-flare measurement (≥3 mm), intradermal testing indications, and nasal/conjunctival/oral provocation challenges.",
+  "pdf": {
+    "filePath": "/pdfs/Specific Diagnosis of Allergy.pdf",
+    "keyPages": [
+      { "page": 1, "label": "SPT Principle & Allergen Selection" },
+      { "page": 4, "label": "Medication Washout Windows" },
+      { "page": 8, "label": "Reading Wheal ≥3 mm & Controls" },
+      { "page": 12, "label": "Intradermal & Challenge Testing" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "SPT Technique & Controls" },
+      { "time": "12:00", "label": "Medication Washouts & False Negatives" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Every SPT panel MUST include a positive control (histamine 10 mg/mL, read at 10–15 min) and negative control (glycerinated saline, read at 15–20 min).",
+      "A positive SPT is defined as a mean wheal diameter ≥3 mm GREATER than the negative saline control (not erythema alone).",
+      "Hold oral H1 antihistamines (cetirizine, loratadine, fexofenadine) for 5–7 days, tricyclic antidepressants (doxepin, amitriptyline) for 7–14 days, and omalizumab (note prolonged suppression) prior to SPT.",
+      "Intradermal testing (IDT) is more sensitive but carries higher systemic reaction risk and lower specificity — reserve IDT primarily for venom and drug (penicillin) allergy after negative SPT."
+    ],
+    "diagnosticCriteria": [
+      "Mean wheal diameter = (D + d) / 2 ≥ 3 mm above negative control at 15–20 minutes",
+      "Valid positive histamine control (≥3 mm wheal) confirming absence of antihistamine suppression",
+      "Valid negative saline control (<3 mm) confirming absence of dermatographism"
+    ],
+    "tables": [
+      {
+        "title": "Pre-SPT Medication Washout & Interference Guide",
+        "headers": ["Medication Class", "Impact on SPT Wheal", "Recommended Hold Before SPT", "Notes"],
+        "rows": [
+          ["2nd-Gen Oral H1 Antihistamines", "Suppresses wheal & flare", "5–7 days", "Switch to in vitro sIgE if cannot stop"],
+          ["1st-Gen H1 / H2 Blockers", "Suppresses (H1 strong, H2 mild)", "3–5 days (H1), 24–48h (H2)", "Avoid 1st-gen sedating agents"],
+          ["Tricyclic Antidepressants (Doxepin)", "Potent H1 blockade", "7–14 days", "Consult prescriber before holding"],
+          ["Topical Steroids (at test site)", "Blunts local mast-cell response", "7 days on forearm/back", "Use unaffected skin site instead"],
+          ["INCS, ICS, Montelukast, Oral Steroids (short)", "Minimal/No effect on SPT wheal", "No hold needed", "Safe to continue asthma/rhinitis controllers"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER perform intradermal testing (IDT) for food allergens — high risk of severe/fatal anaphylaxis and unacceptable false-positive rate.",
+      "Always have 1:1000 IM epinephrine, oxygen, and resuscitation kit immediately available during SPT/IDT and provocation challenges.",
+      "Avoid SPT in patients with uncontrolled asthma (FEV1 <70%) or acute urticaria/dermatographism."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Verify Washouts, Skin Integrity & Asthma Control",
+      "action": "Confirm 5–7 day antihistamine hold, intact volar forearm/upper back skin, and stable asthma.",
+      "detail": "Note that intranasal steroids, inhaled steroids, and montelukast do NOT suppress SPT and should be continued.",
+      "linkedPage": 4,
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Apply Extracts ≥2 cm Apart with Positive/Negative Controls",
+      "action": "Place drops ≥2 cm apart (to prevent flare overlap), prick at 1 mm depth without bleeding, and wait 15–20 min.",
+      "detail": "Use standardized extracts whenever available (dust mite, cat, dog, grass/ragweed/birch pollens, venom).",
+      "linkedPage": 8,
+      "linkedTimestamp": "06:00"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Measure Mean Wheal & Correlate Clinically",
+      "action": "Measure longest wheal diameter + perpendicular midpoint; positive = ≥3 mm over saline control.",
+      "detail": "If histamine fails (<3 mm) or saline is positive (≥3 mm dermatographism), invalidate the test and switch to in vitro sIgE.",
+      "linkedPage": 8,
+      "linkedTimestamp": "12:00"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Escalate to IDT (Venom/Drug) or Provocation Challenge",
+      "action": "Use IDT only for negative-SPT venom/penicillin; use nasal/oral provocation when sensitization relevance is unclear.",
+      "detail": "Never perform intradermal testing with food extracts.",
+      "linkedPage": 12,
+      "linkedTimestamp": "18:00"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "sd1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Candidate for Skin Prick Testing (SPT)",
+          "kind": "entry",
+          "subtitle": "Verify washouts & asthma control",
+          "rationale": "Check 5–7d antihistamine hold and skin suitability before placing extracts.",
+          "pdfSnippet": "Continue ICS/INCS/montelukast; hold oral H1 antihistamines 5-7 days.",
+          "linkedPage": 4,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "sd2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Controls Valid at 15–20 Min?",
+          "kind": "decision",
+          "subtitle": "Histamine ≥3 mm AND Saline <3 mm?",
+          "rationale": "Invalid controls indicate antihistamine suppression or dermatographism.",
+          "pdfSnippet": "Positive control ≥3 mm and negative control <3 mm required for valid SPT.",
+          "linkedPage": 8,
+          "linkedTimestamp": "12:00"
+        }
+      },
+      {
+        "id": "sd3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Invalid Controls -> Use In Vitro sIgE",
+          "kind": "alert",
+          "subtitle": "Order ImmunoCAP / CRD instead",
+          "rationale": "Do not interpret allergen wheals if histamine is suppressed or saline is reactive.",
+          "pdfSnippet": "Switch to serum sIgE when controls fail.",
+          "linkedPage": 8,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "sd4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Allergen Wheal ≥3 mm Over Control?",
+          "kind": "outcome",
+          "subtitle": "Correlate with history; IDT only for Drug/Venom",
+          "rationale": "Sensitization + matching exposure confirms IgE-mediated allergy; negative SPT in venom/drug proceeds to IDT.",
+          "pdfSnippet": "Never perform intradermal testing for food allergens.",
+          "linkedPage": 12,
+          "linkedTimestamp": "18:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "sde1-2", "source": "sd1", "target": "sd2", "condition": "neutral" },
+      { "id": "sde2-3", "source": "sd2", "target": "sd3", "label": "Invalid", "condition": "no" },
+      { "id": "sde2-4", "source": "sd2", "target": "sd4", "label": "Valid", "condition": "yes" }
+    ]
+  }
+}

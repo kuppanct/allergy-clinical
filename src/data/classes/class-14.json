@@ -1,0 +1,144 @@
+{
+  "id": "class-14",
+  "number": 14,
+  "title": "Current Status of Allergens in Allergy Practice in India",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["India-allergens", "Parthenium", "Cynodon", "HDM", "standardization", "AIT"],
+  "summary": "Region-specific clinical guide to aeroallergens and extract standardization in Indian allergy practice: Dermatophagoides mites, Cockroach, Parthenium hysterophorus, Cynodon dactylon, Amaranthus, Holoptelea, Aspergillus/Alternaria, and overcoming non-standardized extract variability in SPT and SCIT.",
+  "pdf": {
+    "filePath": "/pdfs/Current Status of Allergens in Allergy Practice in India -.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Indian Aeroallergen Epidemiology" },
+      { "page": 5, "label": "Regional Pollen & Fungal Profiles" },
+      { "page": 9, "label": "Extract Standardization (w/v vs BAU/PNU)" },
+      { "page": 12, "label": "Quality Control in Indian SCIT" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/CSA in India.mp4",
+    "duration": "39:00",
+    "chapters": [
+      { "time": "00:00", "label": "Epidemiology of Sensitization in India" },
+      { "time": "10:30", "label": "Dominant Indian Pollens, Mites & Insects" },
+      { "time": "21:00", "label": "Standardized vs Non-Standardized (w/v) Extracts" },
+      { "time": "30:15", "label": "Improving SPT & Immunotherapy Consistency" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "House Dust Mites (Dermatophagoides pteronyssinus, D. farinae, and Blomia tropicalis in coastal/humid regions) and Cockroach (Periplaneta americana, Blattella germanica) are the #1 indoor perennial sensitizers across India.",
+      "Major outdoor Indian pollens: Parthenium hysterophorus (Congress grass — causes both respiratory allergy & severe airborne contact dermatitis), Cynodon dactylon (Bermuda grass), Amaranthus spinosus, Prosopis juliflora, Holoptelea integrifolia, and Ricinus communis.",
+      "Many indigenous Indian extracts are labeled in weight/volume (w/v, e.g., 1:10 or 1:50) or PNU rather than biologically standardized BAU/SQ units — batch-to-batch potency can vary substantially.",
+      "Avoid testing or compounding irrelevant temperate Western pollens (e.g., ragweed/birch) in non-exposed Indian patients; focus on regionally validated extracts."
+    ],
+    "diagnosticCriteria": [
+      "Select regional SPT panel tailored to North/South/Coastal/Central Indian aerobiology",
+      "Include Blomia tropicalis alongside D. pteronyssinus/farinae in humid coastal & southern regions",
+      "Verify positive histamine (10 mg/mL) and negative saline controls on every Indian SPT panel"
+    ],
+    "tables": [
+      {
+        "title": "Dominant Indian Aeroallergens & Clinical Considerations",
+        "headers": ["Allergen Group", "Key Indian Species", "Peak Region / Context", "Clinical / Extract Note"],
+        "rows": [
+          ["Dust Mites", "D. pteronyssinus, D. farinae, Blomia tropicalis", "Pan-India; Blomia high in coastal/humid zones", "Include Blomia in coastal/South India panels"],
+          ["Weeds & Trees", "Parthenium, Amaranthus, Holoptelea, Prosopis", "Post-monsoon / Spring–Summer (region-specific)", "Parthenium also causes airborne ACD (sesquiterpene lactones)"],
+          ["Grasses", "Cynodon dactylon, Imperata, Pennisetum", "Extended tropical/subtropical seasons", "Cynodon shows limited cross-reactivity with temperate timothy"],
+          ["Insects & Molds", "Periplaneta americana, Aspergillus, Alternaria", "Urban homes, damp monsoon season", "Never mix mold/cockroach with pollen/HDM in SCIT"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Switching between two different manufacturers of non-standardized w/v extracts at the same nominal dilution can cause severe unexpected SCIT anaphylaxis — always reduce dose by ≥50% on manufacturer/batch change.",
+      "Parthenium hysterophorus causes both IgE-mediated rhinitis/asthma AND severe photo-aggravated airborne Allergic Contact Dermatitis (requires Patch Testing, not just SPT).",
+      "Do not rely on obsolete >20-allergen 'shotgun' bacterial/dust extracts for immunotherapy; stick to evidence-based relevant allergens."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Curate a Region-Specific Indian SPT Panel",
+      "action": "Use locally validated mites (Der p, Der f, Blomia), cockroach, Cynodon, Parthenium, Amaranthus, and Aspergillus/Alternaria.",
+      "detail": "Avoid bloated 80-prick panels containing irrelevant non-native pollens.",
+      "linkedTimestamp": "10:30",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 2,
+      "title": "Audit Extract Potency & Cold Chain",
+      "action": "Prefer standardized extracts (BAU/IR) where available; maintain strict 2–8°C refrigeration for all w/v and glycerinated vials.",
+      "detail": "Do not use extracts past expiration or exposed to ambient heat.",
+      "linkedTimestamp": "21:00",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 3,
+      "title": "Safe SCIT Compounding & Batch-Change Step-Back",
+      "action": "Isolate fungal/cockroach extracts from pollens/HDM and reduce dose ≥50% whenever changing extract manufacturer or new w/v lot.",
+      "detail": "Observe all SCIT patients for 30 minutes with 1:1000 epinephrine on hand.",
+      "linkedTimestamp": "30:15",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "in1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Indian Allergy Patient Evaluation",
+          "kind": "entry",
+          "subtitle": "Regional Aerobio & Indoor History",
+          "rationale": "Select SPT/sIgE panel matching local Indian flora, mites, and climate.",
+          "pdfSnippet": "HDM (incl. Blomia), cockroach, Cynodon, Parthenium, and Aspergillus lead sensitization.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "in2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Airborne Dermatitis (Exposed Face/Neck)?",
+          "kind": "decision",
+          "subtitle": "Suspect Parthenium Contact Dermatitis?",
+          "rationale": "Parthenium causes Type IV ACD in addition to respiratory Type I allergy.",
+          "pdfSnippet": "Patch testing (not SPT) diagnoses Parthenium airborne contact dermatitis.",
+          "linkedPage": 6,
+          "linkedTimestamp": "13:00"
+        }
+      },
+      {
+        "id": "in3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Patch Test + Photoprotection",
+          "kind": "action",
+          "subtitle": "Indian Standard Series (Parthenium)",
+          "rationale": "Confirm Type IV sensitization and prescribe strict avoidance + topical steroids/TCI.",
+          "pdfSnippet": "Airborne ACD spares retroauricular/under-chin folds initially before spreading.",
+          "linkedPage": 6,
+          "linkedTimestamp": "15:00"
+        }
+      },
+      {
+        "id": "in4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Targeted SCIT / SLIT (Standardized)",
+          "kind": "outcome",
+          "subtitle": "Separate Mold/Cockroach · Step-Back New Lots",
+          "rationale": "Focus AIT on 1–3 clinically dominant allergens with strict cold-chain and 30-min wait.",
+          "pdfSnippet": "Reduce dose ≥50% when switching non-standardized w/v extract batches.",
+          "linkedPage": 12,
+          "linkedTimestamp": "30:15"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ine1-2", "source": "in1", "target": "in2", "condition": "neutral" },
+      { "id": "ine2-3", "source": "in2", "target": "in3", "label": "Dermatitis", "condition": "no" },
+      { "id": "ine2-4", "source": "in2", "target": "in4", "label": "Respiratory", "condition": "yes" }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "class-39",
+  "number": 39,
+  "title": "Aerobiology of Allergens: Pollen Calendars, Mold Spores & HDM",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["aerobiology", "pollen", "mold-spores", "HDM", "environmental-control", "Thommens"],
+  "summary": "Clinical aerobiology of outdoor and indoor aeroallergens: Thommen's postulates for allergenic pollen, seasonal pollen calendars (trees, grasses, weeds), fungal spore dynamics (Alternaria, Cladosporium, Aspergillus), and evidence-based indoor dust-mite/mold environmental remediation.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/Aerobiology of Allergens.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Thommen's Postulates & Anemophilous Pollens" },
+      { "time": "10:15", "label": "Tree, Grass & Weed Pollen Calendars" },
+      { "time": "19:30", "label": "Outdoor & Indoor Fungal Spores" },
+      { "time": "27:45", "label": "Dust Mite & Indoor Remediation Evidence" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Thommen's 5 Postulates for an allergenic pollen: (1) Contains an excitant (antigen), (2) Anemophilous (wind-pollinated, small 15–50 µm, non-showy), (3) Produced in large quantities, (4) Buoyant for long-distance travel, (5) Widely distributed.",
+      "Brightly colored, fragrant insect-pollinated (entomophilous) flowers (e.g., roses, marigolds) rarely cause allergic rhinitis except on close occupational/direct contact.",
+      "Thunderstorm asthma occurs when osmotic rupture of grass pollen grains (or Alternaria spores) releases respirable sub-pollen starch granules (<5 µm) that penetrate deep into lower airways.",
+      "Multi-component House Dust Mite (HDM) control: impermeable allergen-proof mattress/pillow encasings + weekly hot-water (>55°C / 130°F) bedding wash + keep indoor relative humidity <45–50%."
+    ],
+    "diagnosticCriteria": [
+      "Correlate symptom seasonality with local regional pollen calendar (Spring: Trees; Late Spring/Summer: Grasses; Late Summer/Autumn: Weeds/Parthenium/Ragweed)",
+      "Perennial symptoms worse indoors/morning/damp rooms suggest House Dust Mite (Dermatophagoides pteronyssinus / farinae), cockroach, or indoor molds",
+      "Confirm sensitization via targeted regional aeroallergen SPT or sIgE panel"
+    ],
+    "tables": [
+      {
+        "title": "Aeroallergen Categories, Particle Size & Environmental Control",
+        "headers": ["Aeroallergen Class", "Peak / Habitat", "Size & Behavior", "Evidence-Based Control"],
+        "rows": [
+          ["Trees, Grasses, Weeds", "Regional wind-pollinated seasons", "15–50 µm (sub-pollen <5 µm in storms)", "Keep windows closed; HEPA AC; shower after outdoors"],
+          ["Outdoor Molds (Alternaria)", "Warm dry late summer / harvest / storms", "Large spores; linked to severe asthma", "Avoid raking leaves/compost; pre-storm ICS adherence"],
+          ["Indoor Molds (Aspergillus/Penicillium)", "Damp basements, leaks, AC coils", "2–10 µm respirable conidia", "Fix water leaks; dehumidify <50% RH; clean HVAC"],
+          ["House Dust Mites (Der p / Der f)", "Mattresses, pillows, carpets, upholstery", "Fecal pellets 10–40 µm (settle rapidly)", "Encasings + >55°C wash + <50% RH + remove bedroom carpet"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Alternaria alternata sensitization in asthma is a major independent risk factor for sudden near-fatal / ICU thunderstorm asthma exacerbations.",
+      "Single-measure HDM interventions (e.g., acaricide sprays or air purifiers alone without encasings and humidity control) fail to improve clinical outcomes.",
+      "Always counsel asthmatic pollen-allergic patients to maintain daily ICS controller therapy during storm-front pollen seasons."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Map Symptom Calendar to Local Aerobiology",
+      "action": "Align patient symptom peaks with regional tree, grass, weed, or monsoon/post-monsoon mold spore counts.",
+      "detail": "Note that in tropical/Indian climates, Parthenium, Cynodon (Bermuda grass), Amaranthus, and fungal spores often span extended seasons.",
+      "linkedTimestamp": "10:15"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Select Regionally Relevant SPT / sIgE Panel",
+      "action": "Test only locally prevalent anemophilous pollens, dust mites, pets, and molds rather than irrelevant non-native extracts.",
+      "detail": "Include Alternaria and Aspergillus in severe or thunderstorm-triggered asthmatics.",
+      "linkedTimestamp": "19:30"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Implement Multi-Component Environmental Control",
+      "action": "Prescribe bundled HDM measures (encasings + >55°C wash + <50% RH) or pre-season INCS/AIT for pollen allergy.",
+      "detail": "Start intranasal steroids or pre-seasonal SLIT/SCIT 2–4 weeks before expected pollen onset.",
+      "linkedTimestamp": "27:45"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ab1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Seasonal vs Perennial Airway Symptoms",
+          "kind": "entry",
+          "subtitle": "Correlate with local pollen/spore calendar",
+          "rationale": "Identify whether triggers are outdoor anemophilous pollens/spores or indoor HDM/molds.",
+          "pdfSnippet": "Thommen's postulates: wind-pollinated, abundant, buoyant pollen.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ab2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Alternaria / Thunderstorm Asthma Risk?",
+          "kind": "decision",
+          "subtitle": "Severe asthma + outdoor mold/grass sensitization?",
+          "rationale": "Thunderstorm osmotic rupture releases respirable <5 µm starch granules.",
+          "pdfSnippet": "Alternaria sensitization predicts severe thunderstorm asthma flares.",
+          "linkedPage": 1,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "ab3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Daily ICS + Storm Action Plan",
+          "kind": "alert",
+          "subtitle": "Stay indoors during storm outflows",
+          "rationale": "Ensure uninterrupted ICS-formoterol controller adherence through peak spore/grass season.",
+          "pdfSnippet": "Maintain daily ICS during high pollen/spore thunderstorm fronts.",
+          "linkedPage": 1,
+          "linkedTimestamp": "22:00"
+        }
+      },
+      {
+        "id": "ab4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Bundled Environmental Control + AIT",
+          "kind": "outcome",
+          "subtitle": "HDM encasings + <50% RH; Pre-season INCS",
+          "rationale": "Multi-component remediation paired with pharmacotherapy or AIT improves symptom control.",
+          "pdfSnippet": "Combine mattress encasings, >55°C washing, and dehumidification <50% RH.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "abe1-2", "source": "ab1", "target": "ab2", "condition": "neutral" },
+      { "id": "abe2-3", "source": "ab2", "target": "ab3", "label": "High Risk", "condition": "no" },
+      { "id": "abe2-4", "source": "ab2", "target": "ab4", "label": "Standard", "condition": "yes" }
+    ]
+  }
+}

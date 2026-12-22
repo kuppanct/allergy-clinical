@@ -1,0 +1,195 @@
+{
+  "id": "class-21",
+  "number": 21,
+  "title": "Allergen Immunotherapy (AIT): SCIT & SLIT Protocols",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["immunotherapy", "SCIT", "SLIT", "anaphylaxis", "omission", "asthma-control"],
+  "summary": "Disease-modifying protocol for Subcutaneous (SCIT) and Sublingual (SLIT) Allergen Immunotherapy: patient selection, IgE confirmation, build-up vs maintenance dosing, mandatory 30-minute post-injection observation, dose-adjustment for missed visits, and systemic reaction management.",
+  "pdf": {
+    "filePath": "/pdfs/Immunotherapy.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Indications & Disease Modification" },
+      { "page": 5, "label": "Contraindications & Asthma Check" },
+      { "page": 9, "label": "SCIT Build-Up, Maintenance & Missed Doses" },
+      { "page": 14, "label": "Systemic Reactions & Emergency Readiness" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/A. Immunotherapy.mp4",
+    "duration": "48:50",
+    "chapters": [
+      { "time": "00:00", "label": "Mechanisms: Treg, IgG4 & Tolerance" },
+      { "time": "12:15", "label": "Patient Selection & Contraindications" },
+      { "time": "24:30", "label": "SCIT vs SLIT Dosing & Missed-Dose Rules" },
+      { "time": "37:40", "label": "Systemic Reaction Grading & Epinephrine" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "AIT is the ONLY disease-modifying therapy for IgE-mediated allergic rhinitis, allergic asthma, and Hymenoptera venom anaphylaxis (induces Treg + IgG4 blocking antibodies).",
+      "Mandatory pre-injection safety check before EVERY SCIT shot: (1) Controlled asthma (PEF/FEV1 ≥70–80% predicted), (2) No acute febrile illness or wheeze, (3) No new beta-blocker.",
+      "Observe ALL SCIT patients in-clinic for at least 30 minutes post-injection with immediate access to 1:1000 IM epinephrine.",
+      "Standard duration of maintenance AIT is 3–5 years to achieve sustained long-term clinical remission after discontinuation."
+    ],
+    "diagnosticCriteria": [
+      "Documented IgE sensitization (SPT or sIgE) correlating directly with clinical symptoms on natural exposure",
+      "Inadequate symptom control on pharmacotherapy/avoidance OR desire for long-term disease modification",
+      "Relative/Absolute contraindications screened: uncontrolled/severe asthma (FEV1 <70%), active beta-blocker use (for aeroallergen AIT), severe systemic autoimmunity"
+    ],
+    "tables": [
+      {
+        "title": "SCIT vs SLIT Clinical Comparison & Safety Matrix",
+        "headers": ["Parameter", "Subcutaneous (SCIT)", "Sublingual (SLIT — Tablets / Drops)", "Clinical Pearl"],
+        "rows": [
+          ["Administration", "In-clinic SC injection (build-up + q4w maint.)", "Daily home SL (1st dose ALWAYS in-clinic)", "SLIT requires high daily adherence"],
+          ["Observation", "Mandatory 30 min after EVERY injection", "30 min after 1st dose only", "Prescribe epinephrine auto-injector for SLIT"],
+          ["Systemic Reaction Risk", "Low–Moderate (~0.1–0.2% of injections)", "Very Low (local oral pruritus common)", "Uncontrolled asthma is #1 risk factor"],
+          ["Typical Duration", "3–5 years", "3–5 years (continuous or pre/co-seasonal)", "Evaluate clinical response at 6–12 months"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER administer SCIT if the patient has acute wheezing, asthma exacerbation, or FEV1/PEF <70% of personal best.",
+      "Most fatal SCIT anaphylaxis occurs within 30 minutes of injection — never allow patients to leave early without observation.",
+      "Large local reactions (>25–50 mm) do NOT necessarily predict systemic reactions, but warrant holding/repeating the dose before advancing."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm IgE Correlation & Contraindications",
+      "action": "Match SPT/sIgE results to symptom triggers; screen for uncontrolled asthma and beta-blockers.",
+      "detail": "Avoid mixing proteolytic fungal/cockroach extracts with pollen/mite extracts in the same vial to preserve allergen potency.",
+      "linkedTimestamp": "12:15",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 2,
+      "title": "Pre-Injection Asthma & Health Check",
+      "action": "Verify current asthma control, absence of acute infection, and prior-shot reaction history before every dose.",
+      "detail": "Check peak flow (PEF) in asthmatic patients; hold injection if PEF <70–80% personal best or if patient used rescue bronchodilator today.",
+      "linkedTimestamp": "24:30",
+      "linkedPage": 9,
+      "redFlags": ["Uncontrolled asthma is the strongest predictor of fatal SCIT anaphylaxis."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Dose Administration & Missed-Dose Adjustment",
+      "action": "Verify two patient identifiers, vial concentration/color, and reduce dose per gap protocol if delayed.",
+      "detail": "In maintenance phase: 4–6 wks late -> repeat dose; 6–8 wks -> reduce by 25–50%; >8–12 wks -> step back significantly per clinic protocol.",
+      "linkedTimestamp": "29:15",
+      "linkedPage": 10
+    },
+    {
+      "stepNumber": 4,
+      "title": "30-Minute Observation & Systemic Reaction Protocol",
+      "action": "Observe 30 minutes post-shot; treat any systemic reaction immediately with 1:1000 IM epinephrine.",
+      "detail": "Grade systemic reactions (WAO Grades 1–5). Any Grade ≥2 or respiratory/hemodynamic sign mandates immediate IM epinephrine into anterolateral thigh.",
+      "linkedTimestamp": "37:40",
+      "linkedPage": 14
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "it1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Confirmed IgE-Mediated Allergic Disease",
+          "kind": "entry",
+          "subtitle": "AR, Allergic Asthma, or Venom Allergy",
+          "rationale": "Select patients with clear symptom-sensitization correlation refractory to or wishing to reduce pharmacotherapy.",
+          "pdfSnippet": "AIT modifies natural history via Treg induction and IgG4 blocking antibodies.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "it2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Asthma Controlled & No Contraindications?",
+          "kind": "decision",
+          "subtitle": "FEV1 ≥70%, no beta-blocker, no acute flare?",
+          "rationale": "Uncontrolled asthma and active beta-blockade markedly increase risk of severe refractory anaphylaxis.",
+          "pdfSnippet": "Screen asthma control (PEF/FEV1) before every SCIT injection.",
+          "linkedPage": 5,
+          "linkedTimestamp": "12:15"
+        }
+      },
+      {
+        "id": "it3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "HOLD AIT — Optimize Asthma First",
+          "kind": "alert",
+          "subtitle": "Step up ICS/controller before AIT",
+          "rationale": "Defer SCIT/SLIT until asthma is well controlled for ≥4–8 weeks.",
+          "pdfSnippet": "Never inject SCIT during acute wheeze or PEF <70-80% personal best.",
+          "linkedPage": 5,
+          "linkedTimestamp": "16:40"
+        }
+      },
+      {
+        "id": "it4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Initiate SCIT or SLIT Protocol",
+          "kind": "action",
+          "subtitle": "Build-up -> Maintenance (3–5 yrs)",
+          "rationale": "Administer SCIT in-clinic with 30-min wait, or 1st-dose SLIT in-clinic followed by daily home dosing.",
+          "pdfSnippet": "30-min observation is mandatory after every SCIT injection and first SLIT dose.",
+          "linkedPage": 9,
+          "linkedTimestamp": "24:30"
+        }
+      },
+      {
+        "id": "it5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Systemic Reaction During Wait?",
+          "kind": "decision",
+          "subtitle": "Urticaria, wheeze, throat tightness, drop in BP?",
+          "rationale": "Immediate IM epinephrine prevents progression to severe anaphylaxis.",
+          "pdfSnippet": "Give 0.3-0.5 mg IM epinephrine immediately for systemic reactions.",
+          "linkedPage": 14,
+          "linkedTimestamp": "37:40"
+        }
+      },
+      {
+        "id": "it6",
+        "position": { "x": 240, "y": 580 },
+        "data": {
+          "label": "Continue 3–5 Year Maintenance",
+          "kind": "outcome",
+          "subtitle": "Reassess benefit every 6–12 months",
+          "rationale": "Sustained clinical remission typically persists for years after completing 3–5 years of maintenance.",
+          "pdfSnippet": "3-5 years of maintenance AIT achieves long-term immunological tolerance.",
+          "linkedPage": 12,
+          "linkedTimestamp": "33:00"
+        }
+      },
+      {
+        "id": "it7",
+        "position": { "x": 630, "y": 580 },
+        "data": {
+          "label": "IM Epinephrine + Step Back / Re-evaluate",
+          "kind": "alert",
+          "subtitle": "0.3–0.5 mg IM thigh + risk-benefit review",
+          "rationale": "Treat acute reaction immediately; reduce next dose or switch to SLIT/omalizumab-assisted AIT.",
+          "pdfSnippet": "Document WAO grade and adjust subsequent AIT dosing.",
+          "linkedPage": 14,
+          "linkedTimestamp": "41:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ite1-2", "source": "it1", "target": "it2", "condition": "neutral" },
+      { "id": "ite2-3", "source": "it2", "target": "it3", "label": "Uncontrolled", "condition": "no" },
+      { "id": "ite2-4", "source": "it2", "target": "it4", "label": "Cleared", "condition": "yes" },
+      { "id": "ite4-5", "source": "it4", "target": "it5", "condition": "neutral" },
+      { "id": "ite5-6", "source": "it5", "target": "it6", "label": "No Reaction", "condition": "yes" },
+      { "id": "ite5-7", "source": "it5", "target": "it7", "label": "Systemic Rxn", "condition": "no" }
+    ]
+  }
+}

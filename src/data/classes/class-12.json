@@ -1,0 +1,180 @@
+{
+  "id": "class-12",
+  "number": 12,
+  "title": "Corticosteroids in Allergy & Asthma: Potency, Tapering & Stewardship",
+  "module": "lower-airway",
+  "tags": ["corticosteroids", "ICS", "OCS", "HPA-axis", "budesonide", "prednisone"],
+  "summary": "Clinical pharmacology and stewardship of inhaled, intranasal, topical, and systemic corticosteroids in allergic disease: glucocorticoid equivalency, HPA-axis suppression thresholds, tapering protocols, and minimizing cumulative oral corticosteroid (OCS) toxicity.",
+  "pdf": {
+    "filePath": "/pdfs/Corticosteroids in Allergy & Asthma.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Genomic & Non-Genomic Mechanisms" },
+      { "page": 4, "label": "Systemic Equivalency & Half-Life" },
+      { "page": 8, "label": "ICS Bioavailability & Spacer Use" },
+      { "page": 12, "label": "HPA-Axis Suppression & Safe Tapering" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/C Steroids.mp4",
+    "duration": "40:25",
+    "chapters": [
+      { "time": "00:00", "label": "Mechanism & Anti-Inflammatory Potency" },
+      { "time": "10:30", "label": "Systemic Steroid Equivalency Table" },
+      { "time": "21:15", "label": "Inhaled & Intranasal Pharmacokinetics" },
+      { "time": "31:00", "label": "OCS Stewardship & Adrenal Tapering" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Prefer targeted delivery (ICS, INCS, topical) over systemic OCS whenever possible; even 4–5 short OCS bursts lifetime increase osteoporosis, diabetes, and cataract risk.",
+      "Systemic steroid courses ≤10–14 days generally do NOT require tapering if baseline adrenal function is intact (except in severe asthma where rebound is monitored).",
+      "Ciclesonide and fluticasone propionate/furoate have high first-pass hepatic metabolism (<1–2% oral bioavailability), minimizing systemic HPA-axis suppression compared with triamcinolone/flunisolide.",
+      "Using a valved holding chamber (spacer) with pressurized MDI ICS and rinsing/gargling afterward reduces oropharyngeal deposition, candidiasis, and dysphonia."
+    ],
+    "diagnosticCriteria": [
+      "Morning (8:00 AM) serum cortisol <3 mcg/dL (83 nmol/L) off exogenous steroid for 24h indicates HPA-axis suppression; >15–18 mcg/dL excludes it",
+      "Evaluate cumulative OCS exposure: ≥2 bursts/year in asthma warrants Step 5 biologic evaluation",
+      "Monitor bone density (DEXA), HbA1c, blood pressure, and intraocular pressure in patients on chronic OCS or high-dose ICS"
+    ],
+    "tables": [
+      {
+        "title": "Systemic Glucocorticoid Equivalency & Mineralocorticoid Matrix",
+        "headers": ["Agent", "Equivalent Dose", "Anti-Inflammatory Potency", "Mineralocorticoid", "Biological Half-Life"],
+        "rows": [
+          ["Hydrocortisone", "20 mg", "1×", "1×", "8–12 hours (Short)"],
+          ["Prednisone / Prednisolone", "5 mg", "4×", "0.8×", "12–36 hours (Int.)"],
+          ["Methylprednisolone", "4 mg", "5×", "0.5×", "12–36 hours (Int.)"],
+          ["Dexamethasone", "0.75 mg", "25–30×", "0×", "36–72 hours (Long)"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Abruptly stopping systemic steroids after >2–3 weeks of supraphysiologic dosing (>7.5 mg/day prednisone) risks life-threatening adrenal crisis.",
+      "Ritonavir / cobicistat / strong CYP3A4 inhibitors dramatically block fluticasone & budesonide clearance -> iatrogenic Cushing syndrome and adrenal suppression; switch to beclomethasone.",
+      "Never use IM depot triamcinolone injections for routine allergic rhinitis or asthma (unpredictable prolonged HPA suppression & gluteal atrophy)."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Select Lowest-Bioavailability Targeted Route",
+      "action": "Choose ICS, INCS, or potency-matched TCS instead of systemic OCS whenever anatomically feasible.",
+      "detail": "Check for CYP3A4 inhibitors (ritonavir, itraconazole, clarithromycin) before prescribing fluticasone or budesonide.",
+      "linkedTimestamp": "21:15",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 2,
+      "title": "Optimize Delivery & Local Side-Effect Prevention",
+      "action": "Pair MDI ICS with spacer + rinse-and-spit; coach lateral-aiming technique for INCS.",
+      "detail": "In children on chronic ICS, measure linear growth velocity every 6 months and titrate to lowest effective maintenance dose.",
+      "linkedTimestamp": "25:00",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 3,
+      "title": "Acute OCS Burst Sizing (Asthma / Severe Flare)",
+      "action": "Use 40–50 mg/day prednisone (1–2 mg/kg in children, max 40–60 mg) for 5–7 days in acute asthma.",
+      "detail": "Oral prednisolone is equally effective and faster/safer than IV hydrocortisone unless patient is vomiting or intubated.",
+      "linkedTimestamp": "10:30",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 4,
+      "title": "OCS Stewardship & Adrenal Taper",
+      "action": "Taper gradually if duration >2–3 weeks; check 8 AM cortisol before final discontinuation.",
+      "detail": "If ≥2 OCS bursts/year are needed for asthma, initiate Step 5 biologic phenotyping (anti-IgE, anti-IL5, anti-IL4R, anti-TSLP) to eliminate OCS dependence.",
+      "linkedTimestamp": "31:00",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "cs1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Corticosteroid Indication in Allergy",
+          "kind": "entry",
+          "subtitle": "Rhinitis, Asthma, AD, or Acute Flare",
+          "rationale": "Match route and potency to disease severity while minimizing systemic exposure.",
+          "pdfSnippet": "Topical/inhaled delivery maximizes local receptor occupancy with minimal systemic toxicity.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "cs2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Systemic OCS Required?",
+          "kind": "decision",
+          "subtitle": "Acute exacerbation / severe refractory flare?",
+          "rationale": "Reserve systemic OCS for acute exacerbations or severe short-term rescue.",
+          "pdfSnippet": "40-50 mg prednisone x 5-7 days for acute asthma exacerbation.",
+          "linkedPage": 4,
+          "linkedTimestamp": "10:30"
+        }
+      },
+      {
+        "id": "cs3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Targeted Local Therapy (ICS / INCS / TCS)",
+          "kind": "action",
+          "subtitle": "Check CYP3A4 interactions + spacer/rinse",
+          "rationale": "Use fluticasone/mometasone/budesonide locally; switch to beclomethasone if on ritonavir.",
+          "pdfSnippet": "Ritonavir + fluticasone causes Cushing syndrome; use beclomethasone instead.",
+          "linkedPage": 8,
+          "linkedTimestamp": "21:15"
+        }
+      },
+      {
+        "id": "cs4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Duration > 2–3 Weeks?",
+          "kind": "decision",
+          "subtitle": "Assess HPA-axis suppression risk",
+          "rationale": "Courses >14–21 days at >7.5 mg prednisone eq/day suppress endogenous CRH/ACTH.",
+          "pdfSnippet": "Short 5-7 day bursts generally do not require tapering.",
+          "linkedPage": 12,
+          "linkedTimestamp": "31:00"
+        }
+      },
+      {
+        "id": "cs5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Stop After 5–7d + Biologic Audit",
+          "kind": "outcome",
+          "subtitle": "If ≥2 bursts/yr -> Biologic Workup",
+          "rationale": "Eliminate recurrent OCS bursts via MART and Type 2 biologics.",
+          "pdfSnippet": ">=2 OCS courses/year triggers severe asthma biologic evaluation.",
+          "linkedPage": 12,
+          "linkedTimestamp": "34:00"
+        }
+      },
+      {
+        "id": "cs6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "Structured Taper + 8 AM Cortisol",
+          "kind": "alert",
+          "subtitle": "Prevent adrenal crisis & screen DEXA/HbA1c",
+          "rationale": "Taper to 5 mg prednisone eq, then check morning cortisol before stopping.",
+          "pdfSnippet": "8 AM cortisol <3 mcg/dL confirms HPA suppression; maintain stress-dose plan.",
+          "linkedPage": 12,
+          "linkedTimestamp": "36:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "cse1-2", "source": "cs1", "target": "cs2", "condition": "neutral" },
+      { "id": "cse2-3", "source": "cs2", "target": "cs3", "label": "No (Local)", "condition": "yes" },
+      { "id": "cse2-4", "source": "cs2", "target": "cs4", "label": "Yes (OCS)", "condition": "no" },
+      { "id": "cse4-5", "source": "cs4", "target": "cs5", "label": "≤14 days", "condition": "yes" },
+      { "id": "cse4-6", "source": "cs4", "target": "cs6", "label": ">2–3 wks", "condition": "no" }
+    ]
+  }
+}

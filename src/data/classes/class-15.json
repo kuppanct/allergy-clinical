@@ -1,0 +1,180 @@
+{
+  "id": "class-15",
+  "number": 15,
+  "title": "Diagnostic Nasal Endoscopy (DNE): 3-Pass Technique & Findings",
+  "module": "upper-airway",
+  "tags": ["DNE", "endoscopy", "polyps", "CRSwNP", "turbinates", "Lund-Kennedy"],
+  "summary": "Structured 3-pass Diagnostic Nasal Endoscopy (DNE) protocol for allergy and rhinology: topical decongestant/anesthetic preparation, systematic inspection of inferior meatus, middle meatus/osteomeatal complex, and sphenoethmoidal recess/nasopharynx, Lund-Kennedy polyp/edema scoring, and red-flag biopsy.",
+  "pdf": {
+    "filePath": "/pdfs/Diagnostic Nasal Endoscopy.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Indications & Equipment (0° / 30°)" },
+      { "page": 4, "label": "Topical Prep & 3-Pass Technique" },
+      { "page": 8, "label": "Lund-Kennedy & Nasal Polyp Grading" },
+      { "page": 12, "label": "Unilateral Masses & Biopsy Red Flags" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Diagnostic Nasal Endoscopy.mp4",
+    "duration": "34:50",
+    "chapters": [
+      { "time": "00:00", "label": "Indications, 0° vs 30° Scope & Prep" },
+      { "time": "08:30", "label": "Pass 1: Inferior Meatus & Nasopharynx" },
+      { "time": "16:20", "label": "Pass 2 & 3: Sphenoethmoidal Recess & Middle Meatus" },
+      { "time": "25:40", "label": "Polyp Grading & Fungal/Neoplasm Clues" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Always perform DNE in a systematic 3-pass sequence: Pass 1 (floor/inferior meatus -> nasopharynx & Eustachian tube), Pass 2 (sphenoethmoidal recess & superior meatus), Pass 3 (middle meatus / osteomeatal complex).",
+      "In allergic rhinitis, inferior turbinates appear pale, bluish-gray, and boggy with clear watery secretions; in CRSwNP, translucent pale polyps emerge from the middle meatus.",
+      "Use a 0° (4 mm adult, 2.7 mm pediatric) rigid endoscope for general passes and 30°/45° for angled views into the middle meatus and maxillary/frontal recesses.",
+      "Document Lund-Kennedy Endoscopic Score (0–2 each for polyps, edema, discharge, crusting, scarring per side) to objectively track medical/biologic response."
+    ],
+    "diagnosticCriteria": [
+      "Refractory rhinitis/sinusitis symptoms despite 4–8 weeks of intranasal corticosteroid therapy",
+      "Unilateral nasal obstruction, epistaxis, facial pain, hyposmia/anosmia, or suspected nasal polyps",
+      "Pre-biologic baseline & follow-up assessment in CRSwNP or AERD"
+    ],
+    "tables": [
+      {
+        "title": "Three-Pass DNE Anatomical Checklist & Key Pathology",
+        "headers": ["Endoscopic Pass", "Anatomical Landmarks", "Normal vs Allergic", "Pathologic Red Flags"],
+        "rows": [
+          ["Pass 1 (Floor)", "Inferior turbinate, NLD valve, nasopharynx, ET orifice", "Pale/boggy turbinate; patent ET orifice", "Adenoid mass (adult), nasopharyngeal tumor, choanal atresia"],
+          ["Pass 2 (Medial)", "Sphenoethmoidal recess, superior turbinate, sphenoid ostium", "Clear olfactory cleft", "Posterior polyps, mucopus from sphenoid, meningocele"],
+          ["Pass 3 (Middle)", "Uncinate, bulla ethmoidalis, middle meatus (OMC)", "Open OMC, clear thin mucus", "Translucent polyps (CRSwNP), allergic fungal mucin, inverted papilloma"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "NEVER biopsy a pulsatile, bluish, or superior-septal/cribriform mass without CT/MRI first — risk of meningoencephalocele/CSF leak or juvenile nasopharyngeal angiofibroma hemorrhage.",
+      "Unilateral fleshy/mulberry mass in an adult = suspect inverted papilloma or sinonasal malignancy (do not assume simple allergic polyp).",
+      "Thick, peanut-butter-like allergic mucin with dark fungal debris + nasal polyposis = Allergic Fungal Rhinosinusitis (AFRS); obtain non-contrast CT sinuses."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Topical Decongestion & Anesthesia Prep",
+      "action": "Apply topical xylometazoline/oxymetazoline + lidocaine 4% spray or cottonoid pledgets 5–10 minutes prior.",
+      "detail": "Wait 5–10 minutes for mucosal shrinkage so the middle meatus can be entered atraumatically; avoid touching the nasal septum.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 2,
+      "title": "Pass 1: Nasal Floor to Nasopharynx",
+      "action": "Advance along the nasal floor under the inferior turbinate to inspect the Eustachian tube orifice and fossa of Rosenmüller.",
+      "detail": "Assess inferior turbinate hypertrophy, septal spurs, adenoid tissue, and swallow-induced ET opening.",
+      "linkedTimestamp": "08:30",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 3,
+      "title": "Pass 2 & 3: Sphenoethmoidal Recess & Middle Meatus",
+      "action": "Inspect the sphenoethmoidal recess medially, then gently medialize/roll into the middle meatus to view the OMC.",
+      "detail": "Grade any polyps (0 = none, 1 = confined to middle meatus, 2 = below middle turbinate, 3 = reaching nasal floor) and note purulence or fungal mucin.",
+      "linkedTimestamp": "16:20",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 4,
+      "title": "Score Lund-Kennedy & Order CT / Biopsy if Indicated",
+      "action": "Record bilateral Lund-Kennedy scores; order CT sinuses for CRSwNP/AFRS or imaging before biopsy of unilateral masses.",
+      "detail": "Bilateral translucent polyps + asthma + NSAID sensitivity = evaluate for AERD (Samter triad) and Type 2 biologics (dupilumab/omalizumab/mepolizumab).",
+      "linkedTimestamp": "25:40",
+      "linkedPage": 12,
+      "redFlags": ["Image unilateral or superior-vault masses before biopsying."]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "dn1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Indication for Diagnostic Nasal Endoscopy",
+          "kind": "entry",
+          "subtitle": "Refractory AR, hyposmia, or unilateral signs",
+          "rationale": "Visualize deep sinonasal anatomy beyond anterior rhinoscopy.",
+          "pdfSnippet": "Topical decongestant + lidocaine 5-10 min before 3-pass DNE.",
+          "linkedPage": 4,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "dn2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Unilateral Mass / Bleeding / Pulsatile?",
+          "kind": "decision",
+          "subtitle": "Rule out papilloma, JNA, encephalocele",
+          "rationale": "Unilateral lesions require imaging prior to instrumentation or biopsy.",
+          "pdfSnippet": "Never biopsy a pulsatile or cribriform-attached mass without CT/MRI.",
+          "linkedPage": 12,
+          "linkedTimestamp": "25:40"
+        }
+      },
+      {
+        "id": "dn3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent CT / MRI Before Biopsy",
+          "kind": "alert",
+          "subtitle": "Exclude vascular / skull-base lesion",
+          "rationale": "Cross-sectional imaging prevents catastrophic bleeding or CSF leak.",
+          "pdfSnippet": "Unilateral polypoid mass in adults requires rule-out of inverted papilloma.",
+          "linkedPage": 12,
+          "linkedTimestamp": "28:00"
+        }
+      },
+      {
+        "id": "dn4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Bilateral Polyps / Mucin in Middle Meatus?",
+          "kind": "decision",
+          "subtitle": "CRSwNP / AFRS vs Uncomplicated AR",
+          "rationale": "Distinguish isolated turbinate edema from chronic rhinosinusitis with polyps.",
+          "pdfSnippet": "Pass 3 inspects the osteomeatal complex for translucent polyps or allergic mucin.",
+          "linkedPage": 8,
+          "linkedTimestamp": "16:20"
+        }
+      },
+      {
+        "id": "dn5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Allergic Rhinitis: Pale Boggy Turbinates",
+          "kind": "outcome",
+          "subtitle": "Optimize INCS + Saline / Consider AIT",
+          "rationale": "Confirm absence of polyps; address inferior turbinate hypertrophy medically.",
+          "pdfSnippet": "Pale bluish boggy inferior turbinates with clear watery secretions.",
+          "linkedPage": 5,
+          "linkedTimestamp": "10:00"
+        }
+      },
+      {
+        "id": "dn6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "CRSwNP / AFRS: CT + Biologics / ESS",
+          "kind": "action",
+          "subtitle": "Lund-Kennedy score + screen AERD",
+          "rationale": "High-volume budesonide rinses, ESS, or anti-IL-4R/IgE/IL-5 biologics for refractory CRSwNP.",
+          "pdfSnippet": "Score polyps 0-3 per side and evaluate for comorbid asthma/AERD.",
+          "linkedPage": 10,
+          "linkedTimestamp": "26:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "dne1-2", "source": "dn1", "target": "dn2", "condition": "neutral" },
+      { "id": "dne2-3", "source": "dn2", "target": "dn3", "label": "Yes", "condition": "no" },
+      { "id": "dne2-4", "source": "dn2", "target": "dn4", "label": "No", "condition": "yes" },
+      { "id": "dne4-5", "source": "dn4", "target": "dn5", "label": "AR Only", "condition": "yes" },
+      { "id": "dne4-6", "source": "dn4", "target": "dn6", "label": "Polyps/Mucin", "condition": "no" }
+    ]
+  }
+}

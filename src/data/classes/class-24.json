@@ -1,0 +1,144 @@
+{
+  "id": "class-24",
+  "number": 24,
+  "title": "Ménière's Disease & Allergy: Immune-Mediated Hydrops Protocol",
+  "module": "upper-airway",
+  "tags": ["Menieres", "hydrops", "vertigo", "SNHL", "food-allergy", "betahistine"],
+  "summary": "Focused protocol on immune-mediated endolymphatic hydrops and Ménière's disease: Barany Society diagnostic criteria, inhalant and food-allergy triggers (dairy, wheat, soy, corn), audiometric staging, and integrated salt-restriction, diuretic, intratympanic, and allergy-directed therapy.",
+  "pdf": {
+    "filePath": "/pdfs/Meniere's Disease and Allergy.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Endolymphatic Sac Immune Response" },
+      { "page": 4, "label": "Barany Society Diagnostic Criteria" },
+      { "page": 8, "label": "Allergy Screening & Food Elimination" },
+      { "page": 11, "label": "Stepwise Medical & Intratympanic Care" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Ménière's disease.mp4",
+    "duration": "37:20",
+    "chapters": [
+      { "time": "00:00", "label": "Immunologic Mechanisms in the Inner Ear" },
+      { "time": "10:30", "label": "Barany Criteria & Audiometric Staging" },
+      { "time": "20:15", "label": "Inhalant & Food Allergy in Ménière's" },
+      { "time": "29:00", "label": "Medical, Dietary & Intratympanic Escalation" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Up to 30–50% of Ménière's disease patients exhibit inhalant or food hypersensitivity; immune complexes and mast-cell mediators in the endolymphatic sac impair endolymph resorption.",
+      "Definite Ménière's requires ≥2 spontaneous vertigo attacks (20 min–12 hrs), audiometrically documented low-to-mid frequency SNHL on ≥1 occasion, and fluctuating aural symptoms (tinnitus, fullness).",
+      "Baseline management combines strict low-sodium diet (1.5–2 g/day), trigger avoidance (caffeine, alcohol, stress), betahistine or thiazide/acetazolamide diuretics, and targeted allergy control.",
+      "Avoid gentamicin ablation when serviceable hearing remains — prefer non-ablative intratympanic dexamethasone for refractory vertigo."
+    ],
+    "diagnosticCriteria": [
+      "≥2 spontaneous vertigo episodes lasting 20 minutes to 12 hours",
+      "Audiometrically confirmed low-to-medium frequency sensorineural hearing loss (≥30 dB at 2 contiguous frequencies <2000 Hz)",
+      "Fluctuating tinnitus, aural fullness, or hearing loss in the affected ear"
+    ],
+    "tables": [
+      {
+        "title": "Ménière's Disease Stepwise Management & Allergy Integration",
+        "headers": ["Tier", "Clinical Scenario", "Intervention", "Monitoring / Goal"],
+        "rows": [
+          ["Tier 1 (Baseline)", "All Definite / Probable Ménière's", "Low-Na (<2 g/d), hydration, SPT/sIgE + INCS/diet", "Reduce attack frequency & hydrops flares"],
+          ["Tier 2 (Pharmacologic)", "Recurrent disabling vertigo", "Betahistine (16–24 mg BID/TID) or Hydrochlorothiazide", "Track vertigo diary & serial pure-tone audiograms"],
+          ["Tier 3 (Intratympanic)", "Refractory with serviceable hearing", "Intratympanic Dexamethasone (hearing-sparing)", "Preserves cochlear reserve"],
+          ["Tier 4 (Ablative)", "Intractable Tumarkin drop attacks / poor hearing", "Intratympanic Gentamicin or Endolymphatic Sac/VNS", "Warning: ototoxic risk to residual hearing"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Sudden drop attacks without loss of consciousness (Tumarkin otolithic crises) carry severe fall/fracture risk — urgent ENT escalation.",
+      "Asymmetric SNHL without classic vertigo episodes requires MRI IAC to exclude acoustic neuroma (vestibular schwannoma).",
+      "Exclude autoimmune inner ear disease (AIED) in rapidly progressive bilateral SNHL."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm Barany Criteria & Rule Out Retrocochlear Mass",
+      "action": "Obtain pure-tone audiogram (low-frequency SNHL) and MRI IAC for unilateral SNHL.",
+      "detail": "Document episode duration (20 min–12h) and fluctuating tinnitus/fullness.",
+      "linkedTimestamp": "10:30",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 2,
+      "title": "Screen & Treat Inhalant / Food Allergy Triggers",
+      "action": "Perform targeted aeroallergen SPT/sIgE (and food diary/challenge if meal-linked); start INCS or AIT.",
+      "detail": "Note that SCIT build-up in active Ménière's should be cautious to avoid transient hydrops flares.",
+      "linkedTimestamp": "20:15",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 3,
+      "title": "Escalate Hydrops Therapy (Salt -> Betahistine -> IT Steroid)",
+      "action": "Initiate <2 g/day sodium + betahistine/diuretic; refer for intratympanic dexamethasone if refractory.",
+      "detail": "Reserve intratympanic gentamicin only for severe refractory cases with non-serviceable hearing.",
+      "linkedTimestamp": "29:00",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "mn1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Episodic Vertigo (20m–12h) + Low-Freq SNHL",
+          "kind": "entry",
+          "subtitle": "Audiogram + MRI IAC (Rule out Schwannoma)",
+          "rationale": "Establish Definite Ménière's criteria and exclude retrocochlear pathology.",
+          "pdfSnippet": "Audiogram confirms low-to-medium frequency SNHL.",
+          "linkedPage": 4,
+          "linkedTimestamp": "10:30"
+        }
+      },
+      {
+        "id": "mn2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Controlled on Low-Salt + Allergy Care?",
+          "kind": "decision",
+          "subtitle": "Na <2g/d + INCS/Avoidance + Betahistine?",
+          "rationale": "Tier 1–2 medical and allergy control stabilizes most patients.",
+          "pdfSnippet": "Treat coexisting inhalant and food allergies to reduce sac inflammation.",
+          "linkedPage": 8,
+          "linkedTimestamp": "20:15"
+        }
+      },
+      {
+        "id": "mn3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Maintain Tier 1–2 & Serial Audiometry",
+          "kind": "outcome",
+          "subtitle": "Preserve hearing & vestibular function",
+          "rationale": "Continue low-sodium regimen and allergy control.",
+          "pdfSnippet": "Monitor with periodic pure-tone audiometry.",
+          "linkedPage": 11,
+          "linkedTimestamp": "29:00"
+        }
+      },
+      {
+        "id": "mn4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Refractory / Tumarkin Drop Attacks",
+          "kind": "alert",
+          "subtitle": "IT Dexamethasone -> Gentamicin if deaf",
+          "rationale": "Prefer hearing-sparing intratympanic dexamethasone first.",
+          "pdfSnippet": "Reserve IT gentamicin for intractable vertigo when hearing is non-serviceable.",
+          "linkedPage": 11,
+          "linkedTimestamp": "32:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "mne1-2", "source": "mn1", "target": "mn2", "condition": "neutral" },
+      { "id": "mne2-3", "source": "mn2", "target": "mn3", "label": "Yes", "condition": "yes" },
+      { "id": "mne2-4", "source": "mn2", "target": "mn4", "label": "Refractory", "condition": "no" }
+    ]
+  }
+}

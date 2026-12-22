@@ -1,0 +1,161 @@
+{
+  "id": "class-44",
+  "number": 44,
+  "title": "Hereditary Angioedema (HAE): C1-INH & Acute Attacks",
+  "module": "emergency-acute",
+  "tags": ["HAE", "bradykinin", "C1-INH", "icatibant", "angioedema", "airway"],
+  "summary": "Point-of-care emergency and prophylactic protocol for bradykinin-mediated Hereditary Angioedema (HAE): differentiating from histamine-mediated angioedema, interpreting C4 and C1-INH labs, treating acute laryngeal/abdominal attacks with on-demand C1-INH or icatibant, and long-term prophylaxis.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/Hereditary Angioedema.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Bradykinin vs Histamine Angioedema" },
+      { "time": "10:15", "label": "C4, C1-INH Antigen & Functional Labs" },
+      { "time": "19:30", "label": "On-Demand Acute Therapy (C1-INH / Icatibant)" },
+      { "time": "27:45", "label": "Short-Term & Long-Term Prophylaxis" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "HAE is bradykinin-mediated, NOT histamine-mediated: epinephrine, antihistamines, and corticosteroids are INEFFECTIVE for HAE attacks.",
+      "Hallmark presentation: recurrent non-pruritic, non-pitting asymmetric swelling (face, extremities, bowel wall, larynx) WITHOUT urticaria, progressing slowly over 12–36 hours.",
+      "Screening labs: Serum C4 is low (<50% normal) in >95% of HAE-C1-INH patients even between attacks; confirm with C1-INH antigenic AND functional levels.",
+      "All patients must carry on-demand acute therapy (IV C1-INH concentrate, SC icatibant 30 mg, or ecallantide) and treat laryngeal or facial attacks immediately."
+    ],
+    "diagnosticCriteria": [
+      "Recurrent angioedema WITHOUT urticaria lasting 2–5 days, unresponsive to antihistamines/steroids/epinephrine",
+      "HAE Type 1 (85%): Low C4 + Low C1-INH antigen + Low C1-INH function",
+      "HAE Type 2 (15%): Low C4 + Normal/High C1-INH antigen + Low C1-INH function (<50%)"
+    ],
+    "tables": [
+      {
+        "title": "Bradykinin vs Histamine Angioedema & HAE Subtypes",
+        "headers": ["Entity", "C4 Level", "C1-INH Antigen", "C1-INH Function", "Acute First-Line"],
+        "rows": [
+          ["HAE Type 1 (85%)", "Low", "Low", "Low", "IV C1-INH / SC Icatibant"],
+          ["HAE Type 2 (15%)", "Low", "Normal / High", "Low", "IV C1-INH / SC Icatibant"],
+          ["HAE-nC1-INH", "Normal", "Normal", "Normal", "Icatibant / C1-INH (genetic FXII/PLG)"],
+          ["ACE-Inhibitor AE", "Normal", "Normal", "Normal", "STOP ACEi permanently; airway support"],
+          ["Histaminergic AE", "Normal", "Normal", "Normal", "IM Epinephrine + H1/H2 + Steroids"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Laryngeal HAE attacks carry a high risk of asphyxiation — treat immediately with on-demand C1-INH or icatibant and secure airway early.",
+      "NEVER prescribe ACE inhibitors or estrogen-containing oral contraceptives to HAE patients (both trigger severe bradykinin flares).",
+      "Fresh Frozen Plasma (FFP) is only a last-resort backup if targeted C1-INH/icatibant is unavailable, as FFP contains kininogen substrates."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Differentiate Bradykinin vs Histamine AE",
+      "action": "Confirm absence of urticaria/pruritus, slow onset (hours), and failure of antihistamines/epinephrine.",
+      "detail": "Check medication list for ACE inhibitors (can present months to years after starting) and ask about family history and recurrent unexplained abdominal pain episodes.",
+      "linkedTimestamp": "00:00",
+      "pearls": ["Abdominal HAE attacks mimic surgical acute abdomen with bowel wall edema and ascites on CT."],
+      "redFlags": ["Voice change, dysphagia, or stridor signals laryngeal edema — prepare emergency airway."]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Treat Acute Attack Early (On-Demand)",
+      "action": "Administer IV plasma-derived/recombinant C1-INH (20 U/kg) or SC icatibant 30 mg immediately.",
+      "detail": "Early treatment within 1–2 hours of onset dramatically shortens attack duration and prevents airway progression. Do not wait for symptoms to peak.",
+      "linkedTimestamp": "19:30",
+      "redFlags": ["Epinephrine, cetirizine, and hydrocortisone do NOT reverse bradykinin-mediated edema."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Confirm Diagnosis with Complement Panel",
+      "action": "Order C4, C1-INH antigen, and C1-INH functional assay (plus C1q if acquired angioedema suspected).",
+      "detail": "Low C1q suggests Acquired Angioedema (AAE) associated with B-cell lymphoproliferative disorders or autoantibodies.",
+      "linkedTimestamp": "10:15"
+    },
+    {
+      "stepNumber": 4,
+      "title": "Short-Term & Long-Term Prophylaxis",
+      "action": "Give IV C1-INH 1–6h before dental/surgical procedures; use lanadelumab, berotralstat, or SC C1-INH for LTP.",
+      "detail": "Avoid ACE inhibitors and exogenous estrogens. Train patients/families on home self-administration.",
+      "linkedTimestamp": "27:45"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "h1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Isolated Angioedema (No Urticaria)",
+          "kind": "entry",
+          "subtitle": "Non-pitting, non-pruritic swelling",
+          "rationale": "Evaluate airway patency first, then differentiate bradykinin-mediated vs histaminergic angioedema.",
+          "pdfSnippet": "Slow onset over hours without hives + poor response to antihistamines suggests bradykinin.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "h2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Laryngeal / Airway Involvement?",
+          "kind": "decision",
+          "subtitle": "Stridor, hoarseness, tongue/uvula?",
+          "rationale": "Laryngeal HAE can progress to fatal asphyxiation if untreated.",
+          "pdfSnippet": "Treat laryngeal attacks immediately; do not delay for lab confirmation.",
+          "linkedPage": 1,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "h3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Emergency IV C1-INH / SC Icatibant",
+          "kind": "alert",
+          "subtitle": "Plus early airway team standby",
+          "rationale": "Administer 20 U/kg IV C1-INH or 30 mg SC icatibant immediately and monitor in ICU/ED.",
+          "pdfSnippet": "Epinephrine/steroids are ineffective in HAE; use targeted bradykinin/C1-INH therapy.",
+          "linkedPage": 1,
+          "linkedTimestamp": "21:00"
+        }
+      },
+      {
+        "id": "h4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Check C4, C1-INH Ag & Function",
+          "kind": "action",
+          "subtitle": "Rule out ACE-Inhibitor & Acquired AE",
+          "rationale": "Low C4 + low C1-INH function confirms HAE Type 1 or 2; check C1q if age >40 without family history.",
+          "pdfSnippet": "Type 1: low Ag & function. Type 2: normal Ag, low function.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:15"
+        }
+      },
+      {
+        "id": "h5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "On-Demand + Prophylaxis Plan",
+          "kind": "outcome",
+          "subtitle": "Lanadelumab / Berotralstat / SC C1-INH",
+          "rationale": "Equip every patient with 2 on-demand doses, stop ACEi/estrogens, and give pre-procedural C1-INH.",
+          "pdfSnippet": "Long-term prophylaxis reduces attack frequency and restores quality of life.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "he1-2", "source": "h1", "target": "h2", "condition": "neutral" },
+      { "id": "he2-3", "source": "h2", "target": "h3", "label": "Airway Risk", "condition": "no" },
+      { "id": "he2-4", "source": "h2", "target": "h4", "label": "Peripheral/Workup", "condition": "yes" },
+      { "id": "he4-5", "source": "h4", "target": "h5", "condition": "neutral" }
+    ]
+  }
+}

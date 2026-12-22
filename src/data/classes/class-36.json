@@ -1,0 +1,144 @@
+{
+  "id": "class-36",
+  "number": 36,
+  "title": "Structure & Functions of the Skin: Barrier, Filaggrin & Transepidermal Water Loss",
+  "module": "cutaneous-ocular",
+  "tags": ["skin-barrier", "stratum-corneum", "filaggrin", "TEWL", "ceramides", "Langerhans"],
+  "summary": "Cutaneous anatomy and barrier physiology in allergic skin disease: 'brick-and-mortar' stratum corneum architecture, filaggrin (FLG) natural moisturizing factor, ceramide/cholesterol/free-fatty-acid lipid lamellae, Langerhans cell antigen presentation, and restoring transepidermal water loss (TEWL).",
+  "pdf": {
+    "filePath": "/pdfs/Structure & Functions of the skin.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Epidermal Layers & Brick-and-Mortar" },
+      { "page": 4, "label": "Filaggrin, NMF & Stratum Corneum pH" },
+      { "page": 8, "label": "Cutaneous Immune Surveillance (Langerhans)" },
+      { "page": 11, "label": "TEWL & Barrier-Directed Emollients" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Structure of the Skin.mp4",
+    "duration": "34:15",
+    "chapters": [
+      { "time": "00:00", "label": "Epidermis, Dermis & Subcutis Architecture" },
+      { "time": "09:40", "label": "Stratum Corneum Lipids & Filaggrin" },
+      { "time": "18:30", "label": "Acid Mantle (pH 4.5–5.5) & Microbiome" },
+      { "time": "26:15", "label": "Clinical Barrier Repair Principles" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "The stratum corneum functions as a 'brick-and-mortar' barrier: corneocytes (bricks, cross-linked by filaggrin) embedded in an extracellular lipid matrix (mortar: 50% ceramides, 25% cholesterol, 15% free fatty acids).",
+      "Filaggrin (FLG) breakdown generates Natural Moisturizing Factor (NMF: urocanic acid, pyrrolidone carboxylic acid) that maintains hydration and an acidic skin pH (4.5–5.5).",
+      "Loss of filaggrin or alkaline soap use raises skin pH (>6.0), activating serine proteases (KLK5/7) that degrade corneodesmosomes, increase Transepidermal Water Loss (TEWL), and facilitate Staphylococcus aureus colonization.",
+      "Effective barrier emollients mimic physiological lipid ratios (ceramide-dominant) and are applied as ointments/creams immediately post-bath ('soak and seal')."
+    ],
+    "diagnosticCriteria": [
+      "Clinical signs of barrier failure: xerosis, scaling, microfissuring, palmar hyperlinearity (FLG clue), and heightened irritant sensitivity",
+      "Objective research/clinic metrics: elevated Transepidermal Water Loss (TEWL) and reduced stratum corneum capacitance",
+      "Screen for alkaline soap overuse, frequent hot water bathing without occlusion, and occupational wet work"
+    ],
+    "tables": [
+      {
+        "title": "Cutaneous Barrier Layers, Immune Cells & Clinical Relevance",
+        "headers": ["Layer / Component", "Key Structure / Cell", "Primary Function", "Allergy / Barrier Implication"],
+        "rows": [
+          ["Stratum Corneum", "Corneocytes + Ceramide/Cholesterol/FFA", "Permeability & antimicrobial acid mantle (pH 4.5–5.5)", "Alkaline soaps strip lipids -> ↑ TEWL & flares"],
+          ["Stratum Granulosum", "Keratohyalin granules (Profilaggrin -> FLG)", "Generates NMF & corneocyte envelope", "FLG mutations -> severe AD, peanut sensitization"],
+          ["Stratum Spinosum", "Langerhans cells (CD1a+/Langerin+)", "Epicutaneous antigen capture & T-cell priming", "Barrier breach allows hapten/allergen sensitization"],
+          ["Dermis", "Mast cells, fibroblasts, vascular plexus", "Thermoregulation, wheal-and-flare, sensory nerves", "Site of urticarial edema & intradermal/SPT wheals"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Alkaline bar soaps (pH 9–10) and harsh detergents (SLS) strip stratum corneum lipids and trigger rebound xerosis — switch to pH 5.5 syndet cleansers.",
+      "Thinning of the epidermis/dermis (atrophy, striae, telangiectasia) occurs with prolonged high-potency topical steroid use on thin-skinned areas (eyelids, face, groin).",
+      "Impaired skin barrier in infants with early eczema is a primary route for epicutaneous food-allergen sensitization (dual-allergen exposure hypothesis)."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Assess Skin Barrier Integrity & Cleanser Habits",
+      "action": "Inspect for xerosis, palmar hyperlinearity, and ask about soap pH, bath temperature, and occupational wet work.",
+      "detail": "Replace alkaline bar soaps with fragrance-free synthetic detergent (syndet) cleansers at pH 5.5.",
+      "linkedTimestamp": "18:30",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 2,
+      "title": "Restore Lipid Matrix & Reduce TEWL",
+      "action": "Prescribe ceramide-rich ointment/cream within 3 minutes of lukewarm bathing ('soak and seal').",
+      "detail": "Ointments (petrolatum-based) provide superior occlusion over water-rich lotions for severe xerosis.",
+      "linkedTimestamp": "26:15",
+      "linkedPage": 11
+    },
+    {
+      "stepNumber": 3,
+      "title": "Prevent Epicutaneous Sensitization",
+      "action": "Control active cutaneous inflammation early and keep hands/surfaces clean before handling food allergens around atopic infants.",
+      "detail": "Supports the dual-allergen exposure model (early oral tolerance + intact skin barrier).",
+      "linkedTimestamp": "09:40",
+      "linkedPage": 8
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "sk1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Compromised Skin Barrier (↑ TEWL)",
+          "kind": "entry",
+          "subtitle": "Xerosis, Fissures, or Eczema",
+          "rationale": "Evaluate lipid depletion, alkaline cleanser use, and inflammation.",
+          "pdfSnippet": "Stratum corneum relies on ceramides, cholesterol, FFA, and filaggrin NMF.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "sk2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Active Inflammation or Infection?",
+          "kind": "decision",
+          "subtitle": "Erythema, oozing, or S. aureus crusting?",
+          "rationale": "Barrier emollients alone cannot clear active inflammatory eczema flares.",
+          "pdfSnippet": "Control inflammation with TCS/TCI while maintaining barrier repair.",
+          "linkedPage": 11,
+          "linkedTimestamp": "26:15"
+        }
+      },
+      {
+        "id": "sk3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Anti-Inflammatory + Ceramide Seal",
+          "kind": "action",
+          "subtitle": "TCS/TCI + pH 5.5 Syndet + Ointment",
+          "rationale": "Suppresses protease/cytokine damage and restores acid mantle.",
+          "pdfSnippet": "Apply emollient within 3 minutes of bathing.",
+          "linkedPage": 11,
+          "linkedTimestamp": "28:00"
+        }
+      },
+      {
+        "id": "sk4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Daily Maintenance Barrier Protocol",
+          "kind": "outcome",
+          "subtitle": "Lukewarm bath + Ceramide Cream/Ointment",
+          "rationale": "Maintains low TEWL and reduces risk of epicutaneous allergen sensitization.",
+          "pdfSnippet": "Preserving intact skin barrier interrupts atopic sensitization.",
+          "linkedPage": 8,
+          "linkedTimestamp": "18:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ske1-2", "source": "sk1", "target": "sk2", "condition": "neutral" },
+      { "id": "ske2-3", "source": "sk2", "target": "sk3", "label": "Active Flare", "condition": "no" },
+      { "id": "ske2-4", "source": "sk2", "target": "sk4", "label": "Quiescent", "condition": "yes" }
+    ]
+  }
+}

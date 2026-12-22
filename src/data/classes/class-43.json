@@ -1,0 +1,136 @@
+{
+  "id": "class-43",
+  "number": 43,
+  "title": "Histamine & Pruritus in Atopic Dermatitis: Neuroimmune Mechanisms",
+  "module": "cutaneous-ocular",
+  "tags": ["pruritus", "atopic-dermatitis", "histamine", "IL-31", "TSLP", "JAKi"],
+  "summary": "Why oral H1 antihistamines largely fail to relieve itch in Atopic Dermatitis: non-histaminergic neuroimmune pruritus pathways (IL-31, IL-4, IL-13, TSLP, PAR-2, H4 receptor) and targeted antipruritic therapies (topical anti-inflammatories, dupilumab, nemolizumab, JAK1 inhibitors).",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/H in AD.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Histaminergic vs Non-Histaminergic Pruritus" },
+      { "time": "10:15", "label": "IL-31, IL-4/13 & C-Fiber Itch Signaling" },
+      { "time": "19:30", "label": "Why Oral Antihistamines Fail in AD" },
+      { "time": "27:45", "label": "Targeted Antipruritic Therapy (TCS, Dupilumab, JAKi)" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Itch in Atopic Dermatitis is predominantly NON-HISTAMINERGIC — driven by Type 2 cytokines (IL-31 'the itch cytokine', IL-4, IL-13), TSLP, and proteases activating cutaneous C-fiber sensory neurons.",
+      "Oral H1 antihistamines (both 1st- and 2nd-generation) do NOT significantly reduce AD pruritus; sedating 1st-gen antihistamines (hydroxyzine/diphenhydramine) only cause daytime somnolence and impair school/work performance without improving eczema.",
+      "The fastest way to break the itch-scratch cycle is treating underlying skin inflammation (potency-matched TCS, TCI, topical ruxolitinib) plus intensive barrier emollients.",
+      "In moderate-to-severe AD, JAK1 inhibitors (upadacitinib, abrocitinib) provide the most rapid itch relief (within 24–72 hours), while dupilumab (anti-IL-4Rα) and nemolizumab (anti-IL-31Rα) provide durable biologic itch control."
+    ],
+    "diagnosticCriteria": [
+      "Assess pruritus severity (Peak Pruritus NRS 0–10) and nocturnal sleep disruption at every AD visit",
+      "Screen for secondary S. aureus / HSV superinfection or scabies when pruritus acutely spikes despite adherence",
+      "Identify comorbid urticaria or allergic rhinitis (the only reasons to use a 2nd-gen oral H1 antihistamine in an AD patient)"
+    ],
+    "tables": [
+      {
+        "title": "Antipruritic Efficacy in Atopic Dermatitis by Mechanism",
+        "headers": ["Therapy", "Target Pathway", "Itch Relief in AD", "Clinical Role"],
+        "rows": [
+          ["Oral H1 Antihistamines", "H1 Receptor only", "Poor / Minimal", "Not recommended for AD itch (only for comorbid urticaria/AR)"],
+          ["TCS / TCI + Emollients", "Broad skin inflammation + barrier", "High (days)", "First-line for acute & maintenance itch-scratch cycle"],
+          ["Dupilumab / Tralokinumab", "IL-4Rα / IL-13", "High (2–4 weeks)", "First-line systemic biologic for moderate-severe AD"],
+          ["Oral JAK1i (Upadacitinib/Abrocitinib)", "JAK1 (IL-4, IL-13, IL-31, TSLP)", "Very Rapid (24–72 hrs)", "Rapid itch relief in refractory moderate-severe AD"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Avoid chronic bedtime sedating 1st-generation antihistamines (hydroxyzine, promethazine) in children — impairs learning, increases fall/anticholinergic risk, and does NOT heal AD.",
+      "Sudden refractory nocturnal itch affecting household members = rule out Scabies before escalating AD immunosuppression.",
+      "Before starting systemic JAK inhibitors, screen for TB, hepatitis B/C, CBC/lipids, and counsel on VTE/infection/herpes zoster risk."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Quantify Pruritus & Eliminate Sedating Antihistamines",
+      "action": "Score Peak Pruritus NRS (0–10) and discontinue ineffective 1st-gen sedating antihistamines.",
+      "detail": "Reserve non-sedating 2nd-gen H1 blockers strictly for coexisting urticaria or allergic rhinitis.",
+      "linkedTimestamp": "19:30"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Break Itch-Scratch Cycle via Anti-Inflammatory Topicals",
+      "action": "Use potency-matched TCS/TCI + ceramide emollients + wet-wrap therapy for severe flares.",
+      "detail": "Treating subclinical inflammation directly quiets IL-31 and IL-4/13 neuronal sensitization.",
+      "linkedTimestamp": "27:45"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Escalate to Biologic / JAKi for Refractory Pruritus",
+      "action": "Initiate dupilumab (durable safety) or JAK1 inhibitor (rapid 24–72h itch relief) if topicals fail.",
+      "detail": "Verify absence of scabies or eczema herpeticum before systemic escalation.",
+      "linkedTimestamp": "30:00"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "hp1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Severe Pruritus in Atopic Dermatitis",
+          "kind": "entry",
+          "subtitle": "Score NRS (0–10) & Sleep Impact",
+          "rationale": "AD itch is driven by IL-31, IL-4/13, and TSLP rather than histamine.",
+          "pdfSnippet": "Oral H1 antihistamines are largely ineffective for AD pruritus.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "hp2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Superinfection / Scabies Excluded?",
+          "kind": "decision",
+          "subtitle": "No impetigo, HSV, or household itch?",
+          "rationale": "Acute itch spikes may signal S. aureus, HSV, or scabies.",
+          "pdfSnippet": "Rule out scabies and superinfection before escalating.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:15"
+        }
+      },
+      {
+        "id": "hp3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Treat Infection / Scabies First",
+          "kind": "alert",
+          "subtitle": "Acyclovir / Antistaph / Permethrin",
+          "rationale": "Resolve infectious trigger promptly.",
+          "pdfSnippet": "Treat superinfection before increasing immunomodulation.",
+          "linkedPage": 1,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "hp4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "TCS/TCI + Emollients -> Dupilumab / JAKi",
+          "kind": "outcome",
+          "subtitle": "Target IL-4/13/31; Stop Sedating H1",
+          "rationale": "Directly suppresses neuroimmune pruritus pathways.",
+          "pdfSnippet": "Dupilumab and JAK1 inhibitors rapidly break the itch-scratch cycle.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "hpe1-2", "source": "hp1", "target": "hp2", "condition": "neutral" },
+      { "id": "hpe2-3", "source": "hp2", "target": "hp3", "label": "Present", "condition": "no" },
+      { "id": "hpe2-4", "source": "hp2", "target": "hp4", "label": "Cleared", "condition": "yes" }
+    ]
+  }
+}

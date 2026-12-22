@@ -1,0 +1,145 @@
+{
+  "id": "class-13",
+  "number": 13,
+  "title": "Cross-Reactivity & Extract Incompatibility Among Allergens",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["cross-reactivity", "SCIT-mixing", "proteases", "panallergens", "HDM", "pollen"],
+  "summary": "Clinical and laboratory principles of allergen cross-reactivity and SCIT extract incompatibility: separating true co-sensitization from panallergen cross-reactivity (tropomyosin, Bet v 1, profilin, serum albumin), and preventing proteolytic degradation when mixing allergen immunotherapy vials.",
+  "pdf": {
+    "filePath": "/pdfs/Cross Reactivity & Incompatibility among Allergens.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Structural Homology & Cross-Reactivity" },
+      { "page": 5, "label": "Major Panallergen Syndromes" },
+      { "page": 9, "label": "SCIT Extract Proteolytic Incompatibility" },
+      { "page": 12, "label": "Glycerinated vs Aqueous Vial Mixing" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Cross R.mp4",
+    "duration": "38:00",
+    "chapters": [
+      { "time": "00:00", "label": "Co-Sensitization vs True Cross-Reactivity" },
+      { "time": "10:40", "label": "Botanical & Invertebrate Panallergens" },
+      { "time": "21:15", "label": "Proteolytic Enzymes in Mold & Cockroach Extracts" },
+      { "time": "30:00", "label": "Safe SCIT Vial Formulation Rules" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Protease-rich extracts (Fungi/Molds such as Alternaria/Aspergillus, Cockroach, and whole-body Insects) rapidly cleave and degrade grass, tree, ragweed, and dust-mite allergens if mixed in the same SCIT vial.",
+      "NEVER mix fungal/cockroach extracts with pollen or house dust mite extracts in a single aqueous SCIT vial — separate them into distinct vials.",
+      "Glycerin (50%) inhibits proteolytic degradation and stabilizes allergen potency, though higher glycerin concentrations increase injection-site stinging.",
+      "Clinically, >70% sequence identity in homologous proteins drives cross-reactivity (e.g., Der p 10 tropomyosin links dust mite, cockroach, and shellfish; Bet v 1 links birch pollen to apple/hazelnut)."
+    ],
+    "diagnosticCriteria": [
+      "Polysensitization on SPT/sIgE across taxonomically related or unrelated species",
+      "Differentiate true primary co-sensitization vs panallergen cross-reactivity via Component-Resolved Diagnostics (CRD)",
+      "Verify SCIT prescription compatibility before compounding multi-allergen immunotherapy vials"
+    ],
+    "tables": [
+      {
+        "title": "SCIT Extract Compatibility & Key Panallergen Syndromes",
+        "headers": ["Allergen Group / Panallergen", "Protease Activity / Homolog", "Mixing / Clinical Rule", "Example"],
+        "rows": [
+          ["Fungi / Mold & Cockroach", "High serine/metalloproteases", "ISOLATE in separate SCIT vial; never mix with pollens/HDM", "Alternaria, Aspergillus, Periplaneta"],
+          ["Pollens & Dust Mites", "Low protease (compatible together)", "Can be combined in same vial (respect glycerin/diluent)", "Grass + Ragweed + Dermatophagoides"],
+          ["Tropomyosin (Panallergen)", "Invertebrate muscle protein (~80% homology)", "Cross-reacts across mites, cockroach, shrimp/crab", "Der p 10 ↔ Pen a 1 (shrimp)"],
+          ["Serum Albumin / Gal-α-1,3-Gal", "Mammalian epithelia & meat", "Pork-cat syndrome (Fel d 2 ↔ Sus s 1); Alpha-gal delayed", "Cat dander ↔ Pork; Tick ↔ Red meat"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Mixing Alternaria or cockroach extract into a grass/dust-mite vial destroys pollen/mite potency — leading to treatment failure AND risk of systemic reaction if a fresh non-degraded vial is later used.",
+      "Do NOT switch a patient from an old protease-degraded mixed vial directly to a fresh unmixed/separate vial at full maintenance dose — step back the dose safely.",
+      "Patients with severe house dust mite allergy may test positive to shrimp via tropomyosin (Der p 10) without clinical shellfish allergy; verify with history/OFC."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Distinguish Cross-Reactivity vs Co-Sensitization",
+      "action": "Map positive SPT/sIgE results against taxonomic families and panallergens (PR-10, profilin, tropomyosin, LTP).",
+      "detail": "Use CRD or inhibition testing when polysensitization obscures the primary culprit for allergen immunotherapy.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Segregate Protease-Rich Extracts in SCIT",
+      "action": "Keep fungal (mold) and cockroach extracts in separate SCIT vials from pollens, epithelia, and dust mites.",
+      "detail": "Use 50% glycerin where feasible for enhanced stability, and respect expiration dates of diluted maintenance vials.",
+      "linkedTimestamp": "21:15",
+      "linkedPage": 9,
+      "redFlags": ["Never combine mold/cockroach extracts with pollen or HDM extracts in the same vial."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Adjust Dose on Fresh Vial / Extract Lot Change",
+      "action": "Reduce SCIT dose by 25–50% when transitioning to a newly compounded or freshly unmixed allergen vial.",
+      "detail": "Protects against systemic reactions caused by higher intact allergen potency in fresh vials.",
+      "linkedTimestamp": "30:00",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "crx1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Polysensitized Patient / SCIT Compounding",
+          "kind": "entry",
+          "subtitle": "Multiple positive SPT / sIgE results",
+          "rationale": "Identify primary sensitizers and check extract proteolytic compatibility.",
+          "pdfSnippet": "Determine whether multiple positives represent co-sensitization or panallergen cross-reactivity.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "crx2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Mold or Cockroach Included in SCIT?",
+          "kind": "decision",
+          "subtitle": "High-protease extracts present?",
+          "rationale": "Fungal and cockroach proteases degrade pollen, mite, and dander allergens.",
+          "pdfSnippet": "Protease-containing extracts must be isolated from non-protease extracts.",
+          "linkedPage": 9,
+          "linkedTimestamp": "21:15"
+        }
+      },
+      {
+        "id": "crx3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Separate Into Distinct SCIT Vials",
+          "kind": "alert",
+          "subtitle": "Vial A: Mold/Cockroach · Vial B: Pollens/HDM",
+          "rationale": "Prevents enzymatic degradation and preserves therapeutic potency.",
+          "pdfSnippet": "Separate fungal/cockroach vials from grass, tree, ragweed, and dust-mite vials.",
+          "linkedPage": 9,
+          "linkedTimestamp": "25:00"
+        }
+      },
+      {
+        "id": "crx4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Compatible Mix + Glycerin Stabilization",
+          "kind": "outcome",
+          "subtitle": "50% glycerin + step-back on fresh vial",
+          "rationale": "Compound compatible extracts safely and reduce dose 25–50% on new lots.",
+          "pdfSnippet": "Step back dose when starting a freshly compounded vial.",
+          "linkedPage": 12,
+          "linkedTimestamp": "30:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "crxe1-2", "source": "crx1", "target": "crx2", "condition": "neutral" },
+      { "id": "crxe2-3", "source": "crx2", "target": "crx3", "label": "Yes", "condition": "no" },
+      { "id": "crxe2-4", "source": "crx2", "target": "crx4", "label": "No", "condition": "yes" }
+    ]
+  }
+}

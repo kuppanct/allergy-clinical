@@ -1,0 +1,144 @@
+{
+  "id": "class-25",
+  "number": 25,
+  "title": "Microbiota & the Aetiology of Allergic Diseases: Hygiene & Dysbiosis",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["microbiota", "hygiene-hypothesis", "SCFA", "dysbiosis", "probiotics", "Treg"],
+  "summary": "Translational and clinical insights into the gut, skin, and airway microbiome in allergic disease: Old Friends / Biodiversity hypothesis, short-chain fatty acids (butyrate/propionate) driving Treg differentiation, antibiotic/C-section dysbiosis, and evidence-based probiotic/prebiotic guidance.",
+  "pdf": {
+    "filePath": "/pdfs/Microbiota- Significance in the Aetiology of Allergic Diseases.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Hygiene & Biodiversity Hypotheses" },
+      { "page": 5, "label": "Gut-Lung & Gut-Skin Axes (SCFAs)" },
+      { "page": 9, "label": "C-Section, Early Antibiotics & Dysbiosis" },
+      { "page": 12, "label": "Probiotics, Prebiotics & WAO Guidance" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Microbiota - Significance in the Aetiology of Allergic Diseases.mp4",
+    "duration": "36:10",
+    "chapters": [
+      { "time": "00:00", "label": "Evolution of the Hygiene & Biodiversity Hypothesis" },
+      { "time": "10:15", "label": "SCFAs, Treg Induction & Epithelial Integrity" },
+      { "time": "19:40", "label": "Early-Life Antibiotics, C-Section & Farming Protection" },
+      { "time": "28:15", "label": "Clinical Evidence for Probiotics & Diet Diversity" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Early-life microbial diversity (first 1,000 days) educates mucosal dendritic cells and induces Foxp3+ Regulatory T cells (Tregs), suppressing aberrant Th2 sensitization.",
+      "Dietary fiber fermentation by commensal anaerobes (e.g., Faecalibacterium, Bifidobacterium) produces Short-Chain Fatty Acids (SCFAs: butyrate, propionate, acetate) that tighten epithelial junctions and promote Treg expansion.",
+      "Repeated broad-spectrum antibiotics in infancy, Cesarean delivery without labor exposure, and low dietary diversity reduce Bifidobacterium/Bacteroides and increase risk of asthma, eczema, and food allergy.",
+      "WAO guidelines suggest probiotics only in specific high-risk contexts (pregnant/lactating women and infants at high hereditary risk for eczema); probiotics do NOT cure established asthma or allergic rhinitis."
+    ],
+    "diagnosticCriteria": [
+      "Assess early-life modifiable microbiome disruptors: unnecessary infant antibiotics, acid-suppressants (PPIs/H2 blockers), and restrictive maternal/infant diets",
+      "Promote diverse, fiber-rich whole foods and early allergenic food introduction (4–6 months) to support mucosal oral tolerance",
+      "Avoid commercial unproven 'gut microbiome stool tests' for diagnosing clinical allergies"
+    ],
+    "tables": [
+      {
+        "title": "Microbiome Modulators & Clinical Evidence in Allergic Disease",
+        "headers": ["Factor / Intervention", "Microbial / Immune Effect", "Clinical Allergy Impact", "Practical Recommendation"],
+        "rows": [
+          ["Infant Broad-Spectrum Antibiotics", "Depletes Bifidobacterium & SCFA producers", "↑ Asthma, AD, and food allergy risk", "Strict antibiotic stewardship in viral URIs"],
+          ["Infant PPIs / H2 Blockers", "↑ Gastric pH -> impaired protein digestion + dysbiosis", "↑ Food allergy & eosinophilic risk", "Avoid empiric PPIs for physiological infant spit-up"],
+          ["High-Fiber Diverse Diet (SCFAs)", "↑ Butyrate/Propionate -> Foxp3+ Treg & tight junctions", "Protective against asthma & food sensitization", "Encourage diverse fruits, vegetables, whole grains"],
+          ["Probiotics (e.g., L. rhamnosus GG)", "Modest transient mucosal modulation", "Modest AD prevention in high-risk infants; no asthma cure", "Optional for high-risk eczema prevention; not for established asthma"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Avoid empiric Proton Pump Inhibitors (PPIs) in infants with benign physiological reflux — acid suppression alters gastric proteolysis and microbiome, doubling food-allergy risk.",
+      "Do NOT administer live probiotic supplements to severely immunocompromised infants (SCID, neutropenia, central lines) due to rare probiotic bacteremia/fungemia.",
+      "Unproven 'leaky gut' or commercial stool microbiome kits should never replace validated SPT/sIgE/OFC allergy diagnostics."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Practice Antibiotic & PPI Stewardship in Infancy",
+      "action": "Avoid unnecessary antibiotics for viral URIs and avoid empiric PPIs for uncomplicated infant reflux.",
+      "detail": "Preserving early-life Bifidobacterium and SCFA-producing anaerobes supports oral tolerance.",
+      "linkedTimestamp": "19:40",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 2,
+      "title": "Promote Dietary Diversity & Fiber (SCFAs)",
+      "action": "Counsel families on high-fiber complementary foods and timely introduction of peanut/egg/diverse foods at 4–6 months.",
+      "detail": "Greater infant food diversity in the first year correlates with lower asthma and food allergy incidence.",
+      "linkedTimestamp": "10:15",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 3,
+      "title": "Evidence-Based Probiotic Counseling",
+      "action": "Discuss WAO conditional support for probiotics in high-risk eczema prevention while clarifying lack of efficacy in established asthma.",
+      "detail": "Verify immune competence before recommending live probiotics in hospitalized or failure-to-thrive infants.",
+      "linkedTimestamp": "28:15",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "mb1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Early-Life Allergy Risk & Microbiome",
+          "kind": "entry",
+          "subtitle": "First 1,000 Days Window",
+          "rationale": "Identify modifiable disruptors (antibiotics, PPIs, low fiber) of mucosal Treg tolerance.",
+          "pdfSnippet": "Microbial diversity and SCFAs drive Foxp3+ Treg differentiation.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "mb2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Immunocompromised / SCID?",
+          "kind": "decision",
+          "subtitle": "Check ALC / Central Line before probiotics",
+          "rationale": "Live probiotics are contraindicated in severe immunodeficiency.",
+          "pdfSnippet": "Avoid live probiotics in SCID or severe neutropenia.",
+          "linkedPage": 12,
+          "linkedTimestamp": "28:15"
+        }
+      },
+      {
+        "id": "mb3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Contraindication to Live Probiotics",
+          "kind": "alert",
+          "subtitle": "Focus on sterile nutrition & IEI care",
+          "rationale": "Prevent Lactobacillus/Saccharomyces translocation.",
+          "pdfSnippet": "Live microbial supplements pose sepsis risk in severe T-cell defects.",
+          "linkedPage": 12,
+          "linkedTimestamp": "30:00"
+        }
+      },
+      {
+        "id": "mb4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Stewardship + Fiber + Diverse Diet",
+          "kind": "outcome",
+          "subtitle": "Minimize Abx/PPI; early foods 4–6m",
+          "rationale": "Supports SCFA production, epithelial barrier integrity, and oral tolerance.",
+          "pdfSnippet": "Dietary fiber and food diversity reduce atopic sensitization.",
+          "linkedPage": 9,
+          "linkedTimestamp": "19:40"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "mbe1-2", "source": "mb1", "target": "mb2", "condition": "neutral" },
+      { "id": "mbe2-3", "source": "mb2", "target": "mb3", "label": "Yes", "condition": "no" },
+      { "id": "mbe2-4", "source": "mb2", "target": "mb4", "label": "Immunocompetent", "condition": "yes" }
+    ]
+  }
+}

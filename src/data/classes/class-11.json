@@ -1,0 +1,143 @@
+{
+  "id": "class-11",
+  "number": 11,
+  "title": "Atopy & Allergy Foundations: IgE Biology, Atopic March & Prevention",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["atopy", "IgE", "atopic-march", "Th2", "mast-cell", "sensitization"],
+  "summary": "Foundational immunobiology of atopy and IgE-mediated disease: genetic predisposition, epithelial barrier disruption ('outside-in' hypothesis), Th2/IL-4/IL-13/IL-5/TSLP cascade, early- vs late-phase mast-cell/eosinophil responses, and evidence-based strategies to interrupt the Atopic March.",
+  "pdf": {
+    "filePath": "/pdfs/Atopy Allergy 2026.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Atopy vs Clinical Allergy Definition" },
+      { "page": 5, "label": "Type 2 (Th2 / ILC2) Cytokine Cascade" },
+      { "page": 9, "label": "Early-Phase vs Late-Phase Reaction" },
+      { "page": 12, "label": "The Atopic March & Primary Prevention" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Diagnosis of Atopic Allergy.mp4",
+    "duration": "40:10",
+    "chapters": [
+      { "time": "00:00", "label": "Atopy, Sensitization & Clinical Allergy" },
+      { "time": "10:45", "label": "Epithelial Barrier, Alarmins & Th2 Axis" },
+      { "time": "21:30", "label": "Early vs Late Phase Mediators" },
+      { "time": "31:15", "label": "Interrupting the Atopic March" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Atopy is the personal or familial tendency to produce IgE antibodies in response to low doses of environmental allergens; sensitization (positive SPT/sIgE) does NOT equal clinical allergy without matching symptoms.",
+      "Early-phase reactions (minutes) are driven by preformed mast-cell mediators (histamine, tryptase, PGD2, LTC4); late-phase reactions (4–12 hours) are driven by eosinophil/Th2/basophil recruitment.",
+      "Filaggrin (FLG) loss-of-function mutations and skin barrier inflammation facilitate epicutaneous allergen sensitization, driving the classic Atopic March (Atopic Dermatitis -> Food Allergy -> Allergic Rhinitis -> Asthma).",
+      "Key Type 2 therapeutic targets: TSLP (tezepelumab), IL-4/IL-13 (dupilumab), IL-5/IL-5R (mepolizumab/benralizumab), and free IgE (omalizumab)."
+    ],
+    "diagnosticCriteria": [
+      "Personal or family history of atopic triad (atopic dermatitis, allergic rhinitis, asthma)",
+      "Objective IgE sensitization (SPT wheal ≥3 mm or sIgE ≥0.35 kUA/L) matching clinical trigger timing",
+      "Exclude non-atopic mimics (intrinsic/non-eosinophilic asthma, non-allergic rhinitis, irritant dermatitis)"
+    ],
+    "tables": [
+      {
+        "title": "Early-Phase vs Late-Phase IgE Mediators & Therapeutic Targets",
+        "headers": ["Phase / Timing", "Primary Cells", "Key Mediators", "Targeted Interventions"],
+        "rows": [
+          ["Sensitization", "DCs, Th2, ILC2, B cells", "TSLP, IL-33, IL-25, IL-4, IL-13 -> IgE", "Barrier repair (AD), early oral food introduction"],
+          ["Early Phase (0–30 min)", "Mast cells, Basophils", "Histamine, Tryptase, PGD2, LTC4/D4", "IM Epinephrine (anaphylaxis), H1 blockers, SABA"],
+          ["Late Phase (4–12 hrs)", "Eosinophils, Th2, Basophils", "IL-5, ECP, MBP, Leukotrienes", "ICS, INCS, Montelukast, Anti-IL-5/IL-4R biologics"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Do NOT treat asymptomatic IgE sensitization (positive SPT/sIgE without clinical reaction) with food elimination or pharmacotherapy.",
+      "Oral antihistamines block only early-phase H1 receptors and have minimal effect on late-phase eosinophilic nasal congestion or asthma.",
+      "Delaying peanut/egg introduction past 6–12 months in infants with moderate-severe atopic dermatitis increases food allergy risk."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Separate Sensitization from Clinical Disease",
+      "action": "Correlate every positive SPT/sIgE result with reproducible symptoms on natural exposure.",
+      "detail": "Up to 30–40% of the general population has asymptomatic IgE sensitization.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Target Both Early & Late Inflammatory Phases",
+      "action": "Use antihistamines for immediate pruritus/sneezing and topical/inhaled corticosteroids for late-phase congestion/inflammation.",
+      "detail": "In persistent allergic rhinitis or asthma, daily INCS/ICS is essential to suppress late-phase eosinophilic infiltration.",
+      "linkedTimestamp": "21:30",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 3,
+      "title": "Intervene Early on the Atopic March",
+      "action": "Aggressively repair infantile eczema barriers, introduce peanut/egg at 4–6 months, and evaluate AIT for monosensitized AR.",
+      "detail": "Treating allergic rhinitis with allergen immunotherapy (SCIT/SLIT) in sensitized children may reduce progression to asthma.",
+      "linkedTimestamp": "31:15",
+      "linkedPage": 12
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "at1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Atopic Disease",
+          "kind": "entry",
+          "subtitle": "Family/Personal Triad + Exposure History",
+          "rationale": "Establish whether symptoms align with IgE-mediated early/late phase inflammation.",
+          "pdfSnippet": "Atopy is genetic/environmental tendency to produce IgE to common allergens.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "at2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "SPT / sIgE Matches Clinical History?",
+          "kind": "decision",
+          "subtitle": "True allergy vs asymptomatic sensitization",
+          "rationale": "Avoid unnecessary restrictions or therapy for incidental sensitization.",
+          "pdfSnippet": "Sensitization alone does not diagnose clinical allergy.",
+          "linkedPage": 2,
+          "linkedTimestamp": "05:00"
+        }
+      },
+      {
+        "id": "at3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "Evaluate Non-Atopic Mimics",
+          "kind": "action",
+          "subtitle": "NAR, irritant dermatitis, non-T2 asthma",
+          "rationale": "Pursue non-IgE differential diagnosis when sensitization is absent or irrelevant.",
+          "pdfSnippet": "Exclude non-allergic etiologies when sIgE is negative.",
+          "linkedPage": 4,
+          "linkedTimestamp": "08:00"
+        }
+      },
+      {
+        "id": "at4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Phase-Targeted Care + Atopic March Control",
+          "kind": "outcome",
+          "subtitle": "INCS/ICS (late) + Barrier + AIT",
+          "rationale": "Suppress late-phase Type 2 inflammation and prevent progression.",
+          "pdfSnippet": "Combine barrier repair, ICS/INCS, and AIT where indicated.",
+          "linkedPage": 12,
+          "linkedTimestamp": "31:15"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ate1-2", "source": "at1", "target": "at2", "condition": "neutral" },
+      { "id": "ate2-3", "source": "at2", "target": "at3", "label": "No Match", "condition": "no" },
+      { "id": "ate2-4", "source": "at2", "target": "at4", "label": "Confirmed", "condition": "yes" }
+    ]
+  }
+}

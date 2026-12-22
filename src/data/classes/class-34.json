@@ -1,0 +1,145 @@
+{
+  "id": "class-34",
+  "number": 34,
+  "title": "Role of Bronchoscopy in Paediatric Asthma & Refractory Wheeze",
+  "module": "lower-airway",
+  "tags": ["bronchoscopy", "BAL", "tracheomalacia", "foreign-body", "paediatric-asthma", "PBB"],
+  "summary": "Indications, airway findings, and bronchoalveolar lavage (BAL) interpretation for flexible bronchoscopy in difficult-to-treat paediatric asthma: ruling out tracheobronchomalacia, vascular rings, occult foreign body, Protracted Bacterial Bronchitis (PBB), and eosinophilic vs neutrophilic airway endotypes.",
+  "pdf": {
+    "filePath": "/pdfs/Role of Bronchoscopy in Paediatric Asthma.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Indications in Difficult Paediatric Asthma" },
+      { "page": 4, "label": "Dynamic Airway Malacia & Structural Mimics" },
+      { "page": 8, "label": "BAL Cellularity & Microbiology" },
+      { "page": 11, "label": "Safety, Sedation & Rigid vs Flexible" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Role of Bronchoscopy.mp4",
+    "duration": "36:50",
+    "chapters": [
+      { "time": "00:00", "label": "When Is Bronchoscopy Indicated in Paediatric Asthma?" },
+      { "time": "10:15", "label": "Tracheobronchomalacia & Vascular Compression" },
+      { "time": "20:30", "label": "BAL Profiles: Eosinophils, Neutrophils & Lipid Macrophages" },
+      { "time": "29:00", "label": "Foreign Body Removal & Complication Prevention" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Bronchoscopy is NOT routine in uncomplicated childhood asthma — reserve it for refractory/steroid-resistant wheeze, focal radiologic abnormalities, persistent wet cough >4 wks post-antibiotics, or suspected foreign body/malacia.",
+      "Flexible bronchoscopy under spontaneous breathing allows dynamic visualization of Tracheobronchomalacia (>50% expiratory lumen collapse) and Vocal Cord Dysfunction.",
+      "Bronchoalveolar Lavage (BAL) differentiates: (1) True eosinophilic asthma (>1–2% BAL eosinophils), (2) PBB / bacterial bronchitis (neutrophilia + ≥10⁴ CFU/mL bacteria), and (3) Aspiration (high lipid-laden macrophage index).",
+      "In children with severe steroid-resistant wheeze and BAL neutrophilia + positive bacterial culture, targeted antibiotics resolve symptoms and avoid harmful OCS escalation."
+    ],
+    "diagnosticCriteria": [
+      "Severe difficult-to-treat paediatric asthma failing high-dose ICS-LABA after verifying adherence, spacer technique, and environment",
+      "Atypical features: neonatal onset, monophonic/focal wheeze, persistent atelectasis/hyperinflation, or refractory wet cough",
+      "Suspected airway malacia, vascular ring, H-type tracheoesophageal fistula, or occult foreign body"
+    ],
+    "tables": [
+      {
+        "title": "Paediatric Bronchoscopy & BAL Endotype Interpretation",
+        "headers": ["Finding / BAL Profile", "Diagnostic Threshold / Clue", "Underlying Etiology", "Management Shift"],
+        "rows": [
+          ["Dynamic >50% Collapse", "Expiratory tracheal/bronchial narrowing", "Tracheobronchomalacia", "Stop escalating ICS; airway clearance / CPAP if severe"],
+          ["BAL Eosinophils >1–2%", "Steroid-refractory T2 inflammation", "Severe Eosinophilic Asthma", "Verify adherence; consider pediatric biologic (dupilumab/mepo)"],
+          ["BAL Neutrophils + ≥10⁴ CFU/mL", "H. flu, S. pneumo, M. catarrhalis", "Protracted Bacterial Bronchitis (PBB)", "Targeted 2–4 wk antibiotic course (avoid high OCS)"],
+          ["Lipid-Laden Macrophages / Pepsin", "Elevated LLMI + tracheal cleft/swallow", "Silent Aspiration / GERD / H-fistula", "Swallow study (VFSS), thickening, GI/ENT repair"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Use RIGID bronchoscopy (not flexible alone) for confirmed or high-probability organic foreign body extraction in children to secure ventilation.",
+      "Avoid deep positive-pressure paralysis when evaluating tracheomalacia — positive pressure splints the airway open and hides dynamic collapse!",
+      "Unilateral hyperinflation or persistent lobar collapse on CXR = suspect foreign body until excluded by bronchoscopy."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Verify Adherence & Screen Red Flags Before Bronchoscopy",
+      "action": "Confirm spacer technique, controller adherence, and CXR/CT findings before scheduling.",
+      "detail": "Reserve bronchoscopy for refractory/atypical wheeze, persistent wet cough, or focal radiographic abnormalities.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Dynamic Airway Inspection (Spontaneous Breathing)",
+      "action": "Assess vocal cords, subglottis, tracheal rings, and expiratory lumen patency during light spontaneous sedation.",
+      "detail": "Identify tracheomalacia, pulsatile vascular compression, or occult foreign body.",
+      "linkedTimestamp": "10:15",
+      "linkedPage": 4,
+      "redFlags": ["Switch to rigid bronchoscopy if foreign body extraction is required."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Perform BAL & Tailor Therapy to Endotype",
+      "action": "Send BAL for cell count/differential, bacterial/viral/fungal cultures, and lipid-laden macrophage index.",
+      "detail": "Treat bacterial bronchitis with targeted antibiotics; reserve biologics for true steroid-resistant eosinophilic asthma.",
+      "linkedTimestamp": "20:30",
+      "linkedPage": 8
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "br1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Refractory Paediatric Asthma / Atypical Wheeze",
+          "kind": "entry",
+          "subtitle": "Adherence & Spacer Verified",
+          "rationale": "Evaluate indications for flexible bronchoscopy + BAL.",
+          "pdfSnippet": "Indicated for steroid-resistant wheeze, focal CXR, or persistent wet cough.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "br2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Suspected Foreign Body?",
+          "kind": "decision",
+          "subtitle": "Choking history, focal wheeze, unilateral hyperinflation?",
+          "rationale": "Foreign body requires rigid bronchoscopy for safe extraction.",
+          "pdfSnippet": "Rigid bronchoscopy is gold standard for pediatric foreign body removal.",
+          "linkedPage": 11,
+          "linkedTimestamp": "29:00"
+        }
+      },
+      {
+        "id": "br3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent Rigid Bronchoscopy",
+          "kind": "alert",
+          "subtitle": "Extract Foreign Body + Secure Airway",
+          "rationale": "Prevents post-obstructive pneumonia and bronchiectasis.",
+          "pdfSnippet": "Do not delay rigid bronchoscopy when foreign body is suspected.",
+          "linkedPage": 11,
+          "linkedTimestamp": "30:30"
+        }
+      },
+      {
+        "id": "br4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Flexible Bronchoscopy + BAL",
+          "kind": "action",
+          "subtitle": "Malacia vs PBB vs Eosinophilic vs Aspiration",
+          "rationale": "Direct therapy based on dynamic anatomy and BAL cellularity/culture.",
+          "pdfSnippet": "BAL separates bacterial PBB (antibiotics) from eosinophilic asthma (biologics).",
+          "linkedPage": 8,
+          "linkedTimestamp": "20:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "bre1-2", "source": "br1", "target": "br2", "condition": "neutral" },
+      { "id": "bre2-3", "source": "br2", "target": "br3", "label": "Yes", "condition": "no" },
+      { "id": "bre2-4", "source": "br2", "target": "br4", "label": "No", "condition": "yes" }
+    ]
+  }
+}

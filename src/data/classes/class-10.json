@@ -1,0 +1,198 @@
+{
+  "id": "class-10",
+  "number": 10,
+  "title": "Atopic Dermatitis: Barrier Repair, Topical Therapy & Biologics",
+  "module": "cutaneous-ocular",
+  "tags": ["atopic-dermatitis", "eczema", "emollients", "topical-steroids", "dupilumab", "SCORAD"],
+  "summary": "Structured point-of-care management of atopic dermatitis covering Hanifin-Rajka diagnostic criteria, intensive barrier repair, potency-matched topical corticosteroids and calcineurin inhibitors, proactive maintenance, and systemic/biologic escalation for moderate-to-severe disease.",
+  "pdf": {
+    "filePath": "/pdfs/Atopic Dermatitis.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Diagnostic Criteria & Phenotypes" },
+      { "page": 5, "label": "Barrier Repair & Soak-and-Seal" },
+      { "page": 9, "label": "Topical Corticosteroid Potency Ladder" },
+      { "page": 14, "label": "Systemic & Biologic Escalation" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Atopic Dermatitis.mp4",
+    "duration": "42:15",
+    "chapters": [
+      { "time": "00:00", "label": "Pathogenesis & Barrier Dysfunction" },
+      { "time": "11:20", "label": "Hanifin-Rajka Criteria & Mimics" },
+      { "time": "22:00", "label": "Topical Potency, FTU & Proactive Therapy" },
+      { "time": "33:10", "label": "Eczema Herpeticum & Biologics" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Daily liberal bland emollients (ceramide-rich ointments/creams) applied within 3 minutes of a lukewarm bath ('soak and seal') are foundational at every severity.",
+      "Use the Fingertip Unit (FTU ≈ 0.5 g) rule to dose topical corticosteroids safely across body surface area without under-treating flares.",
+      "Reserve low-potency TCS (hydrocortisone 1%) or topical calcineurin inhibitors (tacrolimus 0.03%/0.1%, pimecrolimus 1%) for face, eyelids, neck, and intertriginous folds.",
+      "Proactive weekend maintenance (TCS or tacrolimus 2×/week to previously active sites) significantly reduces relapse rates."
+    ],
+    "diagnosticCriteria": [
+      "Pruritus (essential) + typical age-dependent morphology/distribution (facial/extensor in infants; flexural in children/adults)",
+      "Chronic or chronically relapsing course with personal or family history of atopy (asthma, allergic rhinitis, AD)",
+      "Exclusion of mimics: scabies, seborrheic dermatitis, psoriasis, allergic contact dermatitis, and cutaneous T-cell lymphoma"
+    ],
+    "tables": [
+      {
+        "title": "Topical Corticosteroid Potency & Anatomical Site Matrix",
+        "headers": ["Potency Class", "Representative Agent", "Target Anatomical Sites", "Max Continuous Flare Use"],
+        "rows": [
+          ["Low (Class VI–VII)", "Hydrocortisone 1% / Desonide 0.05%", "Face, eyelids, groin, axillae, infants", "2–4 weeks"],
+          ["Medium (Class IV–V)", "Triamcinolone 0.1% / Mometasone 0.1% cream", "Trunk, extremities (children & adults)", "2–3 weeks"],
+          ["High (Class II–III)", "Betamethasone dipropionate / Fluocinonide 0.05%", "Thickened lichenified plaques on trunk/limbs", "1–2 weeks"],
+          ["Steroid-Sparing", "Tacrolimus 0.03–0.1% / Crisaborole 2%", "Sensitive folds, proactive maintenance (2×/wk)", "Long-term PRN"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Monomorphic punched-out vesicles/erosions with fever or rapid worsening = Eczema Herpeticum (HSV superinfection) — start IV/oral acyclovir immediately and hold topical immunomodulators.",
+      "Honey-colored crusting or pustules = secondary Staphylococcus aureus impetiginization — treat with targeted antistaphylococcal therapy.",
+      "Adult-onset erythrodermic or refractory eczematous rash warrants skin biopsy to exclude cutaneous T-cell lymphoma (mycosis fungoides)."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm Diagnosis & Score Severity",
+      "action": "Apply Hanifin-Rajka criteria and assess BSA/EASI/SCORAD plus sleep & pruritus impact.",
+      "detail": "Check age-specific distribution (cheeks/extensors in infants; antecubital/popliteal fossae in older children/adults) and rule out scabies or contact dermatitis.",
+      "linkedTimestamp": "11:20",
+      "linkedPage": 1,
+      "pearls": ["Atopic dry skin (xerosis), Dennie-Morgan infraorbital folds, and palmar hyperlinearity support the diagnosis."],
+      "redFlags": ["Screen every flare for punched-out erosions (eczema herpeticum) or purulent crusting."]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Foundation: Soak-and-Seal Barrier Repair",
+      "action": "Prescribe fragrance-free ointment/cream emollients (250–500 g/week) within 3 minutes of lukewarm bathing.",
+      "detail": "Avoid harsh soaps, fragranced lotions, and overheating. Use synthetic syndet cleansers at pH 5.5.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 5
+    },
+    {
+      "stepNumber": 3,
+      "title": "Potency-Matched Topical Anti-Inflammatory",
+      "action": "Match TCS potency to site & thickness; use TCI/PDE4i on face and folds.",
+      "detail": "Educate on Fingertip Units (1 FTU = 0.5 g covers 2 adult palm areas). Apply until lesions flatten and pruritus resolves, then transition to proactive 2×/week maintenance.",
+      "linkedTimestamp": "22:00",
+      "linkedPage": 9,
+      "pearls": ["Steroid phobia causes chronic under-treatment; clear FTU instructions improve adherence."]
+    },
+    {
+      "stepNumber": 4,
+      "title": "Moderate-to-Severe Escalation (Biologics / JAKi)",
+      "action": "Escalate to dupilumab, tralokinumab, or oral JAK inhibitors (upadacitinib/abrocitinib) if refractory to optimized topicals.",
+      "detail": "Consider narrowband UVB phototherapy or systemic biologics before chronic systemic corticosteroids. Monitor for dupilumab-associated conjunctivitis.",
+      "linkedTimestamp": "33:10",
+      "linkedPage": 14,
+      "redFlags": ["Avoid chronic systemic oral corticosteroids due to rebound flares and metabolic toxicity."]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ad1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Pruritic Eczematous Dermatitis",
+          "kind": "entry",
+          "subtitle": "Hanifin-Rajka Criteria + Mimic Screen",
+          "rationale": "Confirm chronic/relapsing pruritic flexural or infantile facial/extensor eczema and exclude scabies or contact dermatitis.",
+          "pdfSnippet": "Essential feature: pruritus + typical morphology/distribution + chronic relapsing course.",
+          "linkedPage": 1,
+          "linkedTimestamp": "11:20"
+        }
+      },
+      {
+        "id": "ad2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Superinfection / Red Flags?",
+          "kind": "decision",
+          "subtitle": "Punched-out vesicles, fever, honey crust?",
+          "rationale": "Eczema herpeticum (HSV) and S. aureus impetiginization require immediate antimicrobial therapy.",
+          "pdfSnippet": "Monomorphic umbilicated vesicles or erosions = Eczema Herpeticum -> urgent acyclovir.",
+          "linkedPage": 7,
+          "linkedTimestamp": "33:10"
+        }
+      },
+      {
+        "id": "ad3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Treat HSV / Bacterial Infection",
+          "kind": "alert",
+          "subtitle": "Acyclovir or Antistaphylococcal Abx",
+          "rationale": "Start systemic acyclovir for eczema herpeticum; treat impetigo before resuming immunomodulators.",
+          "pdfSnippet": "Urgent antiviral therapy prevents disseminated Kaposi varicelliform eruption.",
+          "linkedPage": 7,
+          "linkedTimestamp": "34:30"
+        }
+      },
+      {
+        "id": "ad4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Soak-and-Seal + Topical Ladder",
+          "kind": "action",
+          "subtitle": "TCS (body) / TCI (face/folds) + Emollients",
+          "rationale": "Pair daily barrier ointments with potency-matched topical steroids or calcineurin inhibitors.",
+          "pdfSnippet": "Apply TCS/TCI to active erythema; transition to 2x/wk proactive maintenance.",
+          "linkedPage": 9,
+          "linkedTimestamp": "22:00"
+        }
+      },
+      {
+        "id": "ad5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Controlled on Topicals?",
+          "kind": "decision",
+          "subtitle": "Reassess BSA, itch, & sleep at 4 wks",
+          "rationale": "If persistent moderate-severe disease despite verified topical adherence, escalate to systemic/biologic therapy.",
+          "pdfSnippet": "Refractory moderate-severe AD: candidate for NB-UVB, dupilumab, or JAKi.",
+          "linkedPage": 14,
+          "linkedTimestamp": "36:00"
+        }
+      },
+      {
+        "id": "ad6",
+        "position": { "x": 250, "y": 580 },
+        "data": {
+          "label": "Proactive Maintenance (2×/wk)",
+          "kind": "outcome",
+          "subtitle": "Daily emollients + weekend TCI/TCS",
+          "rationale": "Reduces subclinical inflammation and extends flare-free intervals.",
+          "pdfSnippet": "Proactive therapy twice weekly to hotspot areas prevents relapse.",
+          "linkedPage": 11,
+          "linkedTimestamp": "28:00"
+        }
+      },
+      {
+        "id": "ad7",
+        "position": { "x": 620, "y": 580 },
+        "data": {
+          "label": "Biologic (Dupilumab) / JAKi",
+          "kind": "action",
+          "subtitle": "IL-4Rα / IL-13 / JAK1/2",
+          "rationale": "Dupilumab (anti-IL-4Rα) or tralokinumab offers durable control without systemic steroid toxicity.",
+          "pdfSnippet": "Biologics/JAKi indicated when optimized topicals fail in moderate-severe AD.",
+          "linkedPage": 14,
+          "linkedTimestamp": "38:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ade1-2", "source": "ad1", "target": "ad2", "condition": "neutral" },
+      { "id": "ade2-3", "source": "ad2", "target": "ad3", "label": "Yes", "condition": "no" },
+      { "id": "ade2-4", "source": "ad2", "target": "ad4", "label": "No", "condition": "yes" },
+      { "id": "ade4-5", "source": "ad4", "target": "ad5", "condition": "neutral" },
+      { "id": "ade5-6", "source": "ad5", "target": "ad6", "label": "Yes", "condition": "yes" },
+      { "id": "ade5-7", "source": "ad5", "target": "ad7", "label": "Refractory", "condition": "no" }
+    ]
+  }
+}

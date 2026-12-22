@@ -1,0 +1,159 @@
+{
+  "id": "class-08",
+  "number": 8,
+  "title": "Allergy and Vertigo: Ménière's Disease & Endolymphatic Hydrops",
+  "module": "upper-airway",
+  "tags": ["vertigo", "Menieres", "endolymphatic-hydrops", "tinnitus", "vestibular", "allergy"],
+  "summary": "Clinical intersection of allergy and vestibular disorders: differentiating allergic-triggered Ménière's disease / endolymphatic hydrops from BPPV, vestibular neuritis, and central stroke, with audiometric low-frequency hearing loss criteria, dietary/allergy management, and emergency HINTS exam.",
+  "pdf": {
+    "filePath": "/pdfs/Allergy and Vertigo.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Endolymphatic Sac & Immune Link" },
+      { "page": 4, "label": "Ménière's Diagnostic Criteria" },
+      { "page": 8, "label": "Peripheral vs Central Vertigo (HINTS)" },
+      { "page": 11, "label": "Allergy Control & Vestibular Therapy" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Vertigo & Allergy.mp4",
+    "duration": "36:20",
+    "chapters": [
+      { "time": "00:00", "label": "Endolymphatic Sac as an Immunologic Organ" },
+      { "time": "10:15", "label": "Ménière's Disease vs BPPV & Vestibular Migraine" },
+      { "time": "20:00", "label": "HINTS Exam & Central Stroke Red Flags" },
+      { "time": "28:30", "label": "Low-Sodium Diet, Betahistine & Allergy Control" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "The endolymphatic sac is immunologically active; inhalant and food allergies can trigger endolymphatic hydrops and worsen Ménière's disease attacks (fluctuating vertigo, tinnitus, aural fullness, low-frequency SNHL).",
+      "Always distinguish true rotational vertigo from Eustachian tube / allergic rhinitis-related muffled hearing or lightheadedness.",
+      "In acute continuous vertigo (Acute Vestibular Syndrome), perform the 3-step HINTS exam (Head Impulse, Nystagmus, Test of Skew) to rule out posterior-circulation stroke before attributing symptoms to peripheral labyrinthitis/Ménière's.",
+      "Treating coexisting allergic rhinitis/food triggers alongside low-sodium diet (<1.5–2 g/day), diuretics/betahistine, and intranasal steroids reduces Ménière's attack frequency."
+    ],
+    "diagnosticCriteria": [
+      "Definite Ménière's Disease: ≥2 spontaneous vertigo episodes (20 min–12 hrs) + audiometrically documented low-to-medium frequency sensorineural hearing loss (SNHL) + fluctuating aural symptoms (tinnitus/fullness)",
+      "Dix-Hallpike maneuver for brief (<1 min) positional vertigo -> BPPV (canalithiasis)",
+      "Targeted allergy workup (SPT/sIgE) when vertigo/hydrops flares correlate with seasonal pollens, dust mite, or food exposures"
+    ],
+    "tables": [
+      {
+        "title": "Vertigo Differential Diagnosis & Allergic Overlap",
+        "headers": ["Disorder", "Episode Duration", "Auditory Symptoms", "Key Exam / Management"],
+        "rows": [
+          ["Ménière's / Hydrops", "20 min – 12 hours", "Fluctuating low-freq SNHL, tinnitus, fullness", "Audiogram + low-salt + betahistine/diuretic + allergy care"],
+          ["BPPV", "Seconds (<1 min) on head turn", "None", "Positive Dix-Hallpike -> Epley canalith repositioning"],
+          ["Vestibular Migraine", "5 min – 72 hours", "Rare/mild; photophobia, headache", "Migraine prophylaxis + trigger avoidance"],
+          ["Posterior Stroke (Central)", "Continuous (Acute Vestibular)", "Variable; focal neuro deficits", "Abnormal HINTS (normal HIT, direction-changing nystagmus, skew)"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Normal Head Impulse Test (no corrective saccade), direction-changing nystagmus, or vertical skew deviation on HINTS = central brainstem/cerebellar stroke until proven otherwise -> urgent MRI/stroke code.",
+      "Sudden unilateral sensorineural hearing loss (SSNHL) requires urgent ENT/audiometry within days for high-dose corticosteroid salvage.",
+      "Asymmetric SNHL or progressive unilateral tinnitus warrants MRI IAC with gadolinium to exclude vestibular schwannoma."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Screen for Central Stroke (HINTS) & Timing",
+      "action": "Determine duration (seconds vs hours vs continuous) and perform HINTS in acute continuous vertigo.",
+      "detail": "Any focal neurologic sign (diplopia, dysarthria, ataxia, dysphagia) or central HINTS mandates immediate stroke imaging.",
+      "linkedTimestamp": "20:00",
+      "linkedPage": 8,
+      "redFlags": ["Normal Head Impulse Test in acute continuous vertigo is a central stroke red flag."]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Audiometry & Dix-Hallpike Differentiation",
+      "action": "Perform Dix-Hallpike for positional triggers (BPPV) and pure-tone audiometry for low-frequency SNHL (Ménière's).",
+      "detail": "Unilateral progressive SNHL requires MRI internal auditory canal to rule out acoustic neuroma.",
+      "linkedTimestamp": "10:15",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 3,
+      "title": "Allergy Optimization + Hydrops Control",
+      "action": "Treat coexisting allergic rhinitis (INCS) and identified food/inhalant triggers alongside low-sodium diet (<2 g/day) and betahistine/diuretics.",
+      "detail": "Avoid ototoxic medications and manage acute vertigo attacks with short-term vestibular suppressants (meclizine/dimenhydrinate ≤3 days so central compensation isn't delayed).",
+      "linkedTimestamp": "28:30",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "vg1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Vertigo + Aural / Allergic Symptoms",
+          "kind": "entry",
+          "subtitle": "Timing, Triggers & Auditory Screen",
+          "rationale": "Separate positional BPPV, episodic Ménière's, and acute continuous vertigo.",
+          "pdfSnippet": "Endolymphatic sac is immunologically active and responds to allergic inflammation.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "vg2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Central HINTS / Focal Neuro Signs?",
+          "kind": "decision",
+          "subtitle": "Normal HIT, vertical skew, ataxia?",
+          "rationale": "Exclude posterior-circulation stroke before peripheral workup.",
+          "pdfSnippet": "Any central HINTS finding requires emergent MRI/stroke evaluation.",
+          "linkedPage": 8,
+          "linkedTimestamp": "20:00"
+        }
+      },
+      {
+        "id": "vg3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Emergent Stroke / MRI Workup",
+          "kind": "alert",
+          "subtitle": "Rule out cerebellar/brainstem infarct",
+          "rationale": "Immediate neuroimaging and neurology consultation.",
+          "pdfSnippet": "Do not miss posterior stroke mimicking vestibular neuritis.",
+          "linkedPage": 8,
+          "linkedTimestamp": "22:30"
+        }
+      },
+      {
+        "id": "vg4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Audiogram + Dix-Hallpike + Allergy Screen",
+          "kind": "action",
+          "subtitle": "BPPV (Epley) vs Ménière's (Low-Freq SNHL)",
+          "rationale": "Confirm low-frequency SNHL for Ménière's and screen for allergic triggers.",
+          "pdfSnippet": "MRI IAC if asymmetric SNHL to rule out vestibular schwannoma.",
+          "linkedPage": 4,
+          "linkedTimestamp": "10:15"
+        }
+      },
+      {
+        "id": "vg5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Low-Salt + Betahistine + Allergy Control",
+          "kind": "outcome",
+          "subtitle": "INCS / Allergen Avoidance / AIT if indicated",
+          "rationale": "Combined hydrops and allergy management reduces vertigo recurrence.",
+          "pdfSnippet": "Controlling inhalant/food allergy lowers endolymphatic hydrops flares.",
+          "linkedPage": 11,
+          "linkedTimestamp": "28:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "vge1-2", "source": "vg1", "target": "vg2", "condition": "neutral" },
+      { "id": "vge2-3", "source": "vg2", "target": "vg3", "label": "Central", "condition": "no" },
+      { "id": "vge2-4", "source": "vg2", "target": "vg4", "label": "Peripheral", "condition": "yes" },
+      { "id": "vge4-5", "source": "vg4", "target": "vg5", "condition": "neutral" }
+    ]
+  }
+}

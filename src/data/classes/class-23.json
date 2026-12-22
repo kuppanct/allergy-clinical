@@ -1,0 +1,142 @@
+{
+  "id": "class-23",
+  "number": 23,
+  "title": "Medicolegal Issues in Allergy Practice: Consent, Anaphylaxis & Records",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["medicolegal", "informed-consent", "SCIT-safety", "documentation", "anaphylaxis", "ethics"],
+  "summary": "Risk-management and medicolegal standards in allergy practice: valid informed consent for SPT/IDT/SCIT/OFC, mandatory 30-minute post-immunotherapy observation documentation, emergency resuscitation readiness, accurate drug-allergy labeling, and standardized extract compounding logs.",
+  "pdf": {
+    "filePath": "/pdfs/Medicolegal Issues in Allergy Practice.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Informed Consent & Risk Disclosure" },
+      { "page": 4, "label": "SCIT Observation & Emergency Readiness" },
+      { "page": 8, "label": "Compounding Logs & Extract Expiration" },
+      { "page": 11, "label": "Drug Allergy Labeling & Recordkeeping" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Informed Consent & Standard of Care" },
+      { "time": "12:00", "label": "SCIT Documentation & Adverse Event Logs" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Obtain documented written Informed Consent BEFORE initiating SCIT, SLIT, intradermal testing, or Oral Food/Drug Challenges — explicitly disclosing the rare risk of systemic anaphylaxis.",
+      "Every SCIT clinic MUST maintain a stocked, unexpired anaphylaxis tray (1:1000 epinephrine, airway adjuncts, O2, IV fluids, pulse oximetry) and log the full 30-minute post-injection observation.",
+      "If a patient refuses the mandatory 30-minute wait after SCIT, document the refusal clearly and counsel on risks; repeated non-compliance warrants discontinuing in-clinic SCIT.",
+      "Never prescribe/dispense home SCIT vials to untrained patients without strict shared-risk protocol; standard of care requires administration in a medically supervised facility."
+    ],
+    "diagnosticCriteria": [
+      "Written, signed informed consent covering risks, benefits, alternatives, and mandatory 30-min wait",
+      "Dual-identifier verification before every SCIT injection (name, DOB, vial concentration/color, dose volume, arm)",
+      "Contemporaneous recording of pre-shot asthma check (PEF/symptoms), injection time, departure time, and any reaction treatment"
+    ],
+    "tables": [
+      {
+        "title": "Allergy Practice Medicolegal & Safety Audit Checklist",
+        "headers": ["Domain", "Mandatory Standard", "Common Liability Pitfall", "Documentation Requirement"],
+        "rows": [
+          ["SCIT / SLIT Consent", "Written risk disclosure (anaphylaxis, 30-min wait)", "Verbal-only consent or outdated form", "Signed consent + annual asthma/med review"],
+          ["Pre-Shot Screen", "Asthma control + beta-blocker + acute illness check", "Injecting wheezing patient -> fatal reaction", "Pre-shot symptom/PEF score in log"],
+          ["Vial Administration", "Two-patient-identifier + concentration check", "Wrong patient or 10× concentration error", "Lot #, expiration, dilution, site, time"],
+          ["Anaphylaxis Readiness", "Unexpired 1:1000 epinephrine + 30-min wait", "Delayed epinephrine or early patient departure", "Exit time stamp + monthly crash-cart audit"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Wrong-vial or 10-fold dilution administration error is a leading cause of preventable severe SCIT anaphylaxis — always verify vial color/concentration with two identifiers.",
+      "Unverified 'penicillin allergy' labels in EHR without reaction details expose patients to inferior second-line antibiotics and higher surgical/infectious morbidity — document reaction phenotype accurately.",
+      "Expired allergen extracts or unrefrigerated vials (2–8°C cold-chain breach) lose potency and create dose-jump hazards when replaced."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Execute Written Informed Consent",
+      "action": "Review alternatives, expected timeline (3–5 yrs AIT), systemic reaction risk, and 30-minute wait before starting procedures.",
+      "detail": "Obtain parent/guardian consent plus age-appropriate assent for pediatric patients.",
+      "linkedPage": 1,
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Enforce Dual-Identifier & Pre-Shot Asthma Check",
+      "action": "Verify two identifiers, vial concentration/expiration, and asthma stability before every injection.",
+      "detail": "Hold SCIT if patient has acute bronchospasm, febrile illness, or newly started beta-blocker.",
+      "linkedPage": 4,
+      "linkedTimestamp": "06:00"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Log 30-Min Observation & Emergency Audits",
+      "action": "Record injection timestamp, 30-minute departure check, and monthly epinephrine/emergency cart expiration logs.",
+      "detail": "In case of systemic reaction, document exact time of symptom onset, IM epinephrine dose/time, vitals, and EMS/hospital transfer.",
+      "linkedPage": 8,
+      "linkedTimestamp": "12:00"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ml1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "High-Risk Allergy Procedure (SCIT / OFC / IDT)",
+          "kind": "entry",
+          "subtitle": "Consent + Emergency Cart Verified",
+          "rationale": "Confirm signed informed consent and unexpired 1:1000 epinephrine before any procedure.",
+          "pdfSnippet": "Written informed consent is mandatory prior to AIT or provocation challenges.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ml2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Pre-Procedure Safety Gate Passed?",
+          "kind": "decision",
+          "subtitle": "2 Identifiers + Vial Check + Asthma Stable?",
+          "rationale": "Prevent wrong-vial errors and asthma-triggered anaphylaxis.",
+          "pdfSnippet": "Verify patient identity, vial concentration, and asthma control before injection.",
+          "linkedPage": 4,
+          "linkedTimestamp": "06:00"
+        }
+      },
+      {
+        "id": "ml3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "HOLD Procedure & Document Reason",
+          "kind": "alert",
+          "subtitle": "Resolve asthma flare or vial discrepancy",
+          "rationale": "Never proceed if asthma is uncontrolled or vial label is ambiguous.",
+          "pdfSnippet": "Document hold reason and reschedule safely.",
+          "linkedPage": 4,
+          "linkedTimestamp": "08:00"
+        }
+      },
+      {
+        "id": "ml4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Administer + Log 30-Min Observation",
+          "kind": "outcome",
+          "subtitle": "Time-stamped entry/exit + reaction log",
+          "rationale": "Complete contemporaneous documentation protects both patient safety and medicolegal defensibility.",
+          "pdfSnippet": "Log injection time, site, dose, and 30-min post-wait clearance.",
+          "linkedPage": 8,
+          "linkedTimestamp": "12:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "mle1-2", "source": "ml1", "target": "ml2", "condition": "neutral" },
+      { "id": "mle2-3", "source": "ml2", "target": "ml3", "label": "Fail", "condition": "no" },
+      { "id": "mle2-4", "source": "ml2", "target": "ml4", "label": "Cleared", "condition": "yes" }
+    ]
+  }
+}

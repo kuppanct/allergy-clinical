@@ -1,0 +1,169 @@
+{
+  "id": "class-05",
+  "number": 5,
+  "title": "Allergic Contact Dermatitis & Patch Testing",
+  "module": "cutaneous-ocular",
+  "tags": ["ACD", "patch-testing", "nickel", "fragrance", "ICDRG", "type-IV"],
+  "summary": "Diagnostic and management protocol for Type IV delayed-type hypersensitivity Allergic Contact Dermatitis (ACD): differentiating from Irritant Contact Dermatitis, executing 48h/96h patch testing with ICDRG grading, identifying top culprits (nickel, fragrances, preservatives), and allergen avoidance.",
+  "pdf": {
+    "filePath": "/pdfs/Allergic Contact Dermatitis.pdf",
+    "keyPages": [
+      { "page": 1, "label": "ACD vs Irritant Contact Dermatitis" },
+      { "page": 7, "label": "Top Contact Allergens & Sources" },
+      { "page": 13, "label": "Patch Testing Technique & Timing" },
+      { "page": 19, "label": "ICDRG Reading & Relevance" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/ACD & Patch Testing.mp4",
+    "duration": "39:40",
+    "chapters": [
+      { "time": "00:00", "label": "Type IV Pathophysiology & Sensitization" },
+      { "time": "10:15", "label": "ACD vs ICD Clinical Clues" },
+      { "time": "21:00", "label": "Patch Test Application & 48h/96h Readings" },
+      { "time": "31:30", "label": "Relevance Assessment & Avoidance" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "ACD is a Type IV cell-mediated (T-cell) delayed hypersensitivity reaction requiring prior sensitization; reactions typically appear 24–72 hours after re-exposure.",
+      "Patch testing is the gold standard for diagnosing ACD (NOT Skin Prick Testing, which tests Type I IgE). Read at 48 hours (removal) AND 96 hours (delayed).",
+      "Hold systemic corticosteroids (>10–20 mg/day prednisone) and potent topical steroids on the upper back for 7–14 days prior to patch testing to prevent false negatives.",
+      "A positive patch test only proves sensitization — always establish clinical relevance (current exposure matching anatomical distribution)."
+    ],
+    "diagnosticCriteria": [
+      "Well-demarcated eczematous, pruritic, or vesiculobullous dermatitis matching contact distribution (eyelids, hands, neck, waistband, feet)",
+      "Delayed onset (24–72h post-exposure) with persistence or spread beyond direct contact zone",
+      "Confirmed sensitization via standardized Patch Testing (TRUE Test or North American/European Baseline Series) read at 48h and 96h"
+    ],
+    "tables": [
+      {
+        "title": "ICDRG Patch Test Grading Scale & Clinical Action",
+        "headers": ["Grade", "Morphology at 48h / 96h", "Interpretation", "Next Step"],
+        "rows": [
+          ["-", "No skin changes", "Negative", "Consider missed allergen or ICD"],
+          ["IR", "Discrete erythema, glazed/wrinkled, follicular pustules", "Irritant reaction", "Do not label allergic; check concentration"],
+          ["?+", "Faint macular erythema only", "Doubtful", "Re-read at Day 4–7; verify relevance"],
+          ["+", "Erythema, infiltration, possibly papules", "Weak positive (ACD)", "Assess current/past exposure relevance"],
+          ["++", "Erythema, infiltration, papules, vesicles", "Strong positive (ACD)", "Strict allergen avoidance + safe product list"],
+          ["+++", "Intense erythema, infiltrate, coalescing vesicles/bullae", "Extreme positive (ACD)", "Strict avoidance; short-term TCS if needed"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Never perform patch testing on an actively inflamed upper back ('angry back' / excited skin syndrome) — yields false positives.",
+      "Do not confuse Irritant Contact Dermatitis (burning/stinging within minutes–hours, e.g., wet work, acids) with ACD.",
+      "Systemic contact dermatitis (e.g., balsam of Peru, nickel, systemic corticosteroids) can cause generalized flares after oral/IV exposure."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Anatomical Mapping & ACD vs ICD Triage",
+      "action": "Map distribution (eyelids, hands, perioral, feet) and obtain occupational/cosmetic/topical exposure history.",
+      "detail": "Eyelid dermatitis commonly reflects nail polish (tosylamide formaldehyde), fragrances, or ophthalmic drops; hand eczema warrants screening for rubber accelerators, preservatives (MI/MCI), and wet work.",
+      "linkedTimestamp": "10:15",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Pre-Test Preparation (Back Clearance)",
+      "action": "Ensure upper back is clear of active eczema, UV tan, and potent topical steroids for 7–14 days.",
+      "detail": "Antihistamines do NOT suppress Type IV patch tests and do not need to be held, unlike SPT.",
+      "linkedTimestamp": "21:00",
+      "linkedPage": 13,
+      "pearls": ["Oral antihistamines can be continued safely during patch testing."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "48h Removal & 96h Delayed ICDRG Reading",
+      "action": "Keep patches dry for 48 hours; perform first reading 30 min after removal and second reading at 72–96 hours.",
+      "detail": "Up to 30% of true positive reactions (especially metals, neomycin, and corticosteroids) only become positive at the 72–96h reading.",
+      "linkedTimestamp": "25:40",
+      "linkedPage": 19
+    },
+    {
+      "stepNumber": 4,
+      "title": "Relevance & Safe-Product Avoidance Plan",
+      "action": "Correlate positive allergens with patient's actual products and provide a personalized safe-product list.",
+      "detail": "Treat acute flares with medium-to-high potency TCS (low potency/TCI on face/eyelids) alongside strict allergen substitution.",
+      "linkedTimestamp": "31:30",
+      "linkedPage": 7
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "cd1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Contact Dermatitis",
+          "kind": "entry",
+          "subtitle": "Localized or recalcitrant eczema",
+          "rationale": "Evaluate distribution, occupational exposures, cosmetics, and topical medicaments.",
+          "pdfSnippet": "Suspect ACD in persistent, asymmetric, or site-specific dermatitis (eyelids, hands, neck).",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "cd2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Irritant (ICD) vs Allergic (ACD)?",
+          "kind": "decision",
+          "subtitle": "Burning/stinging vs delayed pruritic vesicles",
+          "rationale": "ICD is non-immunologic barrier damage; ACD is T-cell mediated and requires patch testing.",
+          "pdfSnippet": "ICD presents with burning/stinging within minutes-hours; ACD is pruritic and delayed 24-72h.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:15"
+        }
+      },
+      {
+        "id": "cd3",
+        "position": { "x": 50, "y": 290 },
+        "data": {
+          "label": "ICD: Barrier Protection & Emollients",
+          "kind": "action",
+          "subtitle": "Gloves, soap substitution, ceramides",
+          "rationale": "Eliminate wet work/solvents and restore stratum corneum barrier.",
+          "pdfSnippet": "ICD management centers on irritant avoidance and barrier repair.",
+          "linkedPage": 3,
+          "linkedTimestamp": "14:00"
+        }
+      },
+      {
+        "id": "cd4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Patch Testing (48h + 96h Read)",
+          "kind": "action",
+          "subtitle": "Baseline + Targeted/Custom Series",
+          "rationale": "Apply to clear upper back; read at 48h and 96h using ICDRG criteria.",
+          "pdfSnippet": "Always perform delayed 72-96h reading to catch late-reacting metals and steroids.",
+          "linkedPage": 13,
+          "linkedTimestamp": "21:00"
+        }
+      },
+      {
+        "id": "cd5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Positive & Clinically Relevant?",
+          "kind": "outcome",
+          "subtitle": "Strict avoidance + safe product list",
+          "rationale": "Verify exposure in cosmetics, gloves, or workplace; prescribe TCS for acute flare.",
+          "pdfSnippet": "Clinical relevance links positive patch test to actual patient exposure.",
+          "linkedPage": 19,
+          "linkedTimestamp": "31:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "cde1-2", "source": "cd1", "target": "cd2", "condition": "neutral" },
+      { "id": "cde2-3", "source": "cd2", "target": "cd3", "label": "Irritant", "condition": "no" },
+      { "id": "cde2-4", "source": "cd2", "target": "cd4", "label": "Suspect ACD", "condition": "yes" },
+      { "id": "cde4-5", "source": "cd4", "target": "cd5", "condition": "neutral" }
+    ]
+  }
+}

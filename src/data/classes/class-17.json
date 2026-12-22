@@ -1,0 +1,144 @@
+{
+  "id": "class-17",
+  "number": 17,
+  "title": "Drug Interactions in Respiratory Disorders: CYP3A4, Beta-Blockers & QT",
+  "module": "lower-airway",
+  "tags": ["drug-interactions", "CYP3A4", "ritonavir", "theophylline", "beta-blockers", "QT-prolongation"],
+  "summary": "Critical pharmacology and drug-interaction stewardship in allergy and respiratory care: CYP3A4 inhibition causing Cushing syndrome with fluticasone/budesonide, theophylline toxicity triggers, beta-blocker antagonism of epinephrine/SABA, and macrolide/antihistamine QT prolongation.",
+  "pdf": {
+    "filePath": "/pdfs/Drug Interaction in Respiratory Disorders.pdf",
+    "keyPages": [
+      { "page": 1, "label": "CYP3A4 & ICS/INCS Toxicity" },
+      { "page": 4, "label": "Theophylline Narrow Therapeutic Index" },
+      { "page": 8, "label": "Beta-Blockers, ACEi & Respiratory Drugs" },
+      { "page": 11, "label": "QTc Prolongation & Safe Substitutions" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Drug Interactions.mp4",
+    "duration": "37:45",
+    "chapters": [
+      { "time": "00:00", "label": "CYP3A4 Inhibitors + Fluticasone / Budesonide" },
+      { "time": "10:30", "label": "Theophylline Clearance & Toxicity" },
+      { "time": "20:15", "label": "Beta-Blockers & Epinephrine Resistance" },
+      { "time": "29:00", "label": "Macrolides, Azoles & QTc Safety" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Strong CYP3A4 inhibitors (ritonavir, cobicistat, itraconazole, clarithromycin) block hepatic first-pass clearance of fluticasone, budesonide, and mometasone — causing iatrogenic Cushing syndrome and adrenal crisis; switch to BECLOMETHASONE (hydrolyzed by esterases, not CYP3A4).",
+      "Theophylline has a narrow therapeutic index (10–20 mcg/mL, target 5–15 mcg/mL); ciprofloxacin, erythromycin/clarithromycin, cimetidine, and fluvoxamine inhibit CYP1A2 and precipitate life-threatening arrhythmias/seizures.",
+      "Non-selective beta-blockers (propranolol, timolol eye drops) block β2 bronchodilation AND blunt IM epinephrine in anaphylaxis — treat refractory anaphylaxis with IV glucagon 1–5 mg.",
+      "Avoid combining macrolides (erythromycin/clarithromycin) or fluoroquinolones with older antihistamines (hydroxyzine, terfenadine/astemizole) due to additive QTc prolongation / Torsades de Pointes."
+    ],
+    "diagnosticCriteria": [
+      "Reconcile full medication list (including HIV/HCV antivirals, azole antifungals, ophthalmic beta-blocker drops, herbal St. John's Wort) before prescribing ICS/INCS/theophylline",
+      "Monitor serum theophylline level 4–5 days after starting/stopping any CYP1A2 inhibitor or smoking-status change (tobacco induces CYP1A2)",
+      "Check baseline ECG QTc when combining azithromycin/clarithromycin with hydroxyzine or systemic antifungals"
+    ],
+    "tables": [
+      {
+        "title": "High-Risk Allergy & Respiratory Drug Interactions",
+        "headers": ["Respiratory / Allergy Drug", "Interacting Agent", "Mechanism & Consequence", "Safe Substitution"],
+        "rows": [
+          ["Fluticasone / Budesonide (ICS/INCS)", "Ritonavir, Cobicistat, Itraconazole, Clarithromycin", "CYP3A4 inhibition -> Cushing syndrome + adrenal suppression", "Switch to Beclomethasone dipropionate"],
+          ["Theophylline / Aminophylline", "Ciprofloxacin, Erythromycin, Cimetidine", "CYP1A2 inhibition -> nausea, SVT, seizures", "Prefer ICS-formoterol/LAMA; halve dose + check levels"],
+          ["IM Epinephrine / Albuterol", "Propranolol, Carvedilol, Timolol eye drops", "β1/β2 blockade -> refractory bronchospasm/hypotension", "Cardioselective β1 (bisoprolol) + IV Glucagon in anaphylaxis"],
+          ["Montelukast / Rupatadine", "Rifampin, Phenytoin, Carbamazepine", "CYP3A4/2C8 induction -> reduced asthma control", "Monitor asthma control; optimize ICS"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Glaucoma eye drops (timolol) are systemically absorbed via the nasolacrimal duct and can trigger fatal bronchospasm in asthma — always ask about eye drops!",
+      "Smoking cessation removes CYP1A2 induction and can abruptly double serum theophylline levels into toxic range.",
+      "Co-administering ritonavir-boosted Paxlovid (nirmatrelvir/ritonavir) with salmeterol increases risk of severe cardiovascular events/QT prolongation — temporarily pause or switch LABA."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Audit CYP3A4 & Ophthalmic Beta-Blockers",
+      "action": "Screen for ritonavir, cobicistat, azoles, macrolides, and timolol eye drops before prescribing ICS/INCS/LABA.",
+      "detail": "Switch fluticasone/budesonide to beclomethasone whenever strong CYP3A4 inhibitors are required.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Manage Theophylline & QTc Risks",
+      "action": "Avoid theophylline if modern ICS-formoterol/LAMA is available; check QTc before hydroxyzine + macrolide.",
+      "detail": "Check serum theophylline levels whenever antibiotics or smoking status change.",
+      "linkedTimestamp": "10:30",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 3,
+      "title": "Beta-Blocker & Anaphylaxis Contingency",
+      "action": "Coordinate with cardiology to switch non-selective beta-blockers in severe asthma/SCIT; keep IV glucagon ready.",
+      "detail": "Remember ACE inhibitors also potentiate bradykinin angioedema.",
+      "linkedTimestamp": "20:15",
+      "linkedPage": 8
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "di1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Prescribing Respiratory / Allergy Therapy",
+          "kind": "entry",
+          "subtitle": "Full Med Reconciliation (incl. Eye Drops)",
+          "rationale": "Identify CYP3A4/1A2 modulators, beta-blockers, and QT-prolonging drugs.",
+          "pdfSnippet": "Screen antivirals (ritonavir), antifungals, macrolides, and timolol drops.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "di2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Strong CYP3A4 Inhibitor Present?",
+          "kind": "decision",
+          "subtitle": "Ritonavir, Paxlovid, Itraconazole, Clarithromycin?",
+          "rationale": "Blocks fluticasone/budesonide metabolism -> Cushing syndrome & adrenal suppression.",
+          "pdfSnippet": "Switch fluticasone/budesonide to beclomethasone.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "di3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Switch to Beclomethasone (Non-CYP3A4)",
+          "kind": "alert",
+          "subtitle": "Pause Salmeterol during Paxlovid",
+          "rationale": "Beclomethasone is metabolized by tissue esterases rather than CYP3A4.",
+          "pdfSnippet": "Avoid salmeterol + ritonavir due to CV/QT toxicity.",
+          "linkedPage": 2,
+          "linkedTimestamp": "06:00"
+        }
+      },
+      {
+        "id": "di4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Check Beta-Blockers / Theophylline / QTc",
+          "kind": "outcome",
+          "subtitle": "Prefer cardioselective β1; avoid 1st-gen H1 + macrolide",
+          "rationale": "Minimize bronchospasm, epinephrine resistance, and Torsades risk.",
+          "pdfSnippet": "Have IV glucagon ready for beta-blocked anaphylaxis.",
+          "linkedPage": 8,
+          "linkedTimestamp": "20:15"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "die1-2", "source": "di1", "target": "di2", "condition": "neutral" },
+      { "id": "die2-3", "source": "di2", "target": "di3", "label": "Yes", "condition": "no" },
+      { "id": "die2-4", "source": "di2", "target": "di4", "label": "No", "condition": "yes" }
+    ]
+  }
+}

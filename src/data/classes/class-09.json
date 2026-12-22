@@ -1,0 +1,167 @@
+{
+  "id": "class-09",
+  "number": 9,
+  "title": "Otitis Media With Effusion (OME) & Eustachian Tube Dysfunction",
+  "module": "upper-airway",
+  "tags": ["OME", "eustachian-tube", "tympanometry", "allergic-rhinitis", "adenoids", "myringotomy"],
+  "summary": "Evidence-based evaluation and management of Otitis Media With Effusion (OME) and Eustachian Tube Dysfunction (ETD) in allergic patients: pneumatic otoscopy, Type B tympanometry, audiometry thresholds, optimizing allergic rhinitis, and surgical tympanostomy tube indications.",
+  "pdf": {
+    "filePath": "/pdfs/Allergy, Otitis Media With Effusion, Eustachian Tube.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Unified Airway & Eustachian Tube" },
+      { "page": 4, "label": "Pneumatic Otoscopy & Tympanometry" },
+      { "page": 8, "label": "Medical vs Watchful Waiting" },
+      { "page": 11, "label": "Audiometry & Grommet Indications" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/Otitis Media with Effusion (OME) and Eustachian Tube Dysfunction.mp4",
+    "duration": "39:15",
+    "chapters": [
+      { "time": "00:00", "label": "Allergy & Eustachian Tube Pathophysiology" },
+      { "time": "10:10", "label": "Pneumatic Otoscopy & Type B Tympanogram" },
+      { "time": "20:00", "label": "Role of INCS, Antihistamines & Watchful Waiting" },
+      { "time": "29:45", "label": "Unilateral Adult OME & Tympanostomy Tubes" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "The Eustachian tube mucosa is continuous with the nasopharynx; allergic rhinitis causes ostial edema, negative middle-ear pressure, and chronic serous/mucoid effusion (OME).",
+      "Diagnosis requires documenting middle-ear effusion via pneumatic otoscopy (immobile, dull, amber/retracted TM) and/or Type B (flat) tympanometry.",
+      "Do NOT prescribe oral antibiotics, systemic steroids, or oral antihistamines/decongestants for routine OME alone — they lack sustained efficacy and carry adverse effects.",
+      "Treat concomitant allergic rhinitis with intranasal corticosteroids (INCS) and saline rinses, while applying 3-month watchful waiting for uncomplicated OME."
+    ],
+    "diagnosticCriteria": [
+      "Pneumatic otoscopy showing decreased/absent tympanic membrane mobility with air-fluid level or bubbles (no acute otalgia/fever)",
+      "Tympanometry: Type B (flat) = middle-ear effusion; Type C (negative peak <-100 daPa) = Eustachian tube dysfunction",
+      "Age-appropriate audiometry if OME persists ≥3 months or speech/learning delay is present"
+    ],
+    "tables": [
+      {
+        "title": "Tympanometry Interpretation & OME Management Matrix",
+        "headers": ["Tympanogram", "Compliance / Pressure", "Clinical Meaning", "Action"],
+        "rows": [
+          ["Type A", "Normal peak (0 daPa)", "Normal middle-ear aeration", "Reassure; evaluate other causes"],
+          ["Type B (Normal ECV)", "Flat curve (no peak)", "Middle-ear effusion (OME) or stiff TM", "3-month watchful waiting + treat AR; audiogram at 3m"],
+          ["Type B (High ECV)", "Flat curve + high ear canal vol.", "TM perforation or patent grommet tube", "Water precautions; ENT follow-up if persistent"],
+          ["Type C", "Shifted negative (<-100 daPa)", "Eustachian tube dysfunction (ETD)", "Treat allergic rhinitis (INCS) + autoinflation"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Unilateral OME in an adult MUST undergo diagnostic nasal endoscopy to exclude a nasopharyngeal mass (e.g., nasopharyngeal carcinoma) obstructing the Eustachian tube orifice.",
+      "Bilateral OME persisting ≥3 months with documented hearing loss (≥25–40 dB) or speech/developmental delay warrants ENT referral for tympanostomy tubes.",
+      "Deep TM retraction pocket (pars flaccida) or attic crusting = suspect cholesteatoma — refer urgently to ENT."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Pneumatic Otoscopy & Tympanometry",
+      "action": "Confirm middle-ear effusion without acute infection signs; classify tympanogram (Type B vs Type C).",
+      "detail": "Distinguish OME from Acute Otitis Media (bulging, erythematous TM with acute otalgia/fever).",
+      "linkedTimestamp": "10:10",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 2,
+      "title": "Screen for Adult Unilateral OME & Cholesteatoma",
+      "action": "In adults with unilateral OME, perform nasopharyngoscopy immediately to inspect the fossa of Rosenmüller.",
+      "detail": "Also inspect the pars flaccida/posterosuperior quadrant for retraction pockets or keratin debris.",
+      "linkedTimestamp": "29:45",
+      "linkedPage": 6,
+      "redFlags": ["Unilateral adult OME = rule out nasopharyngeal carcinoma."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Treat Coexisting Allergic Rhinitis & Watchful Waiting",
+      "action": "Optimize INCS + nasal saline for allergic rhinitis; avoid unnecessary antibiotics/oral steroids; recheck at 3 months.",
+      "detail": "Nasal balloon autoinflation (Otovent) can aid older children/adults with Type C ETD.",
+      "linkedTimestamp": "20:00",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 4,
+      "title": "Audiometry at 3 Months & ENT Tube Evaluation",
+      "action": "Obtain formal audiogram if OME persists ≥3 months; refer for tympanostomy tubes (± adenoidectomy) if hearing loss present.",
+      "detail": "Children with baseline developmental/speech/autism risk factors should receive earlier audiometry and ENT referral.",
+      "linkedTimestamp": "32:30",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "om1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Aural Fullness / Hearing Loss (OME/ETD)",
+          "kind": "entry",
+          "subtitle": "Pneumatic Otoscopy + Tympanometry",
+          "rationale": "Document effusion (Type B) or negative pressure (Type C) and assess atopy.",
+          "pdfSnippet": "Pneumatic otoscopy is the primary diagnostic test for OME.",
+          "linkedPage": 4,
+          "linkedTimestamp": "10:10"
+        }
+      },
+      {
+        "id": "om2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Adult Unilateral OME or Retraction?",
+          "kind": "decision",
+          "subtitle": "Rule out nasopharyngeal mass / cholesteatoma",
+          "rationale": "Adult unilateral OME requires direct nasopharyngeal inspection.",
+          "pdfSnippet": "Perform nasal endoscopy in all adults with unexplained unilateral OME.",
+          "linkedPage": 6,
+          "linkedTimestamp": "29:45"
+        }
+      },
+      {
+        "id": "om3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "ENT Nasal Endoscopy / MRI",
+          "kind": "alert",
+          "subtitle": "Inspect Fossa of Rosenmüller",
+          "rationale": "Exclude nasopharyngeal neoplasm or cholesteatoma before conservative observation.",
+          "pdfSnippet": "Unilateral Eustachian tube obstruction in adults is a red flag.",
+          "linkedPage": 6,
+          "linkedTimestamp": "30:30"
+        }
+      },
+      {
+        "id": "om4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Treat AR (INCS) + 3-Month Watchful Wait",
+          "kind": "action",
+          "subtitle": "No routine antibiotics / oral steroids",
+          "rationale": "Most pediatric OME resolves spontaneously; treat underlying allergic rhinitis.",
+          "pdfSnippet": "Avoid antibiotics and systemic steroids for routine OME.",
+          "linkedPage": 8,
+          "linkedTimestamp": "20:00"
+        }
+      },
+      {
+        "id": "om5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "Persistent ≥3m + Hearing Loss?",
+          "kind": "outcome",
+          "subtitle": "Audiogram -> ENT Tympanostomy Tubes",
+          "rationale": "Refer for grommets (± adenoidectomy) if bilateral effusion persists with ≥25 dB hearing loss.",
+          "pdfSnippet": "Audiometry guides surgical tympanostomy tube placement at 3 months.",
+          "linkedPage": 11,
+          "linkedTimestamp": "32:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ome1-2", "source": "om1", "target": "om2", "condition": "neutral" },
+      { "id": "ome2-3", "source": "om2", "target": "om3", "label": "Yes", "condition": "no" },
+      { "id": "ome2-4", "source": "om2", "target": "om4", "label": "No", "condition": "yes" },
+      { "id": "ome4-5", "source": "om4", "target": "om5", "condition": "neutral" }
+    ]
+  }
+}

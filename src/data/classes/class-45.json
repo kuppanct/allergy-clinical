@@ -1,0 +1,136 @@
+{
+  "id": "class-45",
+  "number": 45,
+  "title": "ImmunoCAP & Quantitative Specific IgE: Cutoffs, Trends & Pitfalls",
+  "module": "diagnostics-immunotherapy",
+  "tags": ["ImmunoCAP", "sIgE", "95-PPV", "kUA-L", "food-allergy", "OFC"],
+  "summary": "Practical laboratory guide to ImmunoCAP fluorescence enzyme immunoassay (FEIA) for specific IgE: interpreting continuous kUA/L values (0.10–100+ kUA/L), applying 95% Positive Predictive Value (PPV) food cutoffs, trending serial sIgE to time Oral Food Challenges, and avoiding assay-platform mixing.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/ImmunoCap for Allergy.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "ImmunoCAP FEIA Assay Principles" },
+      { "time": "10:15", "label": "kUA/L Classes vs Continuous Predictive Curves" },
+      { "time": "20:00", "label": "Pediatric 95% PPV Food Cutoffs & Trending" },
+      { "time": "28:00", "label": "Platform Non-Interchangeability & CCDs" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "ImmunoCAP reports quantitative sIgE in kUA/L (0.10 to >100 kUA/L). Use continuous kUA/L probability curves rather than rigid Class 0–6 bins alone.",
+      "95% Positive Predictive Value (PPV) ImmunoCAP cutoffs (Sampson): Egg ≥7 kUA/L (≥2 kUA/L if age <2 yrs), Cow's Milk ≥15 kUA/L (≥5 kUA/L if age <2 yrs), Peanut ≥14 kUA/L, Fish ≥20 kUA/L, Tree Nuts ≥15 kUA/L.",
+      "A 50% or greater decline in food-specific IgE over 12–24 months predicts a high probability of outgrowing milk/egg allergy and signals readiness for a supervised Oral Food Challenge.",
+      "Do NOT compare ImmunoCAP values directly against Immulite or multiplex microarray (ISAC/ALEX) numbers — each assay uses different solid-phase allergen coupling and calibration."
+    ],
+    "diagnosticCriteria": [
+      "Order quantitative ImmunoCAP sIgE (and component sIgE where indicated) strictly for history-implicated allergens",
+      "Interpret values ≥0.35 kUA/L (or 0.10–0.34 kUA/L borderline when Total IgE is very low) in clinical context",
+      "Values below 95% PPV with equivocal history or falling serial trend -> candidate for supervised OFC"
+    ],
+    "tables": [
+      {
+        "title": "ImmunoCAP 95% PPV Cutoffs & Challenge Readiness (Pediatrics)",
+        "headers": ["Allergen", "95% PPV (Age ≥2 yrs)", "95% PPV (Age <2 yrs)", "OFC Timing Pearl"],
+        "rows": [
+          ["Egg White", "≥ 7 kUA/L", "≥ 2 kUA/L", "If <2 kUA/L or tolerated baked egg, consider OFC"],
+          ["Cow's Milk", "≥ 15 kUA/L", "≥ 5 kUA/L", "50% drop over 1–2 yrs favors outgrowing"],
+          ["Peanut", "≥ 14 kUA/L", "Check Ara h 2", "Ara h 2 ≥0.35–2 kUA/L adds high specificity"],
+          ["Tree Nuts / Fish", "≥ 15 / ≥ 20 kUA/L", "Cor a 14 / Ana o 3", "Component testing avoids false-positive PR-10"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "95% PPV cutoffs apply ONLY to patients with a convincing clinical history — in unselected screening without history, PPV drops dramatically.",
+      "Values >100 kUA/L do NOT automatically predict fatal anaphylaxis; sIgE concentration correlates with reaction probability, NOT reaction severity.",
+      "In patients with Total IgE >1000–2000 IU/mL (e.g., severe atopic dermatitis), low-level positive sIgE (0.35–3.5 kUA/L) to multiple foods is frequently clinically irrelevant."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Order Targeted ImmunoCAP & Components",
+      "action": "Specify ImmunoCAP quantitative kUA/L for suspect allergens (and Ara h 2 / Cor a 14 / Ana o 3 as needed).",
+      "detail": "Note that ImmunoCAP requires only a small serum sample and is completely unaffected by antihistamines or eczema.",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Interpret Against Age & 95% PPV Cutoffs",
+      "action": "Evaluate continuous kUA/L alongside clinical history, age (<2 vs ≥2 yrs), and Total IgE.",
+      "detail": "Remember that values <0.35 kUA/L still carry a ~10–15% chance of reaction if history is strongly convincing (check components or OFC).",
+      "linkedTimestamp": "20:00"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Trend Serial sIgE to Time Oral Food Challenges",
+      "action": "Repeat ImmunoCAP every 12–18 months on the SAME platform; schedule OFC when sIgE falls by ≥50% or below challenge thresholds.",
+      "detail": "Never mix ImmunoCAP and Immulite values when calculating longitudinal trends.",
+      "linkedTimestamp": "28:00"
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ic1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Quantitative ImmunoCAP sIgE (kUA/L)",
+          "kind": "entry",
+          "subtitle": "History-Targeted Serum Testing",
+          "rationale": "Interpret continuous kUA/L alongside patient age and Total IgE.",
+          "pdfSnippet": "Use continuous kUA/L probability rather than Class 0-6 alone.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ic2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Above 95% PPV Cutoff + Matching History?",
+          "kind": "decision",
+          "subtitle": "Egg ≥7, Milk ≥15, Peanut ≥14 kUA/L?",
+          "rationale": "High kUA/L with convincing history confirms clinical allergy without needing OFC.",
+          "pdfSnippet": "95% PPV cutoffs spare high-probability patients from risky challenges.",
+          "linkedPage": 1,
+          "linkedTimestamp": "20:00"
+        }
+      },
+      {
+        "id": "ic3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Confirmed Allergy: Avoid + 2× Epi",
+          "kind": "alert",
+          "subtitle": "Re-trend q12–18m on same platform",
+          "rationale": "Provide action plan and monitor for natural tolerance development over time.",
+          "pdfSnippet": "Trend serial ImmunoCAP values on the same assay platform.",
+          "linkedPage": 1,
+          "linkedTimestamp": "24:00"
+        }
+      },
+      {
+        "id": "ic4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Check CRD / Schedule Supervised OFC",
+          "kind": "outcome",
+          "subtitle": "Below PPV or ≥50% serial decline",
+          "rationale": "Use molecular components and supervised OFC to avoid false-positive restrictions.",
+          "pdfSnippet": "≥50% decline in milk/egg sIgE predicts tolerance on OFC.",
+          "linkedPage": 1,
+          "linkedTimestamp": "28:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "ice1-2", "source": "ic1", "target": "ic2", "condition": "neutral" },
+      { "id": "ice2-3", "source": "ic2", "target": "ic3", "label": "≥95% PPV", "condition": "no" },
+      { "id": "ice2-4", "source": "ic2", "target": "ic4", "label": "Equivocal/Falling", "condition": "yes" }
+    ]
+  }
+}

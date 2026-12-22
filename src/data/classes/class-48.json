@@ -1,0 +1,165 @@
+{
+  "id": "class-48",
+  "number": 48,
+  "title": "Non-Allergic Rhinitis (NAR): Phenotypes & Targeted Therapy",
+  "module": "upper-airway",
+  "tags": ["non-allergic-rhinitis", "vasomotor", "NARES", "ipratropium", "azelastine", "rhinitis-medicamentosa"],
+  "summary": "Point-of-care differentiation and treatment of Non-Allergic Rhinitis (NAR) phenotypes—including Vasomotor (Idiopathic), NARES, Gustatory, Hormonal, Senile, Drug-Induced, and Rhinitis Medicamentosa—when SPT/sIgE are negative.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/Non-allergic Rhinitis.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Confirming Non-Allergic Rhinitis (Negative IgE)" },
+      { "time": "10:15", "label": "Vasomotor, Gustatory & Senile Rhinorrhea" },
+      { "time": "19:30", "label": "NARES & Drug-Induced / Rhinitis Medicamentosa" },
+      { "time": "27:45", "label": "Targeted Therapy: INAH, INCS & Ipratropium" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Non-Allergic Rhinitis (NAR) is diagnosed by chronic nasal symptoms (congestion, rhinorrhea, post-nasal drip) WITH negative SPT/sIgE and absence of infection or structural obstruction.",
+      "Oral H1 antihistamines are generally INEFFECTIVE in pure NAR (because it is non-histaminergic); use intranasal azelastine (INAH), intranasal corticosteroids (INCS), or intranasal ipratropium instead.",
+      "Intranasal ipratropium bromide (0.03%–0.06%) is the treatment of choice for pure watery rhinorrhea in gustatory, cold-air ('skier's nose'), and senile rhinitis.",
+      "Rhinitis medicamentosa (rebound congestion from >3–5 days of topical oxymetazoline/xylometazoline) is treated by stopping the decongestant immediately and bridging with INCS ± brief oral steroid taper."
+    ],
+    "diagnosticCriteria": [
+      "Chronic nasal congestion, rhinorrhea, or post-nasal drip without prominent nasal/ocular itching or sneezing paroxysms",
+      "Negative Skin Prick Testing (SPT) and/or allergen-specific IgE",
+      "Exclusion of chronic rhinosinusitis/polyps (via DNE) and CSF rhinorrhea in unilateral watery discharge"
+    ],
+    "tables": [
+      {
+        "title": "Non-Allergic Rhinitis Phenotypes & First-Line Selection",
+        "headers": ["NAR Phenotype", "Classic Triggers / Clues", "Key Diagnostic Feature", "First-Line Therapy"],
+        "rows": [
+          ["Vasomotor (Idiopathic)", "Temperature shifts, perfumes, smoke, humidity", "Negative SPT; hyperreactive neurogenic mucosa", "Intranasal azelastine (INAH) ± INCS"],
+          ["NARES", "Perennial congestion, hyposmia, eosinophils", "Nasal smear >5–20% eosinophils; negative sIgE", "Daily Intranasal Corticosteroid (INCS)"],
+          ["Gustatory / Senile", "Hot/spicy foods (gustatory); elderly watery drip", "Profuse clear watery rhinorrhea", "Intranasal Ipratropium Bromide 0.03% PRN/TID"],
+          ["Rhinitis Medicamentosa", "Daily oxymetazoline/xylometazoline >5 days", "Beefy-red swollen turbinates, rebound block", "STOP topical decongestant + INCS + saline"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Clear unilateral watery rhinorrhea worsened by leaning forward (especially post-trauma or neurosurgery) = suspect CSF rhinorrhea (test beta-2 transferrin).",
+      "In elderly patients with new-onset unilateral nasal obstruction or epistaxis, perform diagnostic nasal endoscopy before diagnosing NAR.",
+      "Screen medication list for systemic culprits: ACE inhibitors, beta-blockers, alpha-blockers (tamsulosin), PDE5 inhibitors, and NSAIDs."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm Negative IgE & Review Medication Culprits",
+      "action": "Verify negative SPT/sIgE and screen for topical decongestant overuse, ACEi, beta-blockers, and alpha-blockers.",
+      "detail": "Note that ~20–30% of rhinitis patients have 'Mixed Rhinitis' (both allergic sensitization and non-allergic vasomotor triggers).",
+      "linkedTimestamp": "00:00"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Identify Phenotype (Vasomotor vs NARES vs Watery Drip)",
+      "action": "Match dominant symptom: irritant congestion (vasomotor), anosmia/eosinophilia (NARES), or profuse watery drip (gustatory/senile).",
+      "detail": "Perform nasal endoscopy if unilateral symptoms, crusting, or anosmia are present.",
+      "linkedTimestamp": "10:15"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Select Targeted Intranasal Therapy",
+      "action": "Prescribe INAH (azelastine) ± INCS for vasomotor/NARES, or ipratropium 0.03% for pure watery rhinorrhea.",
+      "detail": "For rhinitis medicamentosa, stop oxymetazoline immediately and initiate high-potency INCS + isotonic saline rinses.",
+      "linkedTimestamp": "27:45",
+      "pearls": ["Intranasal capsaicin or posterior nasal nerve cryoablation/RF can be considered in refractory vasomotor NAR."]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "nr1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Chronic Rhinitis + Negative SPT/sIgE",
+          "kind": "entry",
+          "subtitle": "Exclude infection, polyps & CSF leak",
+          "rationale": "Confirm non-allergic etiology and review medication/decongestant history.",
+          "pdfSnippet": "Oral antihistamines are ineffective in pure non-allergic rhinitis.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "nr2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Topical Decongestant Overuse?",
+          "kind": "decision",
+          "subtitle": "Oxymetazoline / xylometazoline >5 days?",
+          "rationale": "Rebound tachyphylaxis requires immediate cessation.",
+          "pdfSnippet": "Rhinitis medicamentosa: beefy-red turbinates from chronic topical decongestants.",
+          "linkedPage": 1,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "nr3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Stop Decongestant + INCS Bridge",
+          "kind": "alert",
+          "subtitle": "Isotonic saline + INCS (± short OCS)",
+          "rationale": "Wean one nostril at a time if severe rebound, while starting daily INCS.",
+          "pdfSnippet": "Topical INCS speeds recovery from rhinitis medicamentosa.",
+          "linkedPage": 1,
+          "linkedTimestamp": "22:00"
+        }
+      },
+      {
+        "id": "nr4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Dominant Symptom Phenotype?",
+          "kind": "decision",
+          "subtitle": "Pure watery drip vs Congestion / NARES",
+          "rationale": "Tailor intranasal agent to neurogenic vs eosinophilic mechanism.",
+          "pdfSnippet": "Ipratropium targets cholinergic watery rhinorrhea; INAH+INCS targets vasomotor/NARES.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:45"
+        }
+      },
+      {
+        "id": "nr5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Watery Drip: Ipratropium 0.03%",
+          "kind": "outcome",
+          "subtitle": "Gustatory / Cold-Air / Senile Rhinitis",
+          "rationale": "Blocks parasympathetic muscarinic nasal gland hypersecretion.",
+          "pdfSnippet": "Use 2 sprays per nostril before meals for gustatory rhinitis.",
+          "linkedPage": 1,
+          "linkedTimestamp": "29:00"
+        }
+      },
+      {
+        "id": "nr6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "Vasomotor / NARES: INAH ± INCS",
+          "kind": "action",
+          "subtitle": "Azelastine ± Fluticasone + Saline",
+          "rationale": "Provides broad anti-inflammatory and neurogenic desensitization.",
+          "pdfSnippet": "INAH + INCS combination is effective across mixed and vasomotor rhinitis.",
+          "linkedPage": 1,
+          "linkedTimestamp": "31:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "nre1-2", "source": "nr1", "target": "nr2", "condition": "neutral" },
+      { "id": "nre2-3", "source": "nr2", "target": "nr3", "label": "Yes", "condition": "no" },
+      { "id": "nre2-4", "source": "nr2", "target": "nr4", "label": "No", "condition": "yes" },
+      { "id": "nre4-5", "source": "nr4", "target": "nr5", "label": "Watery", "condition": "yes" },
+      { "id": "nre4-6", "source": "nr4", "target": "nr6", "label": "Congestion", "condition": "neutral" }
+    ]
+  }
+}

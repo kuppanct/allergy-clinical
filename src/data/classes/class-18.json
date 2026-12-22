@@ -1,0 +1,195 @@
+{
+  "id": "class-18",
+  "number": 18,
+  "title": "Food Allergy: IgE vs Non-IgE, Component Testing & Oral Challenges",
+  "module": "emergency-acute",
+  "tags": ["food-allergy", "OFC", "peanut", "milk", "FPIES", "CRD"],
+  "summary": "Comprehensive point-of-care framework for food allergy: distinguishing IgE-mediated immediate reactions from non-IgE syndromes (FPIES, EoE, FPIAP), interpreting SPT/sIgE and molecular components (Ara h 2, Cor a 14) without over-testing, and executing supervised Oral Food Challenges.",
+  "pdf": {
+    "filePath": "/pdfs/Food Allergy.pdf",
+    "keyPages": [
+      { "page": 1, "label": "IgE vs Non-IgE Classification" },
+      { "page": 5, "label": "SPT, sIgE & Component Diagnostics" },
+      { "page": 9, "label": "Supervised Oral Food Challenge (OFC)" },
+      { "page": 13, "label": "Early Introduction & Emergency Plan" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/RA in Food Allergy.mp4",
+    "duration": "45:00",
+    "chapters": [
+      { "time": "00:00", "label": "IgE-Mediated vs FPIES / EoE" },
+      { "time": "11:40", "label": "Avoiding Unnecessary Panel Testing" },
+      { "time": "23:00", "label": "Component-Resolved Diagnostics (CRD)" },
+      { "time": "34:15", "label": "Oral Food Challenge & Epinephrine Action Plan" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "NEVER order broad undirected food IgE panels — positive sIgE or SPT alone indicates sensitization, NOT clinical allergy (50–60% false-positive rate without reaction history).",
+      "IgE-mediated food reactions occur within minutes to 2 hours (exception: alpha-gal mammalian meat allergy is delayed 3–6 hours after ingestion).",
+      "Component-resolved diagnostics (e.g., Ara h 2 for peanut, Cor a 14 for hazelnut, Ana o 3 for cashew) strongly predict systemic reactivity vs mild pollen-food cross-reactivity (Ara h 8 / Bet v 1).",
+      "Early introduction of peanut and cooked egg around 4–6 months in high-risk infants (severe eczema / egg allergy) reduces peanut allergy incidence by >70% (LEAP trial)."
+    ],
+    "diagnosticCriteria": [
+      "Reproducible objective symptoms within 2 hours of ingesting a specific food (IgE-mediated)",
+      "Targeted SPT (wheal ≥3 mm) or food-specific IgE / component sIgE correlating with clinical history",
+      "Supervised Oral Food Challenge (OFC) remains the gold standard when history and testing are equivocal or to confirm tolerance resolution"
+    ],
+    "tables": [
+      {
+        "title": "Food Allergy Phenotypes: IgE vs Non-IgE & Key Components",
+        "headers": ["Syndrome", "Mechanism & Onset", "Hallmark Presentation", "Diagnostic / Management"],
+        "rows": [
+          ["IgE-Mediated", "IgE (<2 hrs; alpha-gal 3–6h)", "Urticaria, angioedema, wheeze, vomiting, anaphylaxis", "Targeted SPT/sIgE/CRD + 2× Epinephrine auto-injectors"],
+          ["Pollen-Food (PFAS)", "Cross-reactive Bet v 1 (PR-10)", "Transient oral/throat itch with raw fruits/nuts; cooked OK", "Ara h 8 / Bet v 1 (+); usually mild, peel/cook"],
+          ["Acute FPIES", "Non-IgE T-cell (1–4 hrs)", "Profuse repetitive vomiting, lethargy, pallor, hypotension", "SPT/sIgE negative; IV fluids + ondansetron (NOT epi)"],
+          ["EoE / FPIAP", "Non-IgE / Mixed (chronic)", "Dysphagia, food impaction (EoE); blood-streaked stool (FPIAP)", "Endoscopy ≥15 eos/hpf (EoE); maternal milk elimination (FPIAP)"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Do NOT treat acute FPIES shock solely with epinephrine — aggressive isotonic IV fluid resuscitation (20 mL/kg) and IV ondansetron are primary.",
+      "Co-factors (exercise, NSAIDs, alcohol, acute illness) can lower reaction threshold and trigger severe Food-Dependent Exercise-Induced Anaphylaxis (FDEIA, e.g., wheat omega-5 gliadin).",
+      "Always prescribe 2 epinephrine auto-injectors and an Anaphylaxis Action Plan for any patient with systemic IgE-mediated food allergy or asthma comorbidity."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "History-Driven Phenotyping (IgE vs Non-IgE)",
+      "action": "Determine exact timing (<2h vs 1–4h FPIES vs 3–6h alpha-gal) and reproducible objective signs.",
+      "detail": "Separate true systemic IgE allergy from oral allergy syndrome (raw fruits/nuts only), food intolerance (lactose), or chronic EoE.",
+      "linkedTimestamp": "00:00",
+      "linkedPage": 1
+    },
+    {
+      "stepNumber": 2,
+      "title": "Targeted SPT / sIgE & Component Testing",
+      "action": "Test ONLY suspect culprit foods; add storage-protein components (Ara h 2, Cor a 14, Ana o 3) when indicated.",
+      "detail": "Avoid broad food panels that lead to unnecessary dietary elimination and nutritional deficiency in children.",
+      "linkedTimestamp": "11:40",
+      "linkedPage": 5,
+      "pearls": ["If a patient already eats a food regularly without symptoms, NEVER test or eliminate it."]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Supervised Oral Food Challenge (OFC)",
+      "action": "Perform graded OFC in-clinic with resuscitation readiness when sensitization is equivocal or outgrowing is suspected.",
+      "detail": "Hold antihistamines 5–7 days before OFC; administer incremental doses every 15–20 minutes until age-appropriate serving is tolerated.",
+      "linkedTimestamp": "34:15",
+      "linkedPage": 9
+    },
+    {
+      "stepNumber": 4,
+      "title": "Avoidance, Baked-Milk/Egg & Emergency Plan",
+      "action": "Provide strict allergen labeling education, 2 epinephrine auto-injectors, and early-introduction guidance.",
+      "detail": "Up to 70% of cow's milk or egg allergic children tolerate extensively heated (baked) milk/egg, accelerating tolerance.",
+      "linkedTimestamp": "39:00",
+      "linkedPage": 13
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "fa1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Suspected Adverse Food Reaction",
+          "kind": "entry",
+          "subtitle": "Timing, Reproducibility & Co-factors",
+          "rationale": "Establish exact onset latency and whether symptoms are objective (hives, wheeze, vomiting) vs subjective.",
+          "pdfSnippet": "History is the primary diagnostic tool; never screen with undirected food panels.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "fa2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Immediate IgE (<2h) vs Non-IgE?",
+          "kind": "decision",
+          "subtitle": "Check for FPIES (1–4h vomiting) or EoE",
+          "rationale": "SPT/sIgE only detects IgE-mediated allergy and is negative in FPIES/FPIAP.",
+          "pdfSnippet": "FPIES presents 1-4h post-ingestion with repetitive vomiting and negative SPT/sIgE.",
+          "linkedPage": 2,
+          "linkedTimestamp": "05:30"
+        }
+      },
+      {
+        "id": "fa3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Non-IgE: FPIES / EoE Pathway",
+          "kind": "alert",
+          "subtitle": "FPIES: IV Fluids + Ondansetron; EoE: Biopsy",
+          "rationale": "Eliminate trigger food; in acute FPIES shock give 20 mL/kg NS bolus + ondansetron.",
+          "pdfSnippet": "FPIES emergency care prioritizes IV fluids and ondansetron.",
+          "linkedPage": 4,
+          "linkedTimestamp": "08:00"
+        }
+      },
+      {
+        "id": "fa4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Targeted SPT / sIgE / Components",
+          "kind": "action",
+          "subtitle": "Ara h 2, Cor a 14, Ana o 3, Omega-5 Gliadin",
+          "rationale": "Distinguish true systemic storage-protein allergy from mild PR-10 cross-reactivity.",
+          "pdfSnippet": "Ara h 2 predicts systemic peanut reactions; Ara h 8 indicates birch pollen cross-reactivity.",
+          "linkedPage": 5,
+          "linkedTimestamp": "23:00"
+        }
+      },
+      {
+        "id": "fa5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "History & Labs Equivocal?",
+          "kind": "decision",
+          "subtitle": "Low/moderate sensitization or tolerance check",
+          "rationale": "When labs are below 95% PPV cutoffs or patient may have outgrown allergy, perform OFC.",
+          "pdfSnippet": "Supervised Oral Food Challenge is the gold standard to confirm or rule out food allergy.",
+          "linkedPage": 9,
+          "linkedTimestamp": "34:15"
+        }
+      },
+      {
+        "id": "fa6",
+        "position": { "x": 260, "y": 580 },
+        "data": {
+          "label": "Supervised Oral Food Challenge",
+          "kind": "action",
+          "subtitle": "Graded dosing -> Liberalize if passed",
+          "rationale": "Passing an OFC removes unnecessary dietary restrictions and improves quality of life.",
+          "pdfSnippet": "Observe 2 hours after final OFC dose.",
+          "linkedPage": 10,
+          "linkedTimestamp": "36:00"
+        }
+      },
+      {
+        "id": "fa7",
+        "position": { "x": 630, "y": 580 },
+        "data": {
+          "label": "Confirmed Allergy: Avoid + 2× Epi",
+          "kind": "outcome",
+          "subtitle": "Action Plan + Baked-Egg/Milk if tolerated",
+          "rationale": "Equip with 2 epinephrine auto-injectors and review co-factor precautions.",
+          "pdfSnippet": "Co-existing asthma + food allergy carries highest anaphylaxis mortality risk.",
+          "linkedPage": 13,
+          "linkedTimestamp": "39:00"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "fae1-2", "source": "fa1", "target": "fa2", "condition": "neutral" },
+      { "id": "fae2-3", "source": "fa2", "target": "fa3", "label": "Non-IgE", "condition": "no" },
+      { "id": "fae2-4", "source": "fa2", "target": "fa4", "label": "IgE", "condition": "yes" },
+      { "id": "fae4-5", "source": "fa4", "target": "fa5", "condition": "neutral" },
+      { "id": "fae5-6", "source": "fa5", "target": "fa6", "label": "Equivocal", "condition": "yes" },
+      { "id": "fae5-7", "source": "fa5", "target": "fa7", "label": "Clear Allergy", "condition": "no" }
+    ]
+  }
+}

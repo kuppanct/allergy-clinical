@@ -1,0 +1,172 @@
+{
+  "id": "class-29",
+  "number": 29,
+  "title": "Paediatric Cough: Wet vs Dry Phenotypes & Specific Pointers",
+  "module": "lower-airway",
+  "tags": ["paediatric-cough", "PBB", "asthma", "habit-cough", "pertussis", "bronchiectasis"],
+  "summary": "CHEST-aligned point-of-care algorithm for chronic paediatric cough (>4 weeks): separating wet/productive cough (Protracted Bacterial Bronchitis, bronchiectasis, aspiration) from dry cough (asthma, post-infectious, habit/tic cough), identifying specific cough pointers, and avoiding empiric cough suppressants.",
+  "pdf": {
+    "filePath": "/pdfs/Paediatric Cough - Understanding & Management.pdf",
+    "keyPages": [
+      { "page": 1, "label": "Chronic Cough (>4 Weeks) Definition" },
+      { "page": 4, "label": "Specific Cough Pointers & Red Flags" },
+      { "page": 8, "label": "Wet Cough & PBB Protocol" },
+      { "page": 11, "label": "Dry Cough, Asthma & Habit Cough" }
+    ]
+  },
+  "video": {
+    "urlOrPath": "/videos/PC.mp4",
+    "duration": "38:10",
+    "chapters": [
+      { "time": "00:00", "label": "Acute (<4 wks) vs Chronic (>4 wks) Cough" },
+      { "time": "09:40", "label": "Specific Cough Pointers & Chest X-Ray" },
+      { "time": "19:30", "label": "Wet Cough: Protracted Bacterial Bronchitis (PBB)" },
+      { "time": "28:50", "label": "Dry Cough: Asthma vs Habit/Tic Cough" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "Chronic cough in children is defined as daily cough lasting >4 weeks (shorter than the 8-week adult threshold) to prevent delayed diagnosis of PBB, bronchiectasis, or foreign body.",
+      "ALWAYS obtain a Chest Radiograph (CXR) and spirometry (if age ≥5–6 years) in every child with chronic cough >4 weeks.",
+      "Chronic WET/productive cough without specific pointers in a well child is most commonly Protracted Bacterial Bronchitis (PBB: H. influenzae, S. pneumoniae, M. catarrhalis) — treat with 2 weeks of amoxicillin-clavulanate.",
+      "Isolated dry cough WITHOUT wheeze, dyspnea, or exercise limitation is rarely asthma ('cough-variant asthma' is over-diagnosed in children); avoid empiric ICS trials without objective evidence."
+    ],
+    "diagnosticCriteria": [
+      "Duration >4 weeks of daily cough in a child <14 years",
+      "Classify cough quality (Wet/Moist vs Dry) and screen for Specific Cough Pointers (digital clubbing, failure to thrive, hemoptysis, feeding cough, neurodevelopmental delay)",
+      "PBB clinical criteria: chronic wet cough >4 wks + absence of alternative pointers + resolution after 2 weeks of oral amoxicillin-clavulanate"
+    ],
+    "tables": [
+      {
+        "title": "Paediatric Chronic Cough Phenotypes & Targeted Therapy",
+        "headers": ["Phenotype", "Typical Clues", "First-Line Workup", "Management"],
+        "rows": [
+          ["Protracted Bacterial Bronchitis (PBB)", "Chronic wet/moist cough >4 wks, well child, normal CXR", "CXR + sputum/cough swab if available", "Amoxicillin-clavulanate × 14 days (extend to 4 wks if partial)"],
+          ["Asthma Cough", "Dry/nocturnal cough + wheeze, dyspnea, atopy", "Spirometry + BD reversibility / FeNO (≥6 yrs)", "Low-dose ICS (reassess at 2–4 wks; stop if no response)"],
+          ["Habit / Tic Cough", "Honking/barking dry cough, ABSENT during sleep", "Normal CXR & spirometry; diagnosis of exclusion", "Reassurance + suggestion therapy / speech therapy"],
+          ["Foreign Body / Bronchiectasis", "Sudden choking onset, focal wheeze, clubbing, FTT", "Inspiratory/expiratory CXR, HRCT, bronchoscopy", "Urgent rigid/flexible bronchoscopy; CF/PCD/immune workup"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "Choking episode followed by focal monophonic wheeze or asymmetric breath sounds = inhaled foreign body — urgent bronchoscopy even if CXR is normal.",
+      "Chronic wet cough failing to resolve after 4 weeks of appropriate antibiotics warrants HRCT chest and bronchoscopy to exclude bronchiectasis, CF, or primary ciliary dyskinesia.",
+      "NEVER prescribe OTC cough suppressants (codeine, dextromethorphan) or sedating antihistamines in young children (<6 years) due to respiratory depression risk."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Confirm >4-Week Duration & Screen Specific Pointers",
+      "action": "Ask about wet vs dry quality, choking history, neonatal onset, feeding cough, clubbing, and growth.",
+      "detail": "Obtain a Chest X-Ray in all children with chronic cough >4 weeks, plus spirometry in children ≥5–6 years.",
+      "linkedTimestamp": "09:40",
+      "linkedPage": 4
+    },
+    {
+      "stepNumber": 2,
+      "title": "Wet Cough Pathway (PBB vs Bronchiectasis)",
+      "action": "If chronic wet cough with no specific pointers, treat PBB with 2 weeks of amoxicillin-clavulanate.",
+      "detail": "If wet cough persists after 2 weeks, extend antibiotics to 4 weeks; if still wet at 4 weeks, refer to pediatric pulmonology for bronchoscopy/HRCT.",
+      "linkedTimestamp": "19:30",
+      "linkedPage": 8
+    },
+    {
+      "stepNumber": 3,
+      "title": "Dry Cough Pathway (Asthma vs Post-Infectious vs Habit)",
+      "action": "Evaluate for wheeze/atopy/reversibility before trialing ICS; observe if cough disappears during sleep (habit cough).",
+      "detail": "Eliminate environmental tobacco smoke (ETS) exposure and assess pertussis/Mycoplasma serology if paroxysmal.",
+      "linkedTimestamp": "28:50",
+      "linkedPage": 11
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "pc1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Paediatric Cough > 4 Weeks",
+          "kind": "entry",
+          "subtitle": "CXR + Spirometry (≥6 yrs) + Pointer Screen",
+          "rationale": "Evaluate cough quality (wet vs dry) and screen for specific cough pointers.",
+          "pdfSnippet": "Chronic paediatric cough (>4 wks) requires CXR and systematic pointer check.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "pc2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Specific Pointers / Foreign Body?",
+          "kind": "decision",
+          "subtitle": "Choking, clubbing, FTT, hemoptysis, focal CXR?",
+          "rationale": "Specific pointers mandate targeted subspecialty investigation rather than empiric therapy.",
+          "pdfSnippet": "Sudden choking + focal wheeze = foreign body until excluded by bronchoscopy.",
+          "linkedPage": 4,
+          "linkedTimestamp": "09:40"
+        }
+      },
+      {
+        "id": "pc3",
+        "position": { "x": 40, "y": 290 },
+        "data": {
+          "label": "Urgent Pulmonology / Bronchoscopy",
+          "kind": "alert",
+          "subtitle": "HRCT / CF / PCD / Immune Workup",
+          "rationale": "Investigate structural, infectious, or congenital causes promptly.",
+          "pdfSnippet": "Do not delay bronchoscopy if foreign body aspiration is suspected.",
+          "linkedPage": 5,
+          "linkedTimestamp": "13:00"
+        }
+      },
+      {
+        "id": "pc4",
+        "position": { "x": 460, "y": 290 },
+        "data": {
+          "label": "Wet/Moist vs Dry Cough?",
+          "kind": "decision",
+          "subtitle": "Separate PBB from Asthma / Habit Cough",
+          "rationale": "Wet cough points to endobronchial bacterial bronchitis; dry cough without wheeze is rarely asthma.",
+          "pdfSnippet": "Wet cough without pointers -> PBB; Dry cough absent in sleep -> Habit cough.",
+          "linkedPage": 8,
+          "linkedTimestamp": "19:30"
+        }
+      },
+      {
+        "id": "pc5",
+        "position": { "x": 280, "y": 440 },
+        "data": {
+          "label": "Wet: Amox-Clav × 14d (PBB)",
+          "kind": "action",
+          "subtitle": "Extend to 4 wks if partial; CT if refractory",
+          "rationale": "Resolves PBB and prevents progression to chronic suppurative lung disease/bronchiectasis.",
+          "pdfSnippet": "2-week amoxicillin-clavulanate cures >80% of PBB.",
+          "linkedPage": 8,
+          "linkedTimestamp": "21:30"
+        }
+      },
+      {
+        "id": "pc6",
+        "position": { "x": 620, "y": 440 },
+        "data": {
+          "label": "Dry: Asthma Trial vs Watchful Wait",
+          "kind": "outcome",
+          "subtitle": "ICS only if asthma pointers; stop if no benefit",
+          "rationale": "Avoid prolonged empiric ICS in isolated dry cough without airway hyperresponsiveness.",
+          "pdfSnippet": "Reassess ICS cough trial at 2-4 weeks; discontinue if ineffective.",
+          "linkedPage": 11,
+          "linkedTimestamp": "28:50"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "pce1-2", "source": "pc1", "target": "pc2", "condition": "neutral" },
+      { "id": "pce2-3", "source": "pc2", "target": "pc3", "label": "Yes", "condition": "no" },
+      { "id": "pce2-4", "source": "pc2", "target": "pc4", "label": "No", "condition": "yes" },
+      { "id": "pce4-5", "source": "pc4", "target": "pc5", "label": "Wet", "condition": "yes" },
+      { "id": "pce4-6", "source": "pc4", "target": "pc6", "label": "Dry", "condition": "neutral" }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "id": "class-38",
+  "number": 38,
+  "title": "Aspirin-Exacerbated Respiratory Disease (AERD / Samter Triad)",
+  "module": "lower-airway",
+  "tags": ["AERD", "aspirin", "NSAID", "COX-1", "nasal-polyps", "desensitization"],
+  "summary": "Point-of-care diagnosis and management of Aspirin-Exacerbated Respiratory Disease (AERD): the triad of adult-onset asthma, chronic rhinosinusitis with nasal polyps (CRSwNP), and COX-1 inhibitor-induced respiratory reactions, leukotriene-modifier therapy, Type 2 biologics, and aspirin desensitization.",
+  "pdf": {
+    "filePath": "",
+    "keyPages": []
+  },
+  "video": {
+    "urlOrPath": "/videos/ASA.mp4",
+    "duration": "35:00",
+    "chapters": [
+      { "time": "00:00", "label": "Pathophysiology: COX-1 & Cysteinyl Leukotrienes" },
+      { "time": "10:30", "label": "Clinical Triad & NSAID Cross-Reactivity" },
+      { "time": "20:15", "label": "Medical Therapy, Biologics & ESS" },
+      { "time": "27:30", "label": "Aspirin Desensitization & Daily Maintenance" }
+    ]
+  },
+  "quickRef": {
+    "keyPoints": [
+      "AERD is NOT an IgE-mediated allergy — it is a non-IgE pharmacologic hypersensitivity to COX-1 inhibition causing shunting into 5-lipoxygenase and massive cysteinyl leukotriene (LTE4) + PGD2 release.",
+      "Patients react to ALL COX-1 inhibiting NSAIDs (aspirin, ibuprofen, naproxen, diclofenac, ketorolac) with acute nasal congestion, rhinorrhea, and severe bronchospasm within 30–180 minutes.",
+      "Selective COX-2 inhibitors (celecoxib) are safe in >98% of AERD patients; low-dose acetaminophen (≤500–650 mg) is usually tolerated, though high doses (≥1000 mg) can trigger mild reactions in sensitive patients.",
+      "Aspirin desensitization followed by daily maintenance aspirin (325–650 mg BID) or Type 2 biologics (dupilumab, omalizumab, mepolizumab) dramatically reduces polyp regrowth and OCS bursts."
+    ],
+    "diagnosticCriteria": [
+      "Asthma (typically adult-onset, eosinophilic, moderate-to-severe)",
+      "Chronic Rhinosinusitis with Nasal Polyps (CRSwNP) — often recurrent after sinus surgery with anosmia",
+      "Respiratory reaction (nasal congestion, bronchospasm, laryngospasm) within 30–180 min of aspirin or any COX-1 NSAID (or positive oral aspirin challenge)"
+    ],
+    "tables": [
+      {
+        "title": "NSAID Safety & Cross-Reactivity in AERD",
+        "headers": ["Agent Class", "Examples", "AERD Safety", "Clinical Guidance"],
+        "rows": [
+          ["Strong COX-1 Inhibitors", "Aspirin, Ibuprofen, Naproxen, Ketorolac, Diclofenac", "UNSAFE (Cross-reactive)", "Strictly avoid unless desensitized on daily ASA"],
+          ["Weak COX-1 Inhibitors", "Acetaminophen (Paracetamol) ≤500–650 mg", "Usually Safe (dose-dependent)", "Keep single dose ≤650 mg; avoid ≥1000 mg"],
+          ["Preferential COX-2", "Meloxicam 7.5–15 mg", "Low risk (~2–5% react)", "Consider 1st dose observed if needed"],
+          ["Selective COX-2 Inhibitors", "Celecoxib 100–200 mg", "SAFE (>98% tolerated)", "Preferred anti-inflammatory analgesic in AERD"]
+        ]
+      }
+    ],
+    "redFlags": [
+      "IV ketorolac (Toradol) given post-operatively to an undiagnosed AERD patient can trigger near-fatal intraoperative/PACU bronchospasm.",
+      "If a desensitized AERD patient misses daily aspirin for >48–72 hours, tolerance is LOST — do NOT restart full-dose aspirin without re-desensitizing.",
+      "Always pre-treat with montelukast (or zileuton) and verify FEV1 ≥70% predicted before performing an oral aspirin challenge/desensitization."
+    ]
+  },
+  "workflowSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Recognize Triad & Counsel on COX-1 Avoidance",
+      "action": "Identify asthma + recurrent nasal polyps + NSAID respiratory reaction; issue strict COX-1 NSAID avoidance list.",
+      "detail": "Recommend celecoxib as the safe anti-inflammatory alternative and acetaminophen ≤650 mg for fever/pain.",
+      "linkedTimestamp": "10:30"
+    },
+    {
+      "stepNumber": 2,
+      "title": "Optimize Unified Airway & Leukotriene Blockade",
+      "action": "Maximize ICS-formoterol MART + high-volume budesonide nasal rinses + montelukast (or zileuton).",
+      "detail": "Leukotriene modifiers blunt severe bronchospasm and are essential prior to any aspirin challenge.",
+      "linkedTimestamp": "20:15"
+    },
+    {
+      "stepNumber": 3,
+      "title": "Debulking ESS + Biologic vs Aspirin Desensitization",
+      "action": "Perform Endoscopic Sinus Surgery (ESS) if polyps are obstructive, followed by dupilumab/omalizumab OR aspirin desensitization.",
+      "detail": "Aspirin desensitization is best performed 4–6 weeks post-ESS when polyp burden is minimal, followed by 325 mg BID daily maintenance.",
+      "linkedTimestamp": "27:30",
+      "redFlags": ["Never skip >48–72h of maintenance aspirin without re-desensitizing."]
+    }
+  ],
+  "guidelineFlow": {
+    "nodes": [
+      {
+        "id": "ae1",
+        "position": { "x": 280, "y": 20 },
+        "data": {
+          "label": "Asthma + Nasal Polyps + NSAID Rxn",
+          "kind": "entry",
+          "subtitle": "Suspected AERD (Samter Triad)",
+          "rationale": "Confirm COX-1 inhibitor-induced respiratory symptoms.",
+          "pdfSnippet": "Non-IgE COX-1 inhibition shunts arachidonic acid to cysteinyl leukotrienes.",
+          "linkedPage": 1,
+          "linkedTimestamp": "00:00"
+        }
+      },
+      {
+        "id": "ae2",
+        "position": { "x": 280, "y": 150 },
+        "data": {
+          "label": "Strict COX-1 Avoidance + Controllers",
+          "kind": "action",
+          "subtitle": "Safe: Celecoxib / Acetaminophen ≤650 mg",
+          "rationale": "Start ICS-LABA + montelukast + budesonide nasal rinses.",
+          "pdfSnippet": "Avoid ibuprofen, naproxen, ketorolac, and aspirin.",
+          "linkedPage": 1,
+          "linkedTimestamp": "10:30"
+        }
+      },
+      {
+        "id": "ae3",
+        "position": { "x": 280, "y": 290 },
+        "data": {
+          "label": "Refractory Polyps / Asthma?",
+          "kind": "decision",
+          "subtitle": "Recurrent polyps, anosmia, or OCS bursts?",
+          "rationale": "Escalate to Type 2 biologics or ESS + aspirin desensitization.",
+          "pdfSnippet": "Dupilumab, omalizumab, and mepolizumab are highly effective in AERD.",
+          "linkedPage": 1,
+          "linkedTimestamp": "20:15"
+        }
+      },
+      {
+        "id": "ae4",
+        "position": { "x": 70, "y": 440 },
+        "data": {
+          "label": "Type 2 Biologic (Dupilumab / Anti-IgE/IL-5)",
+          "kind": "outcome",
+          "subtitle": "Restores olfaction & shrinks polyps",
+          "rationale": "Avoids need for daily high-dose aspirin GI/bleeding risk.",
+          "pdfSnippet": "Biologics rapidly improve SNOT-22 and asthma control.",
+          "linkedPage": 1,
+          "linkedTimestamp": "23:00"
+        }
+      },
+      {
+        "id": "ae5",
+        "position": { "x": 460, "y": 440 },
+        "data": {
+          "label": "ESS -> Aspirin Desensitization",
+          "kind": "alert",
+          "subtitle": "Daily 325 mg BID (never miss >48–72h)",
+          "rationale": "Indicated if patient also needs daily ASA/NSAID for CAD or arthritis.",
+          "pdfSnippet": "Missing >48-72h breaks tolerance and requires re-desensitization.",
+          "linkedPage": 1,
+          "linkedTimestamp": "27:30"
+        }
+      }
+    ],
+    "edges": [
+      { "id": "aee1-2", "source": "ae1", "target": "ae2", "condition": "neutral" },
+      { "id": "aee2-3", "source": "ae2", "target": "ae3", "condition": "neutral" },
+      { "id": "aee3-4", "source": "ae3", "target": "ae4", "label": "Biologic", "condition": "yes" },
+      { "id": "aee3-5", "source": "ae3", "target": "ae5", "label": "Desensitize", "condition": "no" }
+    ]
+  }
+}
