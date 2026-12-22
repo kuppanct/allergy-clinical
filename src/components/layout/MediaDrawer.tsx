@@ -29,10 +29,15 @@ export function MediaDrawer({
 }: MediaDrawerProps) {
   const [width, setWidth] = useState(520)
   const [isExpanded, setIsExpanded] = useState(false)
+  const [videoError, setVideoError] = useState(false)
   const videoRef = useRef<HTMLVideoElement | null>(null)
   const draggingRef = useRef(false)
 
   const cls = getClassById(state.classId)
+
+  useEffect(() => {
+    setVideoError(false)
+  }, [state.classId, state.videoTime])
 
   useEffect(() => {
     if (!state.isOpen || state.activeTab !== 'video' || !videoRef.current) return
@@ -73,10 +78,20 @@ export function MediaDrawer({
 
   const drawerWidth = isExpanded ? 'min(92vw, 960px)' : `${width}px`
   const baseUrl = import.meta.env.BASE_URL || '/'
+  const videoBase = (import.meta.env.VITE_VIDEO_BASE_URL as string | undefined)?.trim()
   const resolveAssetUrl = (p: string) =>
     p.startsWith('http') ? p : `${baseUrl}${p.replace(/^\//, '')}`
+  const resolveVideoUrl = (p: string) => {
+    if (!p || p.startsWith('http')) return p
+    if (videoBase) {
+      const cleanBase = videoBase.replace(/\/+$/, '')
+      const rel = p.replace(/^\/?videos\//, '').replace(/^\//, '')
+      return `${cleanBase}/${rel}`
+    }
+    return resolveAssetUrl(p)
+  }
   const pdfSrc = `${encodeURI(resolveAssetUrl(cls.pdf.filePath))}#page=${state.pdfPage}`
-  const videoSrc = encodeURI(resolveAssetUrl(cls.video.urlOrPath))
+  const videoSrc = encodeURI(resolveVideoUrl(cls.video.urlOrPath))
 
   return (
     <AnimatePresence>
@@ -209,14 +224,26 @@ export function MediaDrawer({
             ) : cls.video.urlOrPath ? (
               <div className="flex flex-col gap-4">
                 <div className="overflow-hidden rounded-xl border border-[var(--border-hairline)] bg-black">
-                  <video
-                    ref={videoRef}
-                    key={videoSrc}
-                    src={videoSrc}
-                    controls
-                    preload="metadata"
-                    className="aspect-video w-full"
-                  />
+                  {videoError ? (
+                    <div className="flex aspect-video flex-col items-center justify-center gap-2 px-6 text-center text-xs text-slate-300">
+                      <p className="font-semibold text-white">Video stream unavailable on this host</p>
+                      <p className="text-slate-400">
+                        Upload <code className="font-mono-code">D:\Allergy Course\Video</code> to Cloudflare R2 and set{' '}
+                        <code className="font-mono-code">VITE_VIDEO_BASE_URL</code> in GitHub Actions variables, or run{' '}
+                        <code className="font-mono-code">npm run dev</code> locally.
+                      </p>
+                    </div>
+                  ) : (
+                    <video
+                      ref={videoRef}
+                      key={videoSrc}
+                      src={videoSrc}
+                      controls
+                      preload="metadata"
+                      onError={() => setVideoError(true)}
+                      className="aspect-video w-full"
+                    />
+                  )}
                 </div>
 
                 <div>
