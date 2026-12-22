@@ -11,6 +11,7 @@ import {
   Search,
   Sun,
 } from 'lucide-react'
+import { useEffect, useState } from 'react'
 import { CLASSES } from '../../data'
 import type { AppMode } from '../../types/course'
 import type { ThemeMode } from '../../hooks/useTheme'
@@ -48,6 +49,23 @@ export function TopNavRail({
   onToggleMediaDrawer,
   isMediaDrawerOpen,
 }: TopNavRailProps) {
+  const [largeText, setLargeText] = useState(() => {
+    try {
+      return localStorage.getItem('allergy-text-scale') === 'large'
+    } catch {
+      return false
+    }
+  })
+
+  useEffect(() => {
+    document.documentElement.dataset.textScale = largeText ? 'large' : 'normal'
+    try {
+      localStorage.setItem('allergy-text-scale', largeText ? 'large' : 'normal')
+    } catch {
+      // ignore storage errors
+    }
+  }, [largeText])
+
   return (
     <header className="sticky top-0 z-40 border-b border-[var(--border-hairline)] bg-[var(--bg-surface-elevated)] backdrop-blur-xl">
       <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 md:flex-nowrap">
@@ -165,6 +183,20 @@ export function TopNavRail({
           >
             <PanelRightOpen className="h-3.5 w-3.5" />
             <span className="hidden sm:inline">Media</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setLargeText((v) => !v)}
+            title={largeText ? 'Switch to standard text size' : 'Increase text size for reading'}
+            aria-label="Toggle reading text size"
+            className={`font-mono-code flex h-8 items-center justify-center rounded-xl border px-2 text-xs font-semibold transition ${
+              largeText
+                ? 'border-[var(--accent-active)] bg-[var(--bg-surface-muted)] text-[var(--accent-active)]'
+                : 'border-[var(--border-hairline)] bg-[var(--bg-surface)] text-[var(--text-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--text-primary)]'
+            }`}
+          >
+            Aa
           </button>
 
           <button

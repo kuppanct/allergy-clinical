@@ -88,10 +88,10 @@ export function WorkflowView({
                 </span>
               )}
             </div>
-            <h1 className="font-display mt-2 text-3xl font-normal tracking-tight text-[var(--text-primary)] sm:text-4xl">
+            <h1 className="font-display mt-2 text-3xl font-normal tracking-tight text-[var(--text-primary)] sm:text-4xl lg:text-[42px] lg:leading-[1.12]">
               {activeClass.title}
             </h1>
-            <p className="font-serif-prose mt-2 text-[15px] leading-relaxed text-[var(--text-secondary)]">
+            <p className="font-serif-prose mt-2.5 text-base leading-relaxed text-[var(--text-secondary)] sm:text-[17px]">
               {activeClass.summary}
             </p>
             <div className="mt-3 flex flex-wrap gap-1.5">

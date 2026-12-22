@@ -18,14 +18,14 @@ export function NodeInspector({ node, onClose, onOpenPdf, onOpenVideo }: NodeIns
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: 18 }}
           transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
-          className="absolute right-4 top-4 bottom-4 z-20 flex w-[min(340px,calc(100%-2rem))] flex-col overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface-elevated)] shadow-2xl backdrop-blur-xl"
+          className="absolute right-4 top-4 bottom-4 z-20 flex w-[min(380px,calc(100%-2rem))] flex-col overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-surface-elevated)] shadow-2xl backdrop-blur-xl"
         >
           <div className="flex items-start justify-between gap-2 border-b border-[var(--border-hairline)] px-4 py-3">
             <div>
-              <div className="font-mono-code text-[10px] font-semibold uppercase tracking-wider text-[var(--accent-guidelines)]">
+              <div className="font-mono-code text-[11px] font-semibold uppercase tracking-wider text-[var(--accent-guidelines)]">
                 Guideline Node · {node.data.kind}
               </div>
-              <h3 className="mt-0.5 text-sm font-bold text-[var(--text-primary)]">
+              <h3 className="mt-0.5 text-base font-bold text-[var(--text-primary)]">
                 {node.data.label}
               </h3>
             </div>
@@ -39,7 +39,7 @@ export function NodeInspector({ node, onClose, onOpenPdf, onOpenVideo }: NodeIns
             </button>
           </div>
 
-          <div className="flex-1 space-y-4 overflow-y-auto p-4 text-xs">
+          <div className="flex-1 space-y-4 overflow-y-auto p-4 text-sm">
             <div>
               <div className="font-mono-code mb-1 text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
                 Clinical Rationale

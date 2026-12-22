@@ -80,6 +80,16 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+@media (min-width: 1024px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+html[data-text-scale='large'] {
+  font-size: 19px;
+}
+
 .font-mono-code {
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;

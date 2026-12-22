@@ -126,7 +126,7 @@ export function ClinicalCalculatorsModal({ isOpen, onClose }: ClinicalCalculator
             </div>
 
             {/* Body */}
-            <div className="flex-1 overflow-y-auto p-5 text-xs">
+            <div className="flex-1 overflow-y-auto p-5 text-sm">
               {tab === 'epinephrine' && (
                 <div className="space-y-4">
                   <div className="flex items-end gap-3">

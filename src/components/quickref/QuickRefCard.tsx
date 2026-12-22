@@ -43,7 +43,7 @@ export function QuickRefCard({
               </span>
             )}
           </div>
-          <h2 className="font-display mt-1.5 text-2xl leading-tight font-normal tracking-tight text-[var(--text-primary)]">
+          <h2 className="font-display mt-1.5 text-2xl leading-tight font-normal tracking-tight text-[var(--text-primary)] sm:text-[26px]">
             {cls.title}
           </h2>
         </div>
@@ -77,12 +77,12 @@ export function QuickRefCard({
                   key={idx}
                   type="button"
                   onClick={() => toggleCheck(idx)}
-                  className="flex w-full items-start gap-2 text-left text-xs text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                  className="flex w-full items-start gap-2.5 text-left text-sm leading-relaxed text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
                 >
                   {checked ? (
-                    <CheckSquare className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--accent-reference)]" />
+                    <CheckSquare className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent-reference)]" />
                   ) : (
-                    <Square className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--text-muted)]" />
+                    <Square className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-muted)]" />
                   )}
                   <span className={checked ? 'line-through opacity-70' : ''}>{item}</span>
                 </button>
@@ -97,10 +97,10 @@ export function QuickRefCard({
         <div className="font-mono-code mb-2 text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]">
           Rapid Revision Points
         </div>
-        <ul className="space-y-1.5 text-xs leading-relaxed text-[var(--text-secondary)]">
+        <ul className="space-y-2 text-sm leading-relaxed text-[var(--text-secondary)]">
           {cls.quickRef.keyPoints.map((pt, idx) => (
-            <li key={idx} className="flex items-start gap-2">
-              <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-reference)]" />
+            <li key={idx} className="flex items-start gap-2.5">
+              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent-reference)]" />
               <span>{pt}</span>
             </li>
           ))}
@@ -110,17 +110,17 @@ export function QuickRefCard({
       {/* Comparison / Dosing Tables */}
       {cls.quickRef.tables.map((table, tIdx) => (
         <div key={tIdx} className="mt-4 overflow-hidden rounded-xl border border-[var(--border-hairline)]">
-          <div className="border-b border-[var(--border-hairline)] bg-[var(--bg-surface-muted)] px-3 py-2 text-[11px] font-semibold text-[var(--text-primary)]">
+          <div className="border-b border-[var(--border-hairline)] bg-[var(--bg-surface-muted)] px-3.5 py-2 text-xs font-semibold text-[var(--text-primary)]">
             {table.title}
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-left text-xs">
+            <table className="w-full border-collapse text-left text-sm">
               <thead>
                 <tr className="border-b border-[var(--border-hairline)] bg-[var(--bg-surface)]">
                   {table.headers.map((h) => (
                     <th
                       key={h}
-                      className="font-mono-code px-3 py-2 text-[10px] font-semibold uppercase tracking-wider text-[var(--text-muted)]"
+                      className="font-mono-code px-3 py-2 text-[11px] font-semibold uppercase tracking-wider text-[var(--text-muted)]"
                     >
                       {h}
                     </th>
@@ -136,10 +136,10 @@ export function QuickRefCard({
                     {row.map((cell, cIdx) => (
                       <td
                         key={cIdx}
-                        className={`px-3 py-2 ${
+                        className={`px-3 py-2.5 ${
                           cIdx === 0
                             ? 'font-medium text-[var(--text-primary)]'
-                            : 'font-mono-code text-[11px] text-[var(--text-secondary)]'
+                            : 'font-mono-code text-xs text-[var(--text-secondary)]'
                         }`}
                       >
                         {cell}
@@ -155,13 +155,13 @@ export function QuickRefCard({
 
       {/* Red Flags */}
       {cls.quickRef.redFlags.length > 0 && (
-        <div className="mt-4 space-y-1.5">
+        <div className="mt-4 space-y-2">
           {cls.quickRef.redFlags.map((rf, idx) => (
             <div
               key={idx}
-              className="flex items-start gap-2 rounded-xl border border-[var(--danger-border)] bg-[var(--danger-bg)] px-3 py-2 text-xs text-[var(--danger-text)]"
+              className="flex items-start gap-2.5 rounded-xl border border-[var(--danger-border)] bg-[var(--danger-bg)] px-3.5 py-2.5 text-sm text-[var(--danger-text)]"
             >
-              <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+              <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
               <span className="leading-relaxed">{rf}</span>
             </div>
           ))}

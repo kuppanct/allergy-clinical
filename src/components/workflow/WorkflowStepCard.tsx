@@ -47,7 +47,7 @@ export function WorkflowStepCard({
             <div className="font-mono-code text-[11px] uppercase tracking-wider text-[var(--accent-workflow)]">
               Step {String(step.stepNumber).padStart(2, '0')}
             </div>
-            <h3 className="font-display mt-0.5 text-xl font-normal tracking-tight text-[var(--text-primary)]">
+            <h3 className="font-display mt-0.5 text-xl font-normal tracking-tight text-[var(--text-primary)] sm:text-2xl">
               {step.title}
             </h3>
           </div>
@@ -77,10 +77,10 @@ export function WorkflowStepCard({
         </div>
 
         {/* Primary Clinical Action */}
-        <p className="mt-3 text-sm font-medium text-[var(--text-primary)] leading-relaxed">
+        <p className="mt-3 text-base font-medium text-[var(--text-primary)] leading-relaxed">
           {step.action}
         </p>
-        <p className="mt-1.5 text-sm text-[var(--text-secondary)] leading-relaxed">
+        <p className="mt-1.5 text-[15px] text-[var(--text-secondary)] leading-relaxed">
           {step.detail}
         </p>
 
@@ -115,18 +115,18 @@ export function WorkflowStepCard({
                     {step.pearls?.map((pearl, i) => (
                       <div
                         key={i}
-                        className="flex items-start gap-2.5 rounded-xl border border-[var(--pearl-border)] bg-[var(--pearl-bg)] px-3.5 py-2.5 text-xs text-[var(--pearl-text)]"
+                        className="flex items-start gap-2.5 rounded-xl border border-[var(--pearl-border)] bg-[var(--pearl-bg)] px-3.5 py-2.5 text-sm text-[var(--pearl-text)]"
                       >
-                        <Sparkles className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                        <Sparkles className="mt-0.5 h-4 w-4 shrink-0" />
                         <span className="leading-relaxed">{pearl}</span>
                       </div>
                     ))}
                     {step.redFlags?.map((rf, i) => (
                       <div
                         key={i}
-                        className="flex items-start gap-2.5 rounded-xl border border-[var(--danger-border)] bg-[var(--danger-bg)] px-3.5 py-2.5 text-xs text-[var(--danger-text)]"
+                        className="flex items-start gap-2.5 rounded-xl border border-[var(--danger-border)] bg-[var(--danger-bg)] px-3.5 py-2.5 text-sm text-[var(--danger-text)]"
                       >
-                        <AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
+                        <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
                         <span className="leading-relaxed font-medium">{rf}</span>
                       </div>
                     ))}
