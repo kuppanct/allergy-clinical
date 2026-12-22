@@ -23,8 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-# Large local course media (served locally from D:\Allergy Course)
-public/pdfs/*.pdf
+# Large local course videos (served locally from D:\Allergy Course)
 public/videos/*.mp4
 public/videos/*.mov
 public/videos/*.webm

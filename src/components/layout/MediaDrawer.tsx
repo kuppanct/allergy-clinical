@@ -72,8 +72,11 @@ export function MediaDrawer({
   if (!cls) return null
 
   const drawerWidth = isExpanded ? 'min(92vw, 960px)' : `${width}px`
-  const pdfSrc = `${encodeURI(cls.pdf.filePath)}#page=${state.pdfPage}`
-  const videoSrc = encodeURI(cls.video.urlOrPath)
+  const baseUrl = import.meta.env.BASE_URL || '/'
+  const resolveAssetUrl = (p: string) =>
+    p.startsWith('http') ? p : `${baseUrl}${p.replace(/^\//, '')}`
+  const pdfSrc = `${encodeURI(resolveAssetUrl(cls.pdf.filePath))}#page=${state.pdfPage}`
+  const videoSrc = encodeURI(resolveAssetUrl(cls.video.urlOrPath))
 
   return (
     <AnimatePresence>
